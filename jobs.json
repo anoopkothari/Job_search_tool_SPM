@@ -1,7 +1,63 @@
 {
-  "last_updated": "2026-11-28T21:59:09.644Z",
-  "total_fetched_today": 14,
+  "last_updated": "2026-11-29T21:58:46.708Z",
+  "total_fetched_today": 4,
   "jobs": [
+    {
+      "id": "jsearch_S0FJclB5T05xbFdRSXhPSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVnBvUm5VNFduQnRibEZDTUZCVmNIbERVeTFUYmxFelUwNUpNM2xmVVhweVgxRndXa1Z6ZG5KdVlXZEhVbFptZERoRFVESXdYMnhqWDBaRWQwNWFVWGRQYjNJMGFsVTJOWE5JTXpOUmR6UjRjR0ZaT1dGMGFIZG1TbEIxUWtJMFJWRXhWa1ZoTnpRek1uZEdTbUpuWldOMFRGQXpOako1ZGxKalh6aFFXSFJtVERSMFlXVVNGMFJoUVUxaExXNHpRWEZ5VEd0UVNWQnFTWHBtZDBFd0dpSkJTRTR3UlRkSGRUQjRhamhuUmtZdE5rVXljRGx1Y1VoNWIzWmFiM2xXTUZsQjowZTgxMjA3MQ",
+      "role": "Sr Product Manager, Platform Data & AI - Remote",
+      "company": "Prod Provider Clin Dec Spprt",
+      "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/sr-product-manager-platform-data-and-ai-remote/34088/103437772928",
+      "posted_date": "2026-11-24",
+      "location": "Eden Prairie, Minnesota",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 7,
+      "source": "UnitedHealth Group",
+      "description_snippet": "Optum Insight is improving the flow of health data and information to create a more connected system. We remove friction and drive alignment between care providers and payers, and ultimately consumers. Our deep expertise in the industry and innovative technology empower us to help organizations reduce costs while improving risk management, quality and revenue growth. Ready to help us deliver results that improve lives? Join us in making healthcare work better for everyone through people-led, responsible AI while Caring. Connecting. Growing together.\n\nAt Optum Insight, we are building digital p"
+    },
+    {
+      "id": "jsearch_X1hwWHBSWDV6ZWk3LUt3NUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa05TVVdKVmRtZDFRemQ2ZGtoV09UbHdZWEF5TkhkWFpXcEhjVk54UmtkQk9WZExjbTVwVFRoWk1WbHFkamhDTFRKdVZIaG5lRkpLVFdGUFJWbHRjRkpOTFdka01qSTVYMmxqU1ZsQ2QyeGZRVWRIZDFJdFFtWXhVRVZqT1ZaVWVFMVphMWt4UVRSWVpDMUhhbFZhU2tzMmNWSTVRVTVpVWxCa2JHZDVibmhPTlRnd01Ua1NGMFJoUVUxaExXNHpRWEZ5VEd0UVNWQnFTWHBtZDBFd0dpSkJTRTR3UlRkSFdXOUVaMWxUWVU0eFYwOHRhRlEwWDJaSGEyTldSVzAwY1ZoUjpmYTY5YzlhOQ",
+      "role": "Product Manager - Enterprise Resilience",
+      "company": "Sentara Healthcare",
+      "link": "https://jobgether.com/offer/6b069ccb1870ab7f4cc52256-product-manager---enterprise-resilience",
+      "posted_date": "2026-11-24",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 7,
+      "source": "Jobgether",
+      "description_snippet": "This a Full Remote job, the offer is available from: United States, Virginia (USA)\n\nCity/State\nNorfolk, VA\n\nWork Shift\nFirst (Days)\n\nOverview:\nOverview\n\nThe Enterprise Resilience Role helps strengthen the organization’s ability to anticipate, withstand, respond to, recover from, and adapt to cyber, technology, operational, and third-party disruptions. The role connects technical recoverability with business continuity and critical business service outcomes. It partners across Cyber Security, Information Technology, Disaster Recovery, Business Continuity, Emergency Management, business operatio"
+    },
+    {
+      "id": "jsearch_VjgtQTZObEJfNVR2NlBYOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTlOZFY4M1NGRllkRVJNVVZoVVNFSlNjMFJ4VG1WQ1ZVcHhNMkpvWkhWclEzZHlhRlYwTVhGU1pYbEpSRTVIWTNseFNIQlpjMlJqTFdkbFUwOXZRVE5FWlV0Vk0xSlZkamwzTFZvMk5YZFdTVVpUTTJ0M2FYWlNaR0Y0VFhOT1FuaG1WVTV5Vkhsd1ZIZFFkVUptVUdkT1pGa3pla2RhZG1waGJXcGtkbDlUTVZkWU9YY1NGMFpoUVUxaE9VeGZTazl5T0hsamExQnpOazlXYjBGekdpSkJTRTR3UlRkR1ltUm1ZMUppTFMxUWJUSTRSVm80ZG5ocmRESnNaR0ZMTFdSbjpkOWRhYTcyYg",
+      "role": "Principal Product Manager",
+      "company": "Code for America",
+      "link": "https://jobgether.com/offer/6b05051e1870ab7f4cbd6d1d-principal-product-manager",
+      "posted_date": "2026-11-23",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 5,
+      "source": "Jobgether",
+      "description_snippet": "This a Full Remote job, the offer is available from: United States\nCode for America believes government can work for the people, by the people, in the new digital age, and that government at all levels can and should work well for all people. For more than a decade, we’ve worked to show that with the mindful use of technology, we can break down barriers, meet community needs, and find real solutions.\n\nOur employees build and transform government and community tools and services, making them so good they inspire change. We merge the best parts of technology, nonprofit, and government to help su"
+    },
+    {
+      "id": "jsearch_UWZGVmV5VnhIaDkwbkNnbkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTFIYnpsblFtaFVhek00VlV3NE5IUmlSRzloT0hNMlQwbEtjbFpQY2t4S1dWVkVSMk5LUW14bGF6ZE5kR2cxTFZOUlRVWmxjMGROVDJ0NmNuQkpjbVZxVEUxeWRFaEViaTEwZGpOSVVrdHBSRjlqYjBKWFlrMU9SeTFKY1c4d01WVTJTWGRxUVV4UVRHdElZbGRVUm5SR1QydHdWMWxxUkdObmQzQkViMVpQWTJabmJXNFNGMFJoUVUxaExXNHpRWEZ5VEd0UVNWQnFTWHBtZDBFd0dpSkJTRTR3UlRkRmNISm1kbTlYVVhoeFZtWkNRVEl4Um5odGVrOWxkRVEyWlUxQjo2MmFiZDE2Nw",
+      "role": "Product Manager Anderson-Negele Remote, United States Posted an hour ago",
+      "company": "Ralliant",
+      "link": "https://www.jobleads.com/us/job/product-manager-anderson-negele-remote-united-states-posted-an-hour-ago--united-states--e9d3ab7bb230bd54ef9f0b24deddbabe2",
+      "posted_date": "2026-11-24",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 2,
+      "source": "JobLeads",
+      "description_snippet": "Remote## Product ManagerRemote, United StatesFind out how well you match with this jobJob ID: 10767**About the role**We are hiring a Product Manager to own the strategy, roadmap and commercial success of a line of hygienic sensors and instrumentation for the food, beverage and life sciences industries. You will turn customer and market insight into clear product requirements, work hand in hand with engineering to bring products to market, and equip sales to win. This role suits someone who is equally comfortable on a plant floor talking with a process engineer and in a business review defendin"
+    },
     {
       "id": "jsearch_RzNBSVNnd3pGUlJUOFljQUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVkJPT0dKR05raEtlRVZ3YVhOemEzVjNjREpJV1dGdVZsZHZRMEZzWkRjdGNUTjRhVVEwWmxkc2FHaGlMWE4yZG5wUmJHcERWblJQYjA4eVMxUm9ia2gzZGxWMVMyRmZiV05SZFMxeldtTkZNemxNTm1KdFEwdHhabmg2VEdFMU1TMW5aelZ0VFdWMlVuRjFaVEZKUmxOR2RrZDNWMHhGWXpoQ1RHSjBXa2xNY0dOSFVEa1NGbkpGTkV4aExYVXhUamMzV1d0UVNWQXdaa3RLUlZFYUlrRklUakJGTjBaVlZqbFVTVzV6ZFdaVmRtNVVVRmxqWjBkaU16QnViWEp5ZEVFOjA1Nzk5ZGVi",
       "role": "Confluent - Senior Product Manager I - Cloud Gross Margin & Global Expansion - Duvall, Washington,",
@@ -87,34 +143,6 @@
       "description_snippet": "This a Full Remote job, the offer is available from: United States, California (USA), New York (USA)\nAs Marqeta’s Group Product Manager, Core Products (API & Accounts), you will own the Marqeta API and the users, businesses and accounts that every Marqeta product is built on, setting the strategy that decides how fast customers launch and how confidently they scale. You will partner with engineering, architecture, GTM, card networks, sponsor banks and customers. This role typically owns API strategy, governance and versioning, SDKs and abstractions, and the lifecycle of users, businesses and a"
     },
     {
-      "id": "jsearch_S0FJclB5T05xbFdRSXhPSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEF6Y0RoME4zZFdUbnA0YmpnNWRHTjBTMnBOVkZKSFpYRXpUVmR3VDJGZmNHeHBOR1poVW5CWldrWXpVVmQwWVRkTVozcHFjMnQwZEU5RldESnllbWd3Wm1SNVJtTTBSRk5NYmxWcmJYaHRhM1ZqVjNoRFRrRkZja1p0Um5waGRHOHlMVTlUYlVoQ1ZGUTJiWEo2YkVwSk9WbHhYMHhWVEZKV2JGOTROMmRuUkV4RVoyMFNGMXByTkV4aExXSlJSMkpJWXpGelVWQnRORkJIZFZFMEdpSkJTRTR3UlRkSFJsbFZZblo2YlhCNk5VcElOSEJWUlMxRFdYTlpPRjluZERobjowZTgxMjA3MQ",
-      "role": "Sr Product Manager, Platform Data & AI - Remote",
-      "company": "Prod Provider Clin Dec Spprt",
-      "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/sr-product-manager-platform-data-and-ai-remote/34088/103437772928",
-      "posted_date": "2026-11-24",
-      "location": "Eden Prairie, Minnesota",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 7,
-      "source": "UnitedHealth Group",
-      "description_snippet": "Optum Insight is improving the flow of health data and information to create a more connected system. We remove friction and drive alignment between care providers and payers, and ultimately consumers. Our deep expertise in the industry and innovative technology empower us to help organizations reduce costs while improving risk management, quality and revenue growth. Ready to help us deliver results that improve lives? Join us in making healthcare work better for everyone through people-led, responsible AI while Caring. Connecting. Growing together.\n\nAt Optum Insight, we are building digital p"
-    },
-    {
-      "id": "jsearch_X1hwWHBSWDV6ZWk3LUt3NUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEpUWjJOVWVERXhXbGg2TTJORVFubFlWRGQwTjBoaE4zQkhNVEV3VGtGaWRsZEdhMHRGWjNoMU5sWmxZbnBtWjBOWVFWQnNaRGRHUTBGWVRFTnVVazEwWTNocWFWSTVjSGgwTW1Sb01UWnlSQzFJTlhsUFZVcEphMVp5T0hseVptbERibVJ5VlZGRVNXSkhkSHBSZEZkUlRtTlpjbE5vYzBKRFpuUXRibGhVTkhVeFREY1NGMXByTkV4aExXSlJSMkpJWXpGelVWQnRORkJIZFZFMEdpSkJTRTR3UlRkSWMyTnhTMEZmWjB0S0xWSTVOVUppYUMxWFJWVXlORTk1U0Y5bjpmYTY5YzlhOQ",
-      "role": "Product Manager - Enterprise Resilience",
-      "company": "Sentara Healthcare",
-      "link": "https://jobgether.com/offer/6b069ccb1870ab7f4cc52256-product-manager---enterprise-resilience",
-      "posted_date": "2026-11-24",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 7,
-      "source": "Jobgether",
-      "description_snippet": "This a Full Remote job, the offer is available from: United States, Virginia (USA)\n\nCity/State\nNorfolk, VA\n\nWork Shift\nFirst (Days)\n\nOverview:\nOverview\n\nThe Enterprise Resilience Role helps strengthen the organization’s ability to anticipate, withstand, respond to, recover from, and adapt to cyber, technology, operational, and third-party disruptions. The role connects technical recoverability with business continuity and critical business service outcomes. It partners across Cyber Security, Information Technology, Disaster Recovery, Business Continuity, Emergency Management, business operatio"
-    },
-    {
       "id": "jsearch_d3ZXcFA4ZmsxUjIyTjl5b0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVppVW5WUU5EWmlWR1V3UlMxdVF6azJlVlZuU0dFM1IwRnJSbmd5WkhCVVRUZDZVblJUVkZCMFF6RjRXamRWYW0xNVFWcDRXVWRPUlV4dlMwWmhYMGRZVFdwa1lqZHRjbkp5YzBWRGQyMW1XV3QwYTBoWWNHUlZhMGszUVRGc2QxTjVaVmd6Tnpsa1VHZEVjVWRHTWkwd1dFMTVUMEZMZVdOM2FGVkNaelE1WmpCRWIxa1NGMXByTkV4aExXSlJSMkpJWXpGelVWQnRORkJIZFZFMEdpSkJTRTR3UlRkR2QxOUZhSGxoUm5Kd2FIaEhkVUo2VFdsNWFGUmxNemhPTlVObjo0ODQxMTVkMg",
       "role": "Product Manager Lead, Parcel Protection",
       "company": "CWILL",
@@ -143,20 +171,6 @@
       "description_snippet": "Alpaca is seeking a Product Manager to define and drive new product initiatives across derivatives, including futures and prediction markets, for its regulated FCM platform. You will own roadmaps, collaborate with management and stakeholders, and ensure compliance with CFTC/NFA standards.\n\nIdeal candidates bring 5+ years in product management or related fields within financial services or fintech, plus a passion for building scalable custody-free infrastructure."
     },
     {
-      "id": "jsearch_VjgtQTZObEJfNVR2NlBYOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamhZVkhoWGNHNHhhbVp3TFdWMFRGUlZRakpUTUdSUlYwNUVNVU5vVUVodlluVTRZMTlwYkRaaWNUWlVTa05ZTm5vMlR6QTRlRmxLWTAxWFkySkhTRGxrWDBaeWEyZzFYMTlyUlc5aWNHWm1hVFUwT0ZWYU4wOHhNRVJXVDB0amRXWTFhREUwYTJoV1RVdEhNRWxoYXpaYVJVUXpRbnBJVW1SWlRtb3daRTlJYWtzNFdGVVNGMnRGTkV4aExTMU9URjl1VG10UVNWQnJPUzFrT0VFd0dpSkJTRTR3UlRkR2JHNDRlVEZXYTBsT1VpMU5WVkpMT0ZOcVNXbHNTMFZ0T0ZwMzpkOWRhYTcyYg",
-      "role": "Principal Product Manager",
-      "company": "Code for America",
-      "link": "https://jobgether.com/offer/6b05051e1870ab7f4cbd6d1d-principal-product-manager",
-      "posted_date": "2026-11-23",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Jobgether",
-      "description_snippet": "This a Full Remote job, the offer is available from: United States\nCode for America believes government can work for the people, by the people, in the new digital age, and that government at all levels can and should work well for all people. For more than a decade, we’ve worked to show that with the mindful use of technology, we can break down barriers, meet community needs, and find real solutions.\n\nOur employees build and transform government and community tools and services, making them so good they inspire change. We merge the best parts of technology, nonprofit, and government to help su"
-    },
-    {
       "id": "jsearch_VHJtMEFzWTR6Zkk1S3VIQ0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbGxrVld4cFJEaEdiMFpEUWtWc1l6UjBhRUZsWjJ0RGNuUkJjbU5UTm5GckxWTnlRMjh5UzFKd01uRk5iRGQyZWs1NlQxQjJRMDFUWjBsS2FreHZSRzFJTWpWNWVEYzJZbVZ3Y0c5MVJYTkdUbHByVms1TFdrZFBaa2x3VFhVMFltVXdOWGh2ZUZFd2RuRjJWRFEwWmtocVUycGZZeTFTYlVONGFHWnRTR1prV1RCZmVtWVNGbkpGTkV4aExYVXhUamMzV1d0UVNWQXdaa3RLUlZFYUlrRklUakJGTjBkemEzSmpkME5GWHpsMVlYTnZiRWRTTWxOcmNVbzBVbE5TVm5jOmZiNzlhNTk0",
       "role": "Growth Product Manager: Self-Serve Funnels (Remote)",
       "company": "Partner Company",
@@ -169,20 +183,6 @@
       "match_score": 3,
       "source": "JobLeads",
       "description_snippet": "Partner Company is seeking a Growth Product Manager to own the self-serve funnel and drive improvements across signup, trial, activation, paid conversion, and expansion. You will define the roadmap for the website and application interface, align with engineering and design, and push initiatives that capture demand and boost funnel performance in a fully remote, international team.\n\nThis role emphasizes data-driven decisions, experimentation, and collaboration with cross-functional partners to\n\nQualifications\n• 5–8+ years of experience in growth, growth product management, lifecycle marketing,"
-    },
-    {
-      "id": "jsearch_UWZGVmV5VnhIaDkwbkNnbkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVF3U1VrdFVFUXhVRUZwWnpOSVFTMXdWalV3TW1NeGIwZFpXR1ZZZW1KMWVGTkpUQzFpTWkxZlpGVm9hMEpQYVdzNGNVdGlNSFpXUkVSYUxUaE1ORUV4WDJaTWNWUllRVWt5UVMwNVIwZ3dWblJYWHpkNVJHTTVVVVZ4Tm5kemJXZFZZalF5ZGpBNFNHVkRRWGRIWm00eFRraHlVSHBDUzJsUlNFUmlOMlZNY0hKdmFFb1NGMXByTkV4aExXSlJSMkpJWXpGelVWQnRORkJIZFZFMEdpSkJTRTR3UlRkSE1XbFdlR2hZTUVWS0xUWlFPVk4xVUU0eFpFeFBVM1YxVm5Gbjo2MmFiZDE2Nw",
-      "role": "Product Manager Anderson-Negele Remote, United States Posted an hour ago",
-      "company": "Ralliant",
-      "link": "https://www.jobleads.com/us/job/product-manager-anderson-negele-remote-united-states-posted-an-hour-ago--united-states--e9d3ab7bb230bd54ef9f0b24deddbabe2",
-      "posted_date": "2026-11-24",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 2,
-      "source": "JobLeads",
-      "description_snippet": "Remote## Product ManagerRemote, United StatesFind out how well you match with this jobJob ID: 10767**About the role**We are hiring a Product Manager to own the strategy, roadmap and commercial success of a line of hygienic sensors and instrumentation for the food, beverage and life sciences industries. You will turn customer and market insight into clear product requirements, work hand in hand with engineering to bring products to market, and equip sales to win. This role suits someone who is equally comfortable on a plant floor talking with a process engineer and in a business review defendin"
     },
     {
       "id": "jsearch_cVFHYUJaam9KWGtFU1F6TEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV3R0WTFBNGRrWlNkbVJSYW01QlQwMXlRMWR3TW5kblpVUjBaa2t6WldkWWIzaGpTbVJwWTNZd2NWRnJTR0ZFUlhkMFpVczNMVzg0YTJsd2NrdG1VbWR4V2s4MFJHYzFZV3B6UkdWWVdXZG9kamxRUWpKYU56QlhOamd3UlVVeU4xVmZYMUkzY25CS2RWQk9SRVJuWjNsWWIxOXRVVXR6VmxObWFYVklibUYwYTI5NmFXOFNGM0F3TkV4aE5EZEVTSE16Ukd0UVNWQXpOVVJSZDFGRkdpSkJTRTR3UlRkRlNqUktaa1EyTFdoV05uVmpVa2xPWkdVek0wTlJhV0Z6YXpKMzowZDdjNGY5Yg",
