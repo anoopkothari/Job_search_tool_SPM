@@ -1,7 +1,77 @@
 {
-  "last_updated": "2026-11-29T21:58:46.708Z",
-  "total_fetched_today": 4,
+  "last_updated": "2026-12-01T05:21:09.755Z",
+  "total_fetched_today": 5,
   "jobs": [
+    {
+      "id": "jsearch_X0NhVG9UcEdCVWtuV0l2RUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakpOUlZkSVdHSTVRM2t4ZEhCTmJsOXVkMk5uTlVGeFMybHlaR0ZxWjFwMmRrNWlWRTl3TmkxV1V6ZFhNbTFNUTJGYWJXMDJUMjFtZEhkNmVXMDVhRGhKYUVod01HOVNWa2czTFVkWFNFUTRXRUk1ZUhkT1VIVmFUVGswZUhGR2JVeFBORmMzZEdWUVFUQnJWMVV4VEhsQlYzUm5WMFZSTXpGa1ozQnJjakZWU0c0MGJGZ1NGMGhzYTA5aExWZzNRbk5tY20xTVVWQjViMWRtYlZFd0dpSkJTRTR3UlRkR1dXbFphak52ZGtWTFZGUTFZV2xCYldkVVZVa3pha0kzTTFsUjoyN2YwZmZmMg",
+      "role": "Remote Product Manager",
+      "company": "Clerkie",
+      "link": "https://www.talent.com/view?id=648127879513376116",
+      "posted_date": "2026-11-29",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 10,
+      "source": "Talent.com",
+      "description_snippet": "About Clerkie\n\nClerkie is a fintech startup on a mission to democratize financial wellness using the power of artificial intelligence. Launched in 2018, Clerkie began with an app, aiming to help the nearly 123 million underserved Americans in need of financial guidance. Since its inception, the company has expanded its services and now pairs consumer guidance with cutting-edge B2B software. By pairing the two through the Clerkie network, these tools have become the go-to resource for creditors looking to manage loan losses while simultaneously helping millions of borrowers get out of debt.\n\nCl"
+    },
+    {
+      "id": "jsearch_TUU1UTN6MWIyQ0FTc3RyekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVzlsZVRCMFMwOU9hVWRqTTJ4V1EzTkdMVVZKTFdrMmMwVnpjREYzTTA0MFJVTkJRV0l0Ym5wSU1tTlpkbUoyYURWdVlXUkxMVXhYTjFwVGJsSjRRbXhwUjA1Q2RWUlZkRUp0ZFVKUWEyaFJURFpoVjE5amRURjRXa0pOTjBONWJVcEVMWEp6TTJod05tcDJTMUpVUlhJMGRIWTJlR3RZWkhZMlFtRktlamxtVDFJMU5uWVNGMUF4YTA5aE9YVklRalZsWTNCMFVWQjVOMkZFY1ZGSkdpSkJTRTR3UlRkSFZuQjJkRFJLVjBGSFJsRlVhazlqZWpWWFIzSTVSbmxRTVdSQjphYjBlZmFlYg",
+      "role": "Product Manager (Remote)",
+      "company": "GovCIO",
+      "link": "https://richmond.us.expertini.com/job/product-manager-remote-richmond-govcio-5750e51a729b43829bf6fcd98d790c2a105/",
+      "posted_date": "2026-11-25",
+      "location": "Richmond, Virginia",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 8,
+      "source": "Richmond Jobs Expertini",
+      "description_snippet": "United States\nSuitability/Public Trust\nFully remote\nProject/Program Management\n• *Overview**\nGovCIO is currently hiring for a Product Manager to lead the strategy, delivery, and ongoing oversight of a custom‑developed product within the OCC portfolio. This role ensures that product goals, stakeholder needs, and technical execution remain aligned to support mission‑critical outcomes for the program.\nThis position will be a fully remote within the United States position.\n• *Responsibilities**\nCreates integrated project plans for contract deliverables and new products in development projects. Man"
+    },
+    {
+      "id": "jsearch_X1hwWHBSWDV6ZWk3LUt3NUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVnBLVUZrMlozWnRTRTFIUW1oT2FVUnplRUpLTlhkcE9FSjZjRWhSV2tOSVluaEhSbUZXVlRsMFNYVjVkMlpaWWw5Rk1tSllPVWg2YUhoclEzb3RPVnBRVlVWaldFbFphVWxpVmxGbWFHaHRaRmRsVEVadmNUWmlTalJtWWxZdE5UVmtiV0l0ZVVOc1JXdHBlRFV4ZDNvdGEyTlBkR3gwY1hkR1ZEWXpUVkF6TW5Sd2NUQVNGMUF4YTA5aE9YVklRalZsWTNCMFVWQjVOMkZFY1ZGSkdpSkJTRTR3UlRkSGRYRTFiM1UxTm1oSWVrdEdkVWt6VEcxS2RtZDVkVEJUYjJsQjpmYTY5YzlhOQ",
+      "role": "Product Manager - Enterprise Resilience",
+      "company": "Sentara Healthcare",
+      "link": "https://jobgether.com/offer/6b069ccb1870ab7f4cc52256-product-manager---enterprise-resilience",
+      "posted_date": "2026-11-25",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 7,
+      "source": "Jobgether",
+      "description_snippet": "This a Full Remote job, the offer is available from: United States, Virginia (USA)\n\nCity/State\nNorfolk, VA\n\nWork Shift\nFirst (Days)\n\nOverview:\nOverview\n\nThe Enterprise Resilience Role helps strengthen the organization’s ability to anticipate, withstand, respond to, recover from, and adapt to cyber, technology, operational, and third-party disruptions. The role connects technical recoverability with business continuity and critical business service outcomes. It partners across Cyber Security, Information Technology, Disaster Recovery, Business Continuity, Emergency Management, business operatio"
+    },
+    {
+      "id": "jsearch_alY4YW9XUnFNYkdTV0ZhaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEowZVRSWk9VaHlZMjl4TVZBeExXa3dOWGd0ZVRoRlJrOVlWa0ZSYkVGQ05FWlRNRVprTlV0TGFVSTBRemxxUlVoc1UxZ3dVekZ6VFVGU2JXZHJkVVZwU1V4bGJYbFZTVzVwYzFOVlpEUkhVbVYzV2w5c1VHSmpjV05wY3paYWNYWjJhblJtVmtadGNreDNUV0pwYlc1U1dtTlNhalV6ZWxSdU9WZFZTRTVQVlZWR1JXMFNGMGhzYTA5aExWZzNRbk5tY20xTVVWQjViMWRtYlZFd0dpSkJTRTR3UlRkSWNWVjBaalpmWmxSQk9DMXJTblp0TWxsaWR5MWhSRXhaWjJkbjo5ODNiYmJmNg",
+      "role": "Remote Forward-Deployed Product Manager – Benefits SaaS",
+      "company": "Atomic HR",
+      "link": "https://www.jobleads.com/us/job/remote-forward-deployed-product-manager-benefits-saas--alexandria--ef2d8c0b4dc52b390901ad8952c564197",
+      "posted_date": "2026-11-25",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 3,
+      "source": "JobLeads",
+      "description_snippet": "Atomic is a US-based SaaS company delivering public benefits matching across 50 states. We seek a forward-deployed Product Lead who partners with customers to shape solutions, lead delivery teams, and own outcomes from pilot to production.\n\nYou will run discovery, define scope, and decide between configuration, integrations, or reusable platform features, while measuring results after launch and guiding renewals."
+    },
+    {
+      "id": "jsearch_cko4ZEEwdFhoSmRqQ0ZNX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVUUzVjBOd1FtUnNiamxQV1c5T2NVTm9kQzFXZFd0MGJYSmFSa2hmTVVoRWVXSkNjVWwyTmt4RVgyZDZaVzVyTVVJemMzQnNYemxpWm5odFRUSkdNalJmVjJ3eVFUSlZXVVpCUlhWTE56RmxVMTl5TkZGRmRrSmhjRzEzV25RM1VVbFFTSGM0UkUxRVZ6TnJiMk5DVFRFMFVIZzNOVnBDVWxwNk9FVk9lSEpWTTJSMFRXTVNGMUF4YTA5aE9YVklRalZsWTNCMFVWQjVOMkZFY1ZGSkdpSkJTRTR3UlRkR2FEQk9lRlZmUlRoQ1NWRnZWMHQwVUU5VVpsbGZPRmhIVm5sQjpiYTM5N2FiNw",
+      "role": "Remote Product Manager — AI-Driven Lifecycle & Launch",
+      "company": "Harris Computer Corp.",
+      "link": "https://www.jobleads.com/us/job/remote-product-manager-ai-driven-lifecycle-launch--north-carolina--e5dfc27993e6b054d0d18c1243e0b3b8b",
+      "posted_date": "2026-11-26",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 1,
+      "source": "JobLeads",
+      "description_snippet": "Harris Computer Corp. is seeking a Product Manager to guide discovery and development of innovative solutions, bridging technical and non-technical teams to define vision and priorities, and driving from concept to launch.\n\nThis remote opportunity welcomes candidates across North America, emphasizing collaboration with engineers, researchers, and leadership to ensure successful product development and pricing profitability."
+    },
     {
       "id": "jsearch_S0FJclB5T05xbFdRSXhPSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVnBvUm5VNFduQnRibEZDTUZCVmNIbERVeTFUYmxFelUwNUpNM2xmVVhweVgxRndXa1Z6ZG5KdVlXZEhVbFptZERoRFVESXdYMnhqWDBaRWQwNWFVWGRQYjNJMGFsVTJOWE5JTXpOUmR6UjRjR0ZaT1dGMGFIZG1TbEIxUWtJMFJWRXhWa1ZoTnpRek1uZEdTbUpuWldOMFRGQXpOako1ZGxKalh6aFFXSFJtVERSMFlXVVNGMFJoUVUxaExXNHpRWEZ5VEd0UVNWQnFTWHBtZDBFd0dpSkJTRTR3UlRkSGRUQjRhamhuUmtZdE5rVXljRGx1Y1VoNWIzWmFiM2xXTUZsQjowZTgxMjA3MQ",
       "role": "Sr Product Manager, Platform Data & AI - Remote",
@@ -15,20 +85,6 @@
       "match_score": 7,
       "source": "UnitedHealth Group",
       "description_snippet": "Optum Insight is improving the flow of health data and information to create a more connected system. We remove friction and drive alignment between care providers and payers, and ultimately consumers. Our deep expertise in the industry and innovative technology empower us to help organizations reduce costs while improving risk management, quality and revenue growth. Ready to help us deliver results that improve lives? Join us in making healthcare work better for everyone through people-led, responsible AI while Caring. Connecting. Growing together.\n\nAt Optum Insight, we are building digital p"
-    },
-    {
-      "id": "jsearch_X1hwWHBSWDV6ZWk3LUt3NUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa05TVVdKVmRtZDFRemQ2ZGtoV09UbHdZWEF5TkhkWFpXcEhjVk54UmtkQk9WZExjbTVwVFRoWk1WbHFkamhDTFRKdVZIaG5lRkpLVFdGUFJWbHRjRkpOTFdka01qSTVYMmxqU1ZsQ2QyeGZRVWRIZDFJdFFtWXhVRVZqT1ZaVWVFMVphMWt4UVRSWVpDMUhhbFZhU2tzMmNWSTVRVTVpVWxCa2JHZDVibmhPTlRnd01Ua1NGMFJoUVUxaExXNHpRWEZ5VEd0UVNWQnFTWHBtZDBFd0dpSkJTRTR3UlRkSFdXOUVaMWxUWVU0eFYwOHRhRlEwWDJaSGEyTldSVzAwY1ZoUjpmYTY5YzlhOQ",
-      "role": "Product Manager - Enterprise Resilience",
-      "company": "Sentara Healthcare",
-      "link": "https://jobgether.com/offer/6b069ccb1870ab7f4cc52256-product-manager---enterprise-resilience",
-      "posted_date": "2026-11-24",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 7,
-      "source": "Jobgether",
-      "description_snippet": "This a Full Remote job, the offer is available from: United States, Virginia (USA)\n\nCity/State\nNorfolk, VA\n\nWork Shift\nFirst (Days)\n\nOverview:\nOverview\n\nThe Enterprise Resilience Role helps strengthen the organization’s ability to anticipate, withstand, respond to, recover from, and adapt to cyber, technology, operational, and third-party disruptions. The role connects technical recoverability with business continuity and critical business service outcomes. It partners across Cyber Security, Information Technology, Disaster Recovery, Business Continuity, Emergency Management, business operatio"
     },
     {
       "id": "jsearch_VjgtQTZObEJfNVR2NlBYOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTlOZFY4M1NGRllkRVJNVVZoVVNFSlNjMFJ4VG1WQ1ZVcHhNMkpvWkhWclEzZHlhRlYwTVhGU1pYbEpSRTVIWTNseFNIQlpjMlJqTFdkbFUwOXZRVE5FWlV0Vk0xSlZkamwzTFZvMk5YZFdTVVpUTTJ0M2FYWlNaR0Y0VFhOT1FuaG1WVTV5Vkhsd1ZIZFFkVUptVUdkT1pGa3pla2RhZG1waGJXcGtkbDlUTVZkWU9YY1NGMFpoUVUxaE9VeGZTazl5T0hsamExQnpOazlXYjBGekdpSkJTRTR3UlRkR1ltUm1ZMUppTFMxUWJUSTRSVm80ZG5ocmRESnNaR0ZMTFdSbjpkOWRhYTcyYg",
@@ -113,20 +169,6 @@
       "match_score": 9,
       "source": "LinkedIn",
       "description_snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coi"
-    },
-    {
-      "id": "jsearch_TUU1UTN6MWIyQ0FTc3RyekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3BmUm5ocFFYRnFVbVkyVGxvM1NERmllRVZ4U0dZeVRXWkpUVkpsYkRCdlQzQlpjVTU0Tlc1TGNWRlhSMDVxT1dwV1ZYTk9ZVGd4VldwUU5uTnhkRjl5TW1KaWFIRkxiWGhXZWtwcFdYQlZiMGxKVm5ZNVRrSnBWRmRLUWtOeVIwOWxaMFZrUVdwMWFucHplRFJxWVZvMFYxZG9aMGhrVVRCU2VqTkhPUzFxTUhaaExTMFNGMnRGTkV4aExTMU9URjl1VG10UVNWQnJPUzFrT0VFd0dpSkJTRTR3UlRkSVlXVjFVME51WTA5bWRFOTNYMmw1YTBONWNYQTJNbUozVmpCUjphYjBlZmFlYg",
-      "role": "Product Manager (Remote)",
-      "company": "GovCIO",
-      "link": "https://richmond.us.expertini.com/job/product-manager-remote-richmond-govcio-5750e51a729b43829bf6fcd98d790c2a105/",
-      "posted_date": "2026-11-24",
-      "location": "Richmond, Virginia",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 8,
-      "source": "Richmond Jobs Expertini",
-      "description_snippet": "United States\nSuitability/Public Trust\nFully remote\nProject/Program Management\n• *Overview**\nGovCIO is currently hiring for a Product Manager to lead the strategy, delivery, and ongoing oversight of a custom‑developed product within the OCC portfolio. This role ensures that product goals, stakeholder needs, and technical execution remain aligned to support mission‑critical outcomes for the program.\nThis position will be a fully remote within the United States position.\n• *Responsibilities**\nCreates integrated project plans for contract deliverables and new products in development projects. Man"
     },
     {
       "id": "jsearch_RERIc3lwMjA3NlB5dmo1OUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVEZNWnpjeExWWTNSelZJZVV3MVNsVkhVazk2YjI0eGNIWlJXbVl5U1U1NWNVSkhhamxXU3pKTlh6Um1kM2g1TTJ0T01qQlBVVEEyVDBoc2N6RTRWWEJSYTFrMWVqTnBWR2RvWTBkSVVrSnRkR294WWtzMFlUZFNka001T0dnME5GTkRNVkZHUmpObVEwaFVVWGt3Y1RGSlVXSTBRbGsxWjNOQ1gzVnFjR2x5U1c0NFJGOFNGbkpGTkV4aExYVXhUamMzV1d0UVNWQXdaa3RLUlZFYUlrRklUakJGTjBWNFdHVlFabWRQV2tRM2NYTkZaREJQZHpGSFlVSm1UR2hOTjBFOjRhY2Y2NjRl",
@@ -2759,48 +2801,6 @@
       "match_score": 8,
       "source": "LinkedIn",
       "description_snippet": "Confiz is seeking an experienced Senior Product Manager to join one of our largest retail clients in Seattle, WA. This role will lead the Communications Platform (CSP) product, with primary ownership of the ongoing Adobe Journey Optimizer (AJO) migration. It requires strong product management experience across MarTech/CRM/ESP platforms, partnering closely with engineering, Adobe, and business teams to optimize customer communications across email, push, and SMS.\n\nWork Type: Hybrid: Onsite 4 days Per Week, Remote Fridays\n\nWork Schedule: 8:00 AM - 5:00 PM PT\n\nResponsibilities\n\n• Own the remainin"
-    },
-    {
-      "id": "jsearch_Z2Y4ZWlkak9nNTROa0x6TEFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBURnBVVWtSMGFXTm1aazVNWlZSWWFDMVBjRlY2WjJsVGVuVTRSMFZvZGtkSVduUllWbUZ3VlRORGFEZHJYMjltZVZwRmJtSXdTMnRXTkdSVGFHcHBkMHhJT0Zsa09WUnFlRWcxVWpReWFUWndlVEZWVmtwNmVscHdOMDlFZEhwaU1VbFpibmR5TlhZNVVWQTJWRXBUVFU1cU4waHNlV2MxZDNSTlNtMXNYMEl3ZFVsVVRFOFNGMHhGWmtwaGNtWldSM00yZUhCMFVWQTJaVmRXWjFGSkdpSkJSSE55T1daU1NYcFVSVFphYm05bVpYcEtVREp4VjFKNU9YcDJiRVpCVVhCMw",
-      "role": "Product Manager, Platform",
-      "company": "Weld North Education (now Imagine Learning)",
-      "link": "https://jobgether.com/offer/6ac4ce0a8a27695aea311644-product-manager-platform",
-      "posted_date": "2026-10-06",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 10,
-      "source": "Jobgether",
-      "description_snippet": "This a Full Remote job, the offer is available from: United States\n\nDescription\n\nPosition at Imagine Learning\n\nGreat Purpose. Great People. Great Opportunities.\n\nAt Imagine Learning, we Empower Potential - in students, educators, and each other. As the leading provider of digital-first K–12 curriculum solutions, we’re committed to igniting learning breakthroughs that spark curiosity, creativity, and confidence. Every day, our team designs innovative tools that help educators personalize instruction and engage students in meaningful ways. We’re shaping the future of learning through our Curricu"
-    },
-    {
-      "id": "jsearch_aXhkekgyLUlSME9jVEliU0FBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTMk5CVERKQ2VUQmlhVU0wTFhjd1VIUm5SakJyYTJReVdURkhVbkU0VHpkQ1JWUlZTbTlKV1hBeGVVczRZVzlEUW5OdkxURktYMHN4UVRkMlFtazBUbmxwYWpSM1lsZGFNalpTWm5sbVlVUm1lbUpxU0dkWFRuaGpiM3BoT1RoeFkwNHRaRjlJWjNOUVIxTllYM0ZQUXpoNFgwaFlTSHB0UkV4alpWaFJVVmhaVjBkak4zZ1NGMUIyZWtoaGRqTktRM1J4WlRWT2IxQmZZelowYjBGUkdpSkJSSE55T1daUldHTmpka0psVGs0MGJIUkJVMm8yTlRrd2VHMDVMVXBITVZSQg",
-      "role": "Product Manager, Platform",
-      "company": "TrueML Products",
-      "link": "https://jobgether.com/offer/6ac4a3dc8a27695aea304dd0-product-manager-platform",
-      "posted_date": "2026-10-05",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 9,
-      "source": "Jobgether",
-      "description_snippet": "This a Full Remote job, the offer is available from: United States, Indiana (USA)\nWhy TrueML?\n\nTrueML is a mission-driven financial software company that aims to create better customer experiences for distressed borrowers. Consumers today want personal, digital-first experiences that align with their lifestyles, especially when it comes to managing finances. TrueML’s approach uses machine learning to engage each customer digitally and adjust strategies in real time in response to their interactions.\n\nThe TrueML team includes inspired data scientists, financial services industry experts and cus"
-    },
-    {
-      "id": "jsearch_bmFRT19XZHRuYkpnbklnSkFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTVXBQT1hjd0xWUjVXa2t0VmtWTGJFOWtXSGt0VGxCeE9WTnRWbHBaZFdaTlYwTndVRFpxT0dreVpHRjZVMmxUVVROWmFGZGhNV2hTVlRCd1gxOVJUV05MVG1SMlYxVlRaa2RyYm05ZmQwOXBVRXhpV1hWd1pVeGhMVVp6YTFOUFRISk5kR1ZWWkhsbWFHMHRUMUY0TWpCZlJHVlhYM2xsV0c5ZlNIUkpTWEJvU0U0MlRsVVNGMGxRZWtoaGRXWm5SWFJmU0hBNE5GQXlObVUxTFZFd0dpSkJSSE55T1daUlYzaHVWamszZEhONllrNW5PVmhOTldSbmRETnpUMWhLY0ZwQg",
-      "role": "Product Manager- HYBRID- NEWARK- NEW JERSEY",
-      "company": "Broadridge",
-      "link": "https://www.talent.com/view?id=640516599680205715",
-      "posted_date": "2026-10-06",
-      "location": "Newark, Delaware",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 4,
-      "source": "Talent.com",
-      "description_snippet": "At Broadridge weve built a culture where the highest goal is to empower others to accomplish more. If youre passionate about developing your career while helping others along the way come join the Broadridge team.\n\nDetermines customers needs and assesses market competition. Recommends the nature and scope of present and future product lines by reviewing product specifications and requirements; appraising new product ideas and/or product or packaging changes. Brings new products to market by analyzing proposed product requirements and product development programs; preparing return-on-investment"
     }
   ]
 }
