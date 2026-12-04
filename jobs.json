@@ -1,7 +1,49 @@
 {
-  "last_updated": "2026-12-03T16:58:02.990Z",
-  "total_fetched_today": 0,
+  "last_updated": "2026-12-04T22:16:03.113Z",
+  "total_fetched_today": 3,
   "jobs": [
+    {
+      "id": "jsearch_OFZZT2V0TUxlbno5Nm0xQkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbk5yTUdkcmVIRjRXRkJNWTBkelF6WTVOelJSVVdWdloxbzNiR3BXUWtjeWJWRjZia2xRTWtObFlqUXpPVTFYTm05aFZGVnhOMFJ4VWtSSldYbEpNVVJTV1VWNlNqQnlNbXRaUkMxTFFUbGtOVFJRZUd4UE5YZFFkbGhVTm05dVZsaHNYemxPTXpWVWFtOHRNM1pQVUd4MGRIZFVlVFpaYkZoR01WUkJOV3hWVUdoU05FY1NGMjlVYzFSaE5YbFVSVFJRYlRWT2IxQXhOVzAxYjBGM0dpSkJTRTR3UlRkSU5WbGFOV2RRU1hsdFEyZFZaMVpvY1hkcFEyODNZWFpDWVdoMzo3MzFmZTdjMg",
+      "role": "AI Product Manager",
+      "company": "St Jude Children's Research Hospital",
+      "link": "https://www.nature.com/naturecareers/job/12867371/ai-product-manager/",
+      "posted_date": "2026-12-04",
+      "location": "Remote, Oregon",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 10,
+      "source": "Nature",
+      "description_snippet": "Position Summary\n\nThe AI Product Manager serves as the institutional product and relationship lead for identifying, evaluating, and advancing AI products that address high-value business, clinical, administrative, and operational needs at St. Jude. This role translates workflow pain points into clear problem statements, product requirements, business cases, success measures, and practical recommendations; evaluates market and vendor options; prioritizes opportunities; and helps determine which solutions are the best fit for the organization. The successful candidate will work across clinicians"
+    },
+    {
+      "id": "jsearch_ajRiOGUxam5wUHZ6aW9sSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmx3Ykd4R2NXUkVNVll3TFV4eldtNVlSMVkxVFZZNWRUaEZaRnBqVVdGZkxYRk1lRzlEYkVWWWFFSjBiVjluZEVSa2RGQTFXa0pZVkU5WVJXdDRWR293VVd3NGJqRnBSMjlpZDBvMU9FRjJVRTVNT1RnM1RuQlNaVnBpV1hKcmJHaEJaVGxGVEY5UVJIVmhkVTVzVEVwWFQyOVhaVWRRVDB4Ulh6WmFOMmw2ZGpoelprd1NGMjlVYzFSaE5YbFVSVFJRYlRWT2IxQXhOVzAxYjBGM0dpSkJTRTR3UlRkSVltaFJibkJMV21GcmNIWlRXa3N6TmxKTlRWZHdlRU5CVXpabjpjYWM1YTBlNg",
+      "role": "Product Manager, Product Innovation - Remote",
+      "company": "CSAA Insurance Group",
+      "link": "https://builtin.com/job/product-manager-product-innovation-remote/12727849",
+      "posted_date": "2026-12-04",
+      "location": "United States",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 7,
+      "source": "Built In",
+      "description_snippet": "External candidates: In order for your application to be correctly processed please sign-in before you apply\n\nInternal candidates: Please go to Workday and click \"Find Jobs\" link under Career\n\nThank you for considering opportunities with us!\n\nJob Title\nProduct Manager, Product Innovation - Remote\n\nRequisition Number\nR8117 Product Manager, Product Innovation - Remote (Open)\n\nLocation\nArizona - Home Teleworkers\n\nAdditional Locations\nAlabama - Home Teleworkers, Alabama - Home Teleworkers, Arkansas - Home Teleworkers, California - Home Teleworkers, Colorado - Home Teleworkers, Connecticut - Home T"
+    },
+    {
+      "id": "jsearch_aHVmQUc0VkpSdGgwZ0RtTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFZNUVZwTGNHaHdkazVOUTA5ZmRHOW5lSHB1WVc1bWNHZEJSbkl5VnpKQ2JIUmhNRVU0U2tGRFpVOUVWMEZHUjIxUFVrWlpXV1ZwU0dSbmIyNDNRMUk0V1hJNWQyMUpZbGhNZDFaVVdEbFRWRzVqVVhGT1UybE5aVjlHT0dwUU9VVTRkblpWTlRsM1dEQkpla0ZXWjFjemJEZG9NSHBmVDA0MlpYVlVhMU5UWDBRMGFYQVNGMjlVYzFSaE5YbFVSVFJRYlRWT2IxQXhOVzAxYjBGM0dpSkJTRTR3UlRkSVpEVndibUZXVWxCc1JuTkhRM0JHTlVsRGNVSlNVRk0yZG5WbjpjYWM1YTBlNg",
+      "role": "Product Manager, Product Innovation - Remote",
+      "company": "CSAA Insurance Services, Inc.",
+      "link": "https://www.indeed.com/viewjob?jk=3f4d8fca569ff61f",
+      "posted_date": "2026-12-04",
+      "location": "United States",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 7,
+      "source": "Indeed",
+      "description_snippet": "External candidates: In order for your application to be correctly processed please sign-in before you apply\n\nInternal candidates: Please go to Workday and click \"Find Jobs\" link under Career\n\nThank you for considering opportunities with us!\n\nJob Title\nProduct Manager, Product Innovation - Remote\n\nRequisition Number\nR8117 Product Manager, Product Innovation - Remote (Open)\n\nLocation\nArizona - Home Teleworkers\n\nAdditional Locations\nAlabama - Home Teleworkers, Alabama - Home Teleworkers, Arkansas - Home Teleworkers, California - Home Teleworkers, Colorado - Home Teleworkers, Connecticut - Home T"
+    },
     {
       "id": "jsearch_MGRTX2N1NnBldnk0d19kTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV0kzUVc5YVMyRlphV04zTWs4MFlUbFhjWGxaWDJST1JWZzBaWEJLU3pSTExUVkZlR0Z4TW10SVZURTRWalpSVm5aUGIyUlBaM0ZoY0VFemFsZFpOSGhTWkdZd2NHVkNWa1p1T1VSM1lXVkNNVlZFTVhscWJVd3lTVkpVTVZVdE0zWXpRM0ZYU2xwTlJIVmtWbGQwTFdZeFJtaDBURmcwTFVoamRFdGphWE5EYzNselJIRVNGMWRvVFZGaE5YVkhUVFF0Y1hWeU9GQnlORE5PY1ZGTkdpSkJTRTR3UlRkSVJUbDROMXA0U1U5cVMyTnpMVmN4Y1RkT1kweHVSbU4xYWxSUjoyN2YwZmZmMg",
       "role": "Remote Product Manager",
@@ -2759,48 +2801,6 @@
       "match_score": 3,
       "source": "BeBee",
       "description_snippet": "American Express is seeking a Product Manager to drive Accertify's core platform, with a focus on machine learning and reporting capabilities. You will collaborate with customers and cross-functional teams to translate needs into product requirements and measurable value.\n\nYou will partner with engineering, data science, marketing and sales to launch products, track key metrics, and iterate based on feedback to keep delivering outstanding customer experiences."
-    },
-    {
-      "id": "jsearch_RTBmSlgtRnpfcjdZd2pZN0FBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTbUZMVUVOcFdUQjBURlZVVVRGNWMwNVhkalo1YzFoSVgyeElPRjlyTUhObFVVVkdTVlppTWtOS1MzSnlZMmREVmsxVFNuRTBjbWRMYTJwcFpsaDROMTkxYlZOQ1MzQTJTMnhzWVVseWVUSklOVnB4U0V0SlNsUlNORE4zYTNOdk5VVkxiRk56ZFdka2IzSkVUbE5LZUZCWU5YSjBORU0wZDBOSk9VNUVSMHRCTVZwUmFFc1NGekZQUkV4aGREYzBTMlJNU0d0UVNWQjBTMlo2ZVZGRkdpSkJSSE55T1daU1RqQjFkV05NVW14VVNuTlpiV1ZDT1dkVloyODRVRzQxZFRabg",
-      "role": "Senior Product Manager, Test Preparation & Practice",
-      "company": "ACT",
-      "link": "https://www.linkedin.com/jobs/view/senior-product-manager-test-preparation-practice-at-act-4475952990",
-      "posted_date": "2026-10-08",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 2,
-      "source": "LinkedIn",
-      "description_snippet": "At ACT, Your Work Makes a Difference\n\nEducation has power -- a power that changes lives forever. It creates opportunities that lift up individuals, their families, and sparks societal change that echoes through generations to come. From our grassroots we have fought the good fight for inclusivity in education, and we remain devoted to helping anyone who struggles to access that power. This is what matters to us and we must do better -- we've never been more sure of our purpose.\n\nACT team members are part of an organization dedicated to a mission that has never been more important: Helping peop"
-    },
-    {
-      "id": "jsearch_eXRBOTFpRjUtN2daOHE2b0FBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTa280VUVndFUySnRlV2hqWDJaSWVsOU9SRXhFVWpkMGVERlBiVkY0Tldzd1J6bFJWMFZNY2s1RlpHRnBNbkZZUVcxaFJFYzFXbkZrUWtzeVQxcE9SbE5rYjBsblZVRm9ZbnBMVDB4V09YUlNXV0pOV0ZkVlNEZFJTbGxrWm5GQmJtRkxTSEJRZWtSc2NqWlplR2RMY1dsUVFtZEVUV3RETkROS2FqQkVUa1pOTVZsdmEzWVNGeloxUkV4aGNUZHZRVnA2VmpWT2IxQXdYMlZzTmxFMEdpSkJSSE55T1daUk5HcGtlVlZOTTBaMk9UQTVPR1JVVFhKSGNteE5PRnBmU214Mw",
-      "role": "Principal Product Manager – Ads Experiences",
-      "company": "Fetch",
-      "link": "https://jobs.gem.com/fetch/am9icG9zdDrIWXL9Hm1M1OFVSotv8kwV",
-      "posted_date": "2026-10-05",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 2,
-      "source": "Gem",
-      "description_snippet": "About the role\n\nOur Ads Experience teams build on that foundation by expanding how, where, and how often people earn rewards. We create experiences across commerce (including dining, shopping, and offers), as well as rewarded media and surveys. These experiences bring users back, drive business for our partners, and generate sustainable revenue for Fetch. We grow established verticals and incubate new ones, turning emerging opportunities into rewarding everyday habits.\n\nWe’re looking for a Principal Product Manager to lead a portfolio of consumer advertising experiences, combining hands-on pro"
-    },
-    {
-      "id": "jsearch_aDdpR0FSN0dBVk9KNDI4OEFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTbXRaUjBSc1ZFRnFVM3BCT0c1V1ZXSkJWVXR5TXpSTVlVdGZjalYwZVRGQlpXdG1ORk13TFdZd1pVTk9RMGhoYkVsblpEbFRVVTQ1U0VGTWIxZG9iMVpmWlc4d2JYbEtWRjlqZWxKcVRWSnFTWGxXV1VNeFFVVlRORGRLU1hOcFFpMHdaMlZ1WjI1dGRHVnhhVEUxTlZCck1EZDFSamxFY0ZCUVExOUhSVmczTUZkdVpsQVNGeloxUkV4aGNUZHZRVnA2VmpWT2IxQXdYMlZzTmxFMEdpSkJSSE55T1daU2J6UnZkSE5JY3pCNFZqTkdkVEZhY3podVpXeFpRMlZuVkZoMw",
-      "role": "Senior Product Manager, Next Best Action & AI (Healthcare)",
-      "company": "McKesson (CoverMyMeds External Careers)",
-      "link": "https://www.jobleads.com/us/job/senior-product-manager-next-best-action-ai-healthcare--united-states--eb19179095f920a7112bf2368f389d099",
-      "posted_date": "2026-10-06",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 2,
-      "source": "JobLeads",
-      "description_snippet": "McKesson is seeking a Senior Product Manager to own the Next Best Action initiative end-to-end, partnering with Data Science and Data Engineering to build a data-driven decisioning capability across the care journey. You will translate ambiguous, data-rich problems into a clear product strategy and align stakeholders in a large, matrixed organization.\n\nYou will own experimentation and measurement strategy, work with Data Engineering on data foundations, and champion responsible AI in a healthcare"
     }
   ]
 }
