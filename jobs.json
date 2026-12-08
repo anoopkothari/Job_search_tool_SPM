@@ -1,7 +1,63 @@
 {
-  "last_updated": "2026-12-06T22:11:22.284Z",
-  "total_fetched_today": 2,
+  "last_updated": "2026-12-08T03:54:29.702Z",
+  "total_fetched_today": 4,
   "jobs": [
+    {
+      "id": "jsearch_Q1RnUk9WUWZ6Z3FKYlc1Q0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVU4yWjFnd2RHcHBWVTlzYW1WV1YyeFNYMWRPYjJwR2FFWkROMlF6WkdwTE4wZDJXRkoyYVhFMk5YTnhVVGxFYlc5RmMxWllNbTVaTTBSb05VTkpNRE0zTTJwWFgwRXRaRTlHVlhaNFJ6SkJRMUpwUTE5MWEzRllZMHhpUTFGYVJHZGhkMVUxTVdwc00wMVBUM2RQTW1FdGJsQmpkamxuVjFOek55MVlVa05wU25Wc1UwSVNGMlJJT0ZoaE55MVZRVzlxYmpWT2IxQXhZM0pJZDBFNEdpSkJTRTR3UlRkR01XNTFkRmR4T1VsUmNsZEtjVVJXWmw4M1prb3pOR0pHTVZkbjphNTFmZGFlNQ",
+      "role": "Senior Teamcenter Platform Product Manager (Remote Position, US Based)",
+      "company": "Siemens",
+      "link": "https://www.indeed.com/viewjob?jk=e403898e22488bac",
+      "posted_date": "2026-12-05",
+      "location": "United States",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 16,
+      "source": "Indeed",
+      "description_snippet": "We are a leading global software company dedicated to the world of computer aided design, 3D modeling and simulation— helping innovative global manufacturers design better products, faster! With the resources of a large company, and the energy of a software start-up, we have fun together while creating a world class software portfolio. Our culture encourages creativity, welcomes fresh thinking, and focuses on growth, so our people, our business, and our customers can achieve their full potential.\n\nPosition Overview\n\nThe Senior Teamcenter Platform Product Manager defines and drives the vision, "
+    },
+    {
+      "id": "jsearch_OFZZT2V0TUxlbno5Nm0xQkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3BLT0UxRVowOWhlWFZuUzB4TWFFRnRNMEZXY25aVVFtdDJSMWRxTlRWTU9GTkpRVWhRYjBsWlMxZHdPVUl4VWtoUFQwczVVMTg1ZDBKVFprOWphbDluY1dKbFJtWmhVbm90ZURKR2JYbzFaMGhKWmpCcFQzTmpjbU14UWtKdWNtNVNSV0ZIYjBsRVUxWnRlVkJpTFU5WVFuTk5VR1F3VlV0Q1QzUlJWMWxqWWtzMFFtc1NGMlJJT0ZoaE55MVZRVzlxYmpWT2IxQXhZM0pJZDBFNEdpSkJTRTR3UlRkSWJUTjViWEEyVDJ3dGJGRjRRV0Y2TWpGUk5rTXlXSEZoTmxOQjo3MzFmZTdjMg",
+      "role": "AI Product Manager",
+      "company": "St Jude Children's Research Hospital",
+      "link": "https://www.nature.com/naturecareers/job/12867371/ai-product-manager/",
+      "posted_date": "2026-12-02",
+      "location": "Remote, Oregon",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 10,
+      "source": "Nature",
+      "description_snippet": "Position Summary\n\nThe AI Product Manager serves as the institutional product and relationship lead for identifying, evaluating, and advancing AI products that address high-value business, clinical, administrative, and operational needs at St. Jude. This role translates workflow pain points into clear problem statements, product requirements, business cases, success measures, and practical recommendations; evaluates market and vendor options; prioritizes opportunities; and helps determine which solutions are the best fit for the organization. The successful candidate will work across clinicians"
+    },
+    {
+      "id": "jsearch_SEV1dkw1YnBhQ2dYaGZGMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTlLUlZCamIybG1lRVJXWmtzdGFucDRhVEptTW1WMFRrNUVXVGQzVDFWM2RIWmlPV3B4YjNsb1MwUmFlVU5TT0hnNE56TnllV2x1U1VSaFIyazJWelJQYlZkSGRERldWMFo0UTJwbGVIVnpTMDA1YmtkNlRWTjNNbnA0U1hWRlprcHJSMDB4T0RoVmRHdFVla2RGYzFKRlNtWkJja2t6WjNaalZEWjJSWEpHVW5KblJISVNGMlJJT0ZoaE55MVZRVzlxYmpWT2IxQXhZM0pJZDBFNEdpSkJTRTR3UlRkRmRtWTVTMkZoTVVGVVh6WmliR1JKY0VKeVFtdEZWVVJMT1Zkbjo5ZjdiNWU3Yw",
+      "role": "Federal Product Manager: Agile & Impact-Driven",
+      "company": "Accenture PLC",
+      "link": "https://www.jobleads.com/us/job/federal-product-manager-agile-impact-driven--washington--e5909977f5492d7517a283e324e18b6b6",
+      "posted_date": "2026-12-05",
+      "location": "Washington, District of Columbia",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 1,
+      "source": "JobLeads",
+      "description_snippet": "Accenture Federal Services in Washington, DC is seeking a product-minded professional to bridge mission needs with user value and agile delivery. You will own backlog items, define features, and guide teams toward high‑value outcomes for federal clients.\n\nYou'll collaborate with engineers, architects, and delivery leaders, translating complex requirements into actionable user stories while aligning with mission priorities and compliance standards."
+    },
+    {
+      "id": "jsearch_Y0JDb2pWc05icWVaSGcxcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGMwZWxCNFUwZHFlUzA0TVdFeE4ySjBVVTEzTmpOVmVXNVJOM0ZwTUd4VlNVSjZkMjFtVDBkTGVFUktaak5MV1ZWT1dFNHRjMjFOVmtkcVJFZGZZblo1Wm1kelpGZG1SRzlhZW5GU1ExQnJVbFJKVlZWR1ZXMVZWVjlzZUhsSlIyUlNURzkzVUVGaU1qZFROVFF4VjJZdGNHbDJjVkphVlZCMVdWQklRMkpVTlZJMVlWQVNGMlJJT0ZoaE55MVZRVzlxYmpWT2IxQXhZM0pJZDBFNEdpSkJTRTR3UlRkR1ptWXdZME53UmxkcmIzbFRZazlTZURJNUxYSnVXbEF4UVVGUjoxMTM2Yjg4YQ",
+      "role": "Product Manager - Fluid Connectors",
+      "company": "Stauff Corporation",
+      "link": "https://www.simplyhired.com/job/aOnbxAWv_g9ECLAbe8L1NRbiubqpyM1qAsiq9hbUhRt9qjisTLKsxg",
+      "posted_date": "2026-12-03",
+      "location": "Waldwick, New Jersey",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 1,
+      "source": "SimplyHired",
+      "description_snippet": "We are seeking an experienced Product Manager - Fluid Connectors to lead strategy, product development, and technical support for our Fluid Connector product category, including Hydraulic Fittings, Quick Release Couplings, Ball Valves, and Flanges. This role combines technical expertise, business development, and product management to ensure our solutions meet customer needs and market demands while supporting profitable growth.\n\nKey Responsibilities\n• Lead product strategy to improve profitability, productivity, and market growth.\n• Manage the full product lifecycle, from concept and developm"
+    },
     {
       "id": "jsearch_YWZPNFJTZXptbGxmNFlZZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVUpSTjA1cGVWZEhXa2hzWVc0emJUZFVZekJQTVMxV05tSkxSbmRtZUU5QmVWUTBVVUpETFcweFltWlJVbVZDUWxKa1F6SkhNelJMTm5STmJraFNOVU5KUVVoc1VrdDFZbk52VmtjeVdGUk1YM0UyTVhsd2NpMVBlbDl0VFRNMGMyRnhUemt3ZFhCaGN6bGlZaTFLWW1JMVgzbEpPRXhQWmpWM1dIcEZWVEpDTmtkdFJuQVNGMmgwTUZaaE5IWTRTRGMzWlRKeWIxQXlYM2x5TmxGdkdpSkJTRTR3UlRkSGQycElNREZvU3paa1NGaEVaMEpzYW10aVQzbDFhVEZUWjI5bjozYzYwODYyMw",
       "role": "Senior Product Manager, Core Platform, RestorationWorks",
@@ -15,20 +71,6 @@
       "match_score": 12,
       "source": "Monster",
       "description_snippet": "This is a hybrid position which requires 8 days per month in the office. You can be based in any one of our offices in Washington, D.C, London, The Hague or Mexico City.\n\nExisting work authorization is required at the time of application submission as WRI is unable to sponsor any visa work sponsorship for this position. To be eligible for this position in US, you must be a resident of DC, Maryland or Virginia at the start of employment.\n\nAbout the Program: Global Restoration Initiative:\n\nWRI’s Global Restoration Initiative informs, enables, and invests in people restoring degraded land, with i"
-    },
-    {
-      "id": "jsearch_OFZZT2V0TUxlbno5Nm0xQkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamhpWWtkUk9WcGhaRmc0VUhwd1FqbGZXbTR0VnpSVVJrdGxXalZ3UXpsa1gweHFjMUl5VFhGSVRVaGtUV0ZHWHpCelJqWkdPRzlXZFU5clZHWnVNREJyVVVkNlZFZHpkRzVCYW1zd2NYRlVOM1owTm1GM1lXZHdUV1kzVkdkNk9WaDVSRUZsVEhKMVJFSnJNMVpMYzBObFZWaGlOVEphZGt0S1l6VkdVelYwTlMwMk9ESVNGMmgwTUZaaE5IWTRTRGMzWlRKeWIxQXlYM2x5TmxGdkdpSkJTRTR3UlRkSGFrbHVPRzVyWWtsclkwdHFZa0YwY3paSWJFWXpWbDgzYnpabjo3MzFmZTdjMg",
-      "role": "AI Product Manager",
-      "company": "St Jude Children's Research Hospital",
-      "link": "https://www.nature.com/naturecareers/job/12867371/ai-product-manager/",
-      "posted_date": "2026-12-06",
-      "location": "Remote, Oregon",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 10,
-      "source": "Nature",
-      "description_snippet": "Position Summary\n\nThe AI Product Manager serves as the institutional product and relationship lead for identifying, evaluating, and advancing AI products that address high-value business, clinical, administrative, and operational needs at St. Jude. This role translates workflow pain points into clear problem statements, product requirements, business cases, success measures, and practical recommendations; evaluates market and vendor options; prioritizes opportunities; and helps determine which solutions are the best fit for the organization. The successful candidate will work across clinicians"
     },
     {
       "id": "jsearch_S3RGMGVMSmc1dzc5N3dTeEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVGQ2YW5SWFYyVXpUV1ZYVWxGQ1ZsOUdSRkJxTW5ONU5HNDFVbkJ3VFcwdE1saHZTa2M1T0Rsc2FFeHhja2hRZUZoelkxa3dZbTQzT1ROWWVHWkZhVWRqWVUxRlJuVjZWMEpOTTJoSlRUWnVjV1pIYUVNM1ozVjZWV1F6TlZwWk4xRlFTMmRzTVdoQlZTMURkbTU2VnpnNFZFRnFhRVYyWDBoU2VUUkpiV05IUWkxT2NXY1NGekJ2YjFWaExUTk1TWFpYZEdsTVRWQm9XbDlGYzFGUkdpSkJTRTR3UlRkR1JWZFNOV1pQZW1ndFYza3liRmczYW5sSk5GUlVVRzV6WkVkUjpmMTFhOTUzNQ",
@@ -2759,48 +2801,6 @@
       "match_score": 5,
       "source": "Jobright",
       "description_snippet": "Note: The job is a remote job and is open to candidates in USA. Hyland delivers enterprise content and automation solutions that help organizations unlock actionable insights. The Product Manager, Intelligent Document Processing supports feature development and delivery by managing product backlog activities, assessing market opportunities, refining requirements, and contributing to roadmap planning. The role also coordinates launch readiness and develops product resources with cross-functional teams.\n\nResponsibilities\n• Contribute to product innovation by identifying customer needs, market si"
-    },
-    {
-      "id": "jsearch_NlBmZ05PbThZeWt0REpIR0FBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTVkZpTFhKT2RsWk9TSFpKZEd3MWJrTm1aa1l5UjA5WVpXVlBjRXhETWxKMExVVTJUelpEU0ZWVmFtTlVVek5GTm0xMWF6QjJWR3A2UVdKbFV6ZFhVelJUZEhkM1YzVllhMnhGVWxKalYyaHhZMnQxZFhWdVFXZ3RaekF4WW05a1pGVkxlVE5KYVMxNVJXbHlMVEYxUlhCbUxURjFkMEo1VHkxNlZYRnBVa05yY2pOWlRVUVNGemxQUkV4aGNqWnNSblUyYWpWT2IxQnFOMjFMTmtGSkdpSkJSSE55T1daVFdtdGFTbTlaTmtWTGF6bFdZVkZaUlVzMFMwUnBMVWt5Vm01Mw",
-      "role": "Lead Product Manager, Engagement",
-      "company": "Lattice",
-      "link": "https://jobgether.com/offer/6ac5cb248a27695aea35ea50-lead-product-manager-engagement",
-      "posted_date": "2026-10-06",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Jobgether",
-      "description_snippet": "This a Full Remote job, the offer is available from: North America, United States, Canada\nWhat You Will Do\n\nWe are looking for a Lead Product Manager to own the future of Lattice Engagement and help define what great employee listening looks like in the years ahead.\n\nEmployee listening is a critical way HR leaders understand their organizations, build trust with employees, and turn feedback into action. As expectations for listening evolve, Lattice has an opportunity to make Engagement a more strategic, intelligent, and indispensable part of how companies lead.\n\nYou’ll create the long-term str"
-    },
-    {
-      "id": "jsearch_enU1dW1NcnFHR2pBLUNULUFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTamcyV1RWTlpDMTRhRlowUkZwZlNEUjJOMWRGTVhKTVRXSTNZWGd5YUVKb2JUTXlObk5CUW5SSGJqRnpURlF5Um5ONVdXMVJaalpvWldOMWNrRjFURkZoTVdKQk0wcEJUR1pKT0ZWNmRqbFBlVU5HVFZWT1dYQkVPRk5PZGpWaWJXTlNSVmhuYW1aRFgwcGFSazk1Y0ZCTWVHWllkMDAyV1ZCT1JsTldVbEZDWmtsWGFEY1NGemxQUkV4aGNqWnNSblUyYWpWT2IxQnFOMjFMTmtGSkdpSkJSSE55T1daVFZURk9aMnQyT1VJNVdFaExUWEZoUm5wd2FFSkNSbEJPYWtOUg",
-      "role": "Senior Staff Product Manager, Remote Agentic Payments APIs",
-      "company": "VGS",
-      "link": "https://www.jobleads.com/us/job/senior-staff-product-manager-remote-agentic-payments-apis--united-states--ed1299a8f7097509e7ddc9bace78ffde1",
-      "posted_date": "2026-10-08",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "JobLeads",
-      "description_snippet": "VGS seeks a Product Manager to own the roadmap for tokenization APIs and agent-ready payments. You will collaborate with networks, wallets, AI platforms, and merchant partners to translate emerging standards into concrete requirements and scalable integrations.\n\nYou’ll drive end-to-end partnerships, shape product strategy, and help define how agent-initiated transactions are authorized and tokenized across networks, while leveraging VGS’s existing payments infrastructure."
-    },
-    {
-      "id": "jsearch_aS11cTlaMjBuUGU4bmk0dUFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTblJOUVVoNGQxaDFTR0pZZDNFdGIxaEJWa1F4UzNoRFJrMHlWbUZEYVZoNFRYaEpUa0ptUzI1T1JWbHZWa1JxWTFKbFMwNXFUVnBGZWxkaVRGRnZPRFJwZDNaYWVVNHRiVEY2WWpSbFZGOUliMlkyZHpGaE5HbExjbWx0VWxoa2NXOXRSRWxKV1d0RlgyVkNiR0pxWjJwVVRXbElOWGMwTFVKS2RFRlZhVTFrU21wWFUwTVNGME4xU0V4aGRGYzVRalZZUzJ0UVNWQnhjalp0TmxGckdpSkJSSE55T1daVExXVmxNMlJKTlZnNWJrNTVhV040Ukd4SWVHdFlTV2xET1VaQg",
-      "role": "Senior Product Manager, Loyalty",
-      "company": "Expedia Group",
-      "link": "https://careers.expediagroup.com/job/senior-product-manager-loyalty/seattle-wa/R-109310-2/",
-      "posted_date": "2026-10-05",
-      "location": "Seattle, Washington",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Expedia Group | Careers",
-      "description_snippet": "At Expedia Group, we help travelers explore the world, one journey at a time. As a global travel company powered by passionate people, trusted partnerships, and leading technology, we connect travelers, partners, and advertisers through our consumer brands, B2B network, and travel advertising business.\n\nHere, you'll do meaningful work that helps millions of people discover, book, and experience travel with more ease, confidence, and joy. Our five Behaviors-Traveler First, Think Big, Operate with Excellence, Ownership Mindset, and Succeed Together-help foster a supportive environment where peop"
     }
   ]
 }
