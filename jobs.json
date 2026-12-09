@@ -1,7 +1,35 @@
 {
-  "last_updated": "2026-12-08T03:54:29.702Z",
-  "total_fetched_today": 4,
+  "last_updated": "2026-12-09T01:06:30.419Z",
+  "total_fetched_today": 2,
   "jobs": [
+    {
+      "id": "jsearch_ajNLWE94Wk1QWU5LOVhlR0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamRaYzJ0VFFtRlRRbkZMUTBsNk1qTnhWWE0xYm1OaWJYZHZjRXR2Ym1KWWMzUlZhV1p4UWtReFlsRTVPR3Q2ZDNsWlEwTmFiQzFGYTJGRk0ySklSVWxoUW5kVGIyMWtNbGhQVDFsWlNUWkNPREl4VjJOUldXMTZjSFJ0T0ZGNk9EQnFhbkk0V2pOSFZEVm5ibmhwVFZsdlpGRm1iSGRRZDNwMExVUlFWblp5V0haQlJEQVNGMUpoYTFsaE5FOVBUMHBIZG10a1ZWQnljMTl0YTFGUkdpSkJTRTR3UlRkSFFUaGljRWhFT1ZNdFppMUViWE14UzJGWU4zbFZUazFaU0Rabjo5NzE0NzJlOA",
+      "role": "Digital Product Manager",
+      "company": "Core & Main",
+      "link": "https://www.talent.com/view?id=648875879744280251",
+      "posted_date": "2026-12-04",
+      "location": "Hawaii",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 3,
+      "source": "Talent.com",
+      "description_snippet": "Based in St. Louis, Core & Main is a leader in advancing reliable infrastructure™ with local service, nationwide®. As a specialty distributor with a focus on water, wastewater, storm drainage and fire protection products and related services, Core & Main provides solutions to municipalities, private water companies and professional contractors across municipal, non-residential and residential end markets, nationwide. With over 370 locations across the U.S., the company provides its customers local expertise backed by a national supply chain. Core & Main’s 5,700 associates are committed to help"
+    },
+    {
+      "id": "jsearch_SEV1dkw1YnBhQ2dYaGZGMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUZGTm5KbWRVeFdjRmRmZFdsUU5tbHlkMEZvYVRoMFNUUnBSMkpNUzIxbVQxSmlTRmRQVUU1UVNXdDZZMGx3WVc5UVlsbFBXR295ZFROSVEwMUlia2xWVlROUk0wbFlURGg2ZUZFM1V6TTFkVUpsTVVkMWMyUnNSMVE1ZUU1cGMyRkZObGh2WTFKUVNGQk5hMEZzTUV4dFFubG5hekEwVlMxalR6RTJSV2sxVEROa1lYRVNGMUZoYTFsaE5VaGZSSEUyU1dkTVVWQnhZVU5qYlZGM0dpSkJTRTR3UlRkR2JYbGxVbVY1WTBNMmNWZFJhbkZQTmpoamVYSmtZMlJvWlRkUjo5ZjdiNWU3Yw",
+      "role": "Federal Product Manager: Agile & Impact-Driven",
+      "company": "Accenture PLC",
+      "link": "https://www.jobleads.com/us/job/federal-product-manager-agile-impact-driven--washington--e5909977f5492d7517a283e324e18b6b6",
+      "posted_date": "2026-12-05",
+      "location": "Washington, District of Columbia",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 1,
+      "source": "JobLeads",
+      "description_snippet": "Accenture Federal Services in Washington, DC is seeking a product-minded professional to bridge mission needs with user value and agile delivery. You will own backlog items, define features, and guide teams toward high‑value outcomes for federal clients.\n\nYou'll collaborate with engineers, architects, and delivery leaders, translating complex requirements into actionable user stories while aligning with mission priorities and compliance standards."
+    },
     {
       "id": "jsearch_Q1RnUk9WUWZ6Z3FKYlc1Q0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVU4yWjFnd2RHcHBWVTlzYW1WV1YyeFNYMWRPYjJwR2FFWkROMlF6WkdwTE4wZDJXRkoyYVhFMk5YTnhVVGxFYlc5RmMxWllNbTVaTTBSb05VTkpNRE0zTTJwWFgwRXRaRTlHVlhaNFJ6SkJRMUpwUTE5MWEzRllZMHhpUTFGYVJHZGhkMVUxTVdwc00wMVBUM2RQTW1FdGJsQmpkamxuVjFOek55MVlVa05wU25Wc1UwSVNGMlJJT0ZoaE55MVZRVzlxYmpWT2IxQXhZM0pJZDBFNEdpSkJTRTR3UlRkR01XNTFkRmR4T1VsUmNsZEtjVVJXWmw4M1prb3pOR0pHTVZkbjphNTFmZGFlNQ",
       "role": "Senior Teamcenter Platform Product Manager (Remote Position, US Based)",
@@ -29,20 +57,6 @@
       "match_score": 10,
       "source": "Nature",
       "description_snippet": "Position Summary\n\nThe AI Product Manager serves as the institutional product and relationship lead for identifying, evaluating, and advancing AI products that address high-value business, clinical, administrative, and operational needs at St. Jude. This role translates workflow pain points into clear problem statements, product requirements, business cases, success measures, and practical recommendations; evaluates market and vendor options; prioritizes opportunities; and helps determine which solutions are the best fit for the organization. The successful candidate will work across clinicians"
-    },
-    {
-      "id": "jsearch_SEV1dkw1YnBhQ2dYaGZGMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTlLUlZCamIybG1lRVJXWmtzdGFucDRhVEptTW1WMFRrNUVXVGQzVDFWM2RIWmlPV3B4YjNsb1MwUmFlVU5TT0hnNE56TnllV2x1U1VSaFIyazJWelJQYlZkSGRERldWMFo0UTJwbGVIVnpTMDA1YmtkNlRWTjNNbnA0U1hWRlprcHJSMDB4T0RoVmRHdFVla2RGYzFKRlNtWkJja2t6WjNaalZEWjJSWEpHVW5KblJISVNGMlJJT0ZoaE55MVZRVzlxYmpWT2IxQXhZM0pJZDBFNEdpSkJTRTR3UlRkRmRtWTVTMkZoTVVGVVh6WmliR1JKY0VKeVFtdEZWVVJMT1Zkbjo5ZjdiNWU3Yw",
-      "role": "Federal Product Manager: Agile & Impact-Driven",
-      "company": "Accenture PLC",
-      "link": "https://www.jobleads.com/us/job/federal-product-manager-agile-impact-driven--washington--e5909977f5492d7517a283e324e18b6b6",
-      "posted_date": "2026-12-05",
-      "location": "Washington, District of Columbia",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 1,
-      "source": "JobLeads",
-      "description_snippet": "Accenture Federal Services in Washington, DC is seeking a product-minded professional to bridge mission needs with user value and agile delivery. You will own backlog items, define features, and guide teams toward high‑value outcomes for federal clients.\n\nYou'll collaborate with engineers, architects, and delivery leaders, translating complex requirements into actionable user stories while aligning with mission priorities and compliance standards."
     },
     {
       "id": "jsearch_Y0JDb2pWc05icWVaSGcxcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGMwZWxCNFUwZHFlUzA0TVdFeE4ySjBVVTEzTmpOVmVXNVJOM0ZwTUd4VlNVSjZkMjFtVDBkTGVFUktaak5MV1ZWT1dFNHRjMjFOVmtkcVJFZGZZblo1Wm1kelpGZG1SRzlhZW5GU1ExQnJVbFJKVlZWR1ZXMVZWVjlzZUhsSlIyUlNURzkzVUVGaU1qZFROVFF4VjJZdGNHbDJjVkphVlZCMVdWQklRMkpVTlZJMVlWQVNGMlJJT0ZoaE55MVZRVzlxYmpWT2IxQXhZM0pJZDBFNEdpSkJTRTR3UlRkR1ptWXdZME53UmxkcmIzbFRZazlTZURJNUxYSnVXbEF4UVVGUjoxMTM2Yjg4YQ",
@@ -2787,20 +2801,6 @@
       "match_score": 7,
       "source": "ClimateTechList",
       "description_snippet": "Crusoe is on a mission to accelerate the abundance of energy and intelligence. As the only vertically integrated AI infrastructure company built from the ground up, we own and operate each layer of the stack — from electrons to tokens — to power the world's most ambitious AI workloads. When you join Crusoe, you join a team that is building the future, faster.\n\nWe're in the midst of the greatest industrial revolution of our time. The demand for AI compute is boundless, and power is a bottleneck. We're solving that — with an energy-first approach that makes AI infrastructure better for the world"
-    },
-    {
-      "id": "jsearch_dGpxeVJaU0U1aHVLVWU4TUFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTMGxPTldrMGNqWnFjR05XVUhCRGRFUkVWRUoyWTA5M2JUZ3hNbVZVUjJ0TFZITlNOMDEzUzFaclRWaHdhMWRUYkVSWGFrRTBlblpZZUZOU1R6bGFSekZQWjBwdFltUTNjRmcwVkRRek9IQnBTV1pxYjI1c1oyaDRkVzlaU2t0eWRqSnNiMU5XYldWallUQnRaa1ZWWVUxa1dHTkxibEJhVDBkZmRFTlRPR1JmUVVwcmQyWVNGeloxUkV4aGNUZHZRVnA2VmpWT2IxQXdYMlZzTmxFMEdpSkJSSE55T1daU1ltbEdhbUZvWlVSVFdIY3pTbFpTYVZaMFN6TkNURk5sU2xWbg",
-      "role": "[Remote] Product Manager Intelligent Document Processing",
-      "company": "Hyland",
-      "link": "https://jobright.ai/jobs/info/6a74fa5c37da8525e8cdbc0b",
-      "posted_date": "2026-10-04",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Jobright",
-      "description_snippet": "Note: The job is a remote job and is open to candidates in USA. Hyland delivers enterprise content and automation solutions that help organizations unlock actionable insights. The Product Manager, Intelligent Document Processing supports feature development and delivery by managing product backlog activities, assessing market opportunities, refining requirements, and contributing to roadmap planning. The role also coordinates launch readiness and develops product resources with cross-functional teams.\n\nResponsibilities\n• Contribute to product innovation by identifying customer needs, market si"
     }
   ]
 }
