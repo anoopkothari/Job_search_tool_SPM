@@ -1,9 +1,37 @@
 {
-  "last_updated": "2026-12-11T07:23:36.982Z",
-  "total_fetched_today": 2,
+  "last_updated": "2026-12-12T07:19:56.071Z",
+  "total_fetched_today": 3,
   "jobs": [
     {
-      "id": "jsearch_WjBCSW5CTHFyVTh3elFuOEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmRHYXkxdVUxRkRjbHAwTVRobU1WVk5hbWQyYkhoU1IwWkVVa2Q1TkRoWWFGVllOakpzVjFSTVNGcG1hVmRZVDJscWFUUnVSMVl3ZDJNMlUydGpUMnBoVW1OdlVqQnRURFl3Vm5ReFFtRmtOVXBuVW1OQ1pYRTRjVVZNVkZWQlgxcE5UbmxpYnpGa1lYRktPRE5GUlhoVExUUTVNSGR3Y1dGZmNteFFOSGhYYlc5blUwZ1NGemx4VVdKaExUWjBSWEpoYURWT2IxQm5kRzFWZFVGSkdpSkJTRTR3UlRkSWEwTTBSekpPTlhJNU4wUnNlREI2UjJwSFEyZDZNVEpTVVhCMzo1NGUyODczYg",
+      "id": "jsearch_WGJkQTRhQkxJMVN1VkNoNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV1ZmUjJSeWJsUjZVM1pIYXpOTWVHRnhZbVZGZFdWblNXWnZPWHBqWmt4dU1taGtRMDVWVEdJeU1GSXlja2x3WW05RE5uVXlXbFJWWlRoSFJXeHdTMjVZV0dOSGVqZFpRVkZZZFVOQ05WTXRSa2haTjFaWldFaGhkRmN5U0cxMFdVRlZWVzFvYlMxcWJuaHdRa1JOTldSMU1VVjVjek5rTldOVk5YbHhiVmxEWHpsMWIwVVNGMnhRVldOaFgzVTNSa3hMZFRWT2IxQXljRXQwT0ZFMEdpSkJTRTR3UlRkSVUyZHVNM1IyTVRKQ05uQjJabVJ4ZEZWdVVWRnhXRTVUTTA5Ujo0ZmM4OGYyNw",
+      "role": "Product Manager, Technical - Customer Information Domain",
+      "company": "T-Mobile USA, Inc.",
+      "link": "https://www.recruit.net/job/product-manager-technical-customer-information-jobs/BD052D7C197A9245",
+      "posted_date": "2026-12-11",
+      "location": "Washington, District of Columbia",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 15,
+      "source": "Recruit.net",
+      "description_snippet": "At T-Mobile, we invest in YOU! Our Total Rewards Package ensures that employees get the same big love we give our customers. All team members receive a competitive base salary and compensation package - this is Total Rewards. Employees enjoy multiple wealth-building opportunities through our annual stock grant, employee stock purchase plan, 401(k), and access to free, year-round money coaches. That’s how we’re UNSTOPPABLE for our employees!\nJob Overview\nAre you ready to join the Un-carrier movement?\nThis role is essential for managing technical products that meet specific business goals and cu"
+    },
+    {
+      "id": "jsearch_am9fRzMzcnR5elE1WFdUSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFF0Ukdaa1dWOHpNa1Z1VUhadFJUQTFlRVoyV2xGa1JYRktOWHBmTlZsUVNXSndlRWRTUkhKdGVteEZaRmh1WldKYVZ6RmlObkZRUldWck9EbEVNM3BPUkRaWGMxaEhZazg0VW5KRmJHNVZXRFpuY3pKUVUyeDRkalZ2VlRoUWRUUklTMlpPTUVRM05TMDJSMTk2VEZKeGRFVTFTSGxqWTFWTGQzYzJRamhUVEdZME56a1NGMnhRVldOaFgzVTNSa3hMZFRWT2IxQXljRXQwT0ZFMEdpSkJTRTR3UlRkSVdEVmtaV1E1VW1wS2NFSk5OMFZzV214WmRtaGZWblZSWW5KUjo5NWExOTM2Ng",
+      "role": "Senior Product Manager, AI",
+      "company": "ServiceTrade",
+      "link": "https://www.talent.com/view?id=649932107546627305",
+      "posted_date": "2026-12-11",
+      "location": "Delaware",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 13,
+      "source": "Talent.com",
+      "description_snippet": "Position Description:\n\nAt ServiceTrade, you’ll build technology that matters — for your career, your team, and the thousands of commercial contractors who rely on our platform every day. We’re on a mission to partner with commercial trades to deliver technology that enhances technician productivity, improves customer experiences, and drives scalable growth.\n\nStella is our family of AI agents embedded in ServiceTrade, including Stella Schedule, Stella Invoice and Stella Collect. Each agent takes on a part of the commercial service job lifecycle and produces measurable business outcomes.\n\nStella"
+    },
+    {
+      "id": "jsearch_WjBCSW5CTHFyVTh3elFuOEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmw1UWxkR2VERmhkRnBtUVVkcVYwZ3hPV041TldGQlVtUXpOa1V0UkU5T0xUQjNTalJJY1dad01pMVlVa0U1U0VWdFpXNHRYM1IzU1hFNWMxZDVTa0YxYzJsTFQxRTFhbUZSTkZkVFVHaHpiSFZyWkRWSWRFSTVWM3BwZG1sTFpuQm1SemhpU1VWeVpqQndWMWgzV2tSamNtZFFTMVI2T1hocWVtcExaVlZJV1dKTWRWSVNGMnhRVldOaFgzVTNSa3hMZFRWT2IxQXljRXQwT0ZFMEdpSkJTRTR3UlRkSVJVbzBZbTR5UWkxSVJERm9iRGRDVTNKalJqSkVZUzFqY1RGbjo1NGUyODczYg",
       "role": "Remote Product Manager, Payments CRM & Reporting",
       "company": "Nmi",
       "link": "https://www.talent.com/view?id=649510432902944443",
@@ -2773,34 +2801,6 @@
       "match_score": 1,
       "source": "BeBee",
       "description_snippet": "MSI is seeking a Product Manager to partner with cross‑functional teams to develop and launch new insurance products for the Renters segment. You will analyze performance, regulatory filings, and profitability to drive growth.\n\nReporting to the Renters National Head of Product, you will craft roadmaps, evaluate market opportunities, and lead initiatives across data, compliance, and distribution to strengthen MSI’s market position."
-    },
-    {
-      "id": "jsearch_aFE1RjVDUkl4MHNpRnpwb0FBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTVlJpWm1aNWFtUkZPWEpYYlc1Q2FVbG9SM1JXUTFSTlRHOXJMWGh1ZFRCVWJrcFZjMVJqYUVKNU0wcFpRVEl0TlUxWlV6aHFhbkJXTTJwVlFXdDZSMGxNYW5CRE0xRmpVQzFwYVRaWFpFaElVVU5OVkVad1pqTk1jR2t5YTBsSlp6WnpRalJuWWpZMmJXUnpWVlZ3ZW5Sak5GZEhUblpzUlZveFEyVnhPSHB5TTBoeExYVVNGM2gxUkV4aGMybFRSblF0TjJ0UVNWQmZPV0o0WjFFMEdpSkJSSE55T1daU09FaFhXVE5SWVU5TFJsOVNiMVZwYVhCd1JFdE1aR00zYkVoQg",
-      "role": "Senior Product Manager, Lumina Data Platform",
-      "company": "Jobgether",
-      "link": "https://bebee.com/us/jobs/senior-product-manager-lumina-data-platform-jobgether-remote-or-united-states--jobgoal-23672_ED119906F8D531FFBA242D1FFC53C524",
-      "posted_date": "2026-10-09",
-      "location": "Remote, Oregon",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 13,
-      "source": "BeBee",
-      "description_snippet": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Senior Product Manager, Lumina Data Platform based in the United States.\n\nLead the evolution of a cloud-native data platform that powers product development, analytics, data science, AI, and operational teams across an organization.\n\nAs Senior Product\n\nManager, you will own data sourcing strategy and the experience of internal teams that depend on reliable, accessible, and trustworthy data. You will determine which data sources to integrate, establish standards for "
-    },
-    {
-      "id": "jsearch_YTZrcS1zaUVMeXlTamNodEFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBURXhhVWtoaU1ua3hiMnBWYVRSWFYxRmxjbUZQVjI5Sk1GOVRSbmxQTTNCQ01tbDBOVkUxYUVSMWRWQTVSa1ZwUzJaVVMzZzNjRTkzWDJad1EyWjZVbkZ5ZFRWSlgweGtNblpxYlRCMWREa3dTbkl3TlVSdFRtdFpNRW8xVm5aMmNqUnBkV2hJUTFweFVXMUlRVFpSTmtOVGFucE9ibkZOVFdKcFF6Uk1MVUUyVDNkR1YxUVNGMjVQUkV4aGRubHhUamhIZWpWT2IxQXpiMjFLTmtGbkdpSkJSSE55T1daUlJURjZaMmhyV0ZoT09ETlVVV2g0WkVSWE5qZ3dNRlJNVjBKMw",
-      "role": "Product Manager- Data Acceleration",
-      "company": "SAS",
-      "link": "https://jobgether.com/offer/6aca928f49c73d7b9969a430-product-manager--data-acceleration",
-      "posted_date": "2026-10-10",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 8,
-      "source": "Jobgether",
-      "description_snippet": "This a Full Remote job, the offer is available from: United States, North Carolina (USA)\n\n:\n\nProduct Manager- Data Acceleration- Hybrid, Cary, North Carolina or Glasgow, Scotland or remote in EST time zone\n\nWe’re a leader in data and AI. Through our software and services, we inspire customers around the world to transform data into intelligence - and questions into answers.\n\nIf you're looking for a dynamic, fulfilling career with flexibility and a world-class employee experience, you'll find it here. We're recognized around the world for our inclusive, meaningful culture and innovative technol"
     }
   ]
 }
