@@ -1,7 +1,35 @@
 {
-  "last_updated": "2026-12-12T07:19:56.071Z",
-  "total_fetched_today": 3,
+  "last_updated": "2026-12-13T05:46:21.672Z",
+  "total_fetched_today": 2,
   "jobs": [
+    {
+      "id": "jsearch_WjBCSW5CTHFyVTh3elFuOEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXVXhsT0U0MlRGRlJWMlJRY1RWdVgwNXhlRTlQWlhRMWJ6bGxUekpmVDE5Mk0xWjJVazFKTmsxSlRqUmFUa2RhYjFKWmR6Y3pWbU5UVFV3NU1ISTRWVmxJUlhaVE1WZHJTMDVwZFZZNFQxUk1iWHBNZERkek1rWlpMWFZpYW05elNubHZUa05WWW5OYVptbDBUSHBHY1RjMFNGTlZVbVI0T0ZjMWF5MDBkWGhzYzJac1pFOFNGa3Q2UldWaE9GaFRSMHRMZUhGMGMxQXlkbkZTWlVFYUlrRklUakJGTjBWTWIxbFRaV3hZT0dreVMxcEVaRlJxTW5wblJucGZUVlJsZWxFOjU0ZTI4NzNi",
+      "role": "Remote Product Manager, Payments CRM & Reporting",
+      "company": "Nmi",
+      "link": "https://www.talent.com/view?id=649510432902944443",
+      "posted_date": "2026-12-08",
+      "location": "United States",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 12,
+      "source": "Talent.com",
+      "description_snippet": "NMI is looking for a Product Manager, Payments CRM & Reporting to own the core of Merchant Central (formerly IRIS CRM), the merchant management platform that ISOs, ISVs, banks and payfacs use to run their payments business end to end. You own how partners manage leads, merchants, helpdesk and communications across their portfolio, and how they access their data and turn it into insight they act on to grow their payments business.\n\nMerchant Central is the system of record for a partner's business: lead pipeline, merchant accounts and maintenance, helpdesk, users and permissions, bulk email and "
+    },
+    {
+      "id": "jsearch_QmREMnpCSVhPUk9WWnl4SEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXWE4wT1Mxa1UyZFdURnBaTVhGT2IwZHZUSGRsUlhOTVpFNVhZWFp5YW01dGRGWnZTVFZ4ZVVwa1EzTk9lVTFMZEVjMU1HYzBkWFJNV25SalQwRTRURzl5YW0xcVNYWTBTbFIwVmkxYVEyeElPRTVmTjIwMWVFUm9iRzVMYlRSRllYWjFWRlJGTjNodGVFVnVTRVZWUzJKRVp5MHRPVTV0VVVwaU5HMUtlVEptTUdscWVFZ1NGa3Q2UldWaE9GaFRSMHRMZUhGMGMxQXlkbkZTWlVFYUlrRklUakJGTjBaZmMyVkNUWHBMWDJZelpIbEhkVTFLVVMxcVRESldWbVJ1Um1jOjRlMjBhNDFh",
+      "role": "Remote [Senior/Principal] Product Manager, AI Product Operations & Enablement",
+      "company": "Macmillan",
+      "link": "https://www.talent.com/view?id=649023313445328571",
+      "posted_date": "2026-12-07",
+      "location": "United States",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 5,
+      "source": "Talent.com",
+      "description_snippet": "Macmillan is one of the Big 5 Publishers, home to imprints including Farrar, Straus and Giroux, St. Martin's, Flatiron, Celadon, Henry Holt and Tor.\n\nMore of what we build now faces readers, authors, librarians and booksellers directly, and AI is changing how fast a small team can build, test and learn. We want to be at the forefront of that change, not catching up to it. This is a rare opportunity to help shape how a product and engineering team works in the AI era, and to make sure the time it saves goes into getting closer to our customers.\n\nThis is a role for someone who is already buildin"
+    },
     {
       "id": "jsearch_WGJkQTRhQkxJMVN1VkNoNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV1ZmUjJSeWJsUjZVM1pIYXpOTWVHRnhZbVZGZFdWblNXWnZPWHBqWmt4dU1taGtRMDVWVEdJeU1GSXlja2x3WW05RE5uVXlXbFJWWlRoSFJXeHdTMjVZV0dOSGVqZFpRVkZZZFVOQ05WTXRSa2haTjFaWldFaGhkRmN5U0cxMFdVRlZWVzFvYlMxcWJuaHdRa1JOTldSMU1VVjVjek5rTldOVk5YbHhiVmxEWHpsMWIwVVNGMnhRVldOaFgzVTNSa3hMZFRWT2IxQXljRXQwT0ZFMEdpSkJTRTR3UlRkSVUyZHVNM1IyTVRKQ05uQjJabVJ4ZEZWdVVWRnhXRTVUTTA5Ujo0ZmM4OGYyNw",
       "role": "Product Manager, Technical - Customer Information Domain",
@@ -29,20 +57,6 @@
       "match_score": 13,
       "source": "Talent.com",
       "description_snippet": "Position Description:\n\nAt ServiceTrade, you’ll build technology that matters — for your career, your team, and the thousands of commercial contractors who rely on our platform every day. We’re on a mission to partner with commercial trades to deliver technology that enhances technician productivity, improves customer experiences, and drives scalable growth.\n\nStella is our family of AI agents embedded in ServiceTrade, including Stella Schedule, Stella Invoice and Stella Collect. Each agent takes on a part of the commercial service job lifecycle and produces measurable business outcomes.\n\nStella"
-    },
-    {
-      "id": "jsearch_WjBCSW5CTHFyVTh3elFuOEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmw1UWxkR2VERmhkRnBtUVVkcVYwZ3hPV041TldGQlVtUXpOa1V0UkU5T0xUQjNTalJJY1dad01pMVlVa0U1U0VWdFpXNHRYM1IzU1hFNWMxZDVTa0YxYzJsTFQxRTFhbUZSTkZkVFVHaHpiSFZyWkRWSWRFSTVWM3BwZG1sTFpuQm1SemhpU1VWeVpqQndWMWgzV2tSamNtZFFTMVI2T1hocWVtcExaVlZJV1dKTWRWSVNGMnhRVldOaFgzVTNSa3hMZFRWT2IxQXljRXQwT0ZFMEdpSkJTRTR3UlRkSVJVbzBZbTR5UWkxSVJERm9iRGRDVTNKalJqSkVZUzFqY1RGbjo1NGUyODczYg",
-      "role": "Remote Product Manager, Payments CRM & Reporting",
-      "company": "Nmi",
-      "link": "https://www.talent.com/view?id=649510432902944443",
-      "posted_date": "2026-12-08",
-      "location": "United States",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 12,
-      "source": "Talent.com",
-      "description_snippet": "NMI is looking for a Product Manager, Payments CRM & Reporting to own the core of Merchant Central (formerly IRIS CRM), the merchant management platform that ISOs, ISVs, banks and payfacs use to run their payments business end to end. You own how partners manage leads, merchants, helpdesk and communications across their portfolio, and how they access their data and turn it into insight they act on to grow their payments business.\n\nMerchant Central is the system of record for a partner's business: lead pipeline, merchant accounts and maintenance, helpdesk, users and permissions, bulk email and "
     },
     {
       "id": "jsearch_YU0tQy1EUzN4YUlRUnNQMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEJqYVhwR1dtdzVOWEk0TWtSUlZ6TjFiVEJpYkdGRUxWUm5hSGsxV0cxMU5qWlpNazFPWTA5eFEwOHRUakZmWWkxeGEyOTFNRmwxVEdWWFVtcHhXRXB4YzNsdWIwZHRTMjV0Wm01RFZIWnNWazlJVVRGSlpYQnlkRGxOZDB4RFlsQlZUakZMYmprM1NrWklOMUZKUWxWRFMycDZSWGRoTTIxVFYwbHRlV3RQY1hWdVVIUVNGemx4VVdKaExUWjBSWEpoYURWT2IxQm5kRzFWZFVGSkdpSkJTRTR3UlRkSVF6QkNSV2RxWkdseFZGZzRhV3RSUnpaYVgxcGZjRFV6TUhoMzo0ZTIwYTQxYQ",
@@ -2787,20 +2801,6 @@
       "match_score": 1,
       "source": "JobLeads",
       "description_snippet": "GAINSCO is seeking a data-driven State Product Manager to manage 2–4 states with full P&L responsibility. The role blends pricing strategy, regulatory filings, and cross-functional collaboration to drive profitability in a competitive market.\n\nYou will own state performance, present to senior leadership, and develop analyses using Power BI to support pricing decisions and product enhancements. Remote-friendly role with travel as needed."
-    },
-    {
-      "id": "jsearch_cGlNUGJwQTdFaXdSWlYyakFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTMGwwYWpFMWVGRkROV1ExTFhWMk1WOUtPRWsyUVVab1dEaHJkakY2V1VWQ2VtNXdaRmxpWmtGNU5YZG1jMVJMVjNoU2FYWnJjVjluTURWVFYwaDRlbEE0V1hOWlNtSm1Talo2ZVVSTmJFSnNjemRZYzBzeWExOHpRMjR3ZW1aWFVVMWpPRUZQZWxSbWFHcGpXbTVUZDJKSE0yeFRSemhRUWpGbFRGbEVhV2hEWkdkTU1Vd1NGMHhHTTA1aGNFeHRUSEoyZURkTk9GQm9PRzFvTFVGTkdpSkJSSE55T1daVVpGUldkM3BvY2xReFIzZFJjRFZhVjI1clVXdEVVamgyUzNwMw",
-      "role": "Remote Product Manager - Insurance & Growth",
-      "company": "Msimga",
-      "link": "https://bebee.com/us/jobs/remote-product-manager-insurance-growth-msimga-kentucky--jooble--1284143700768586512",
-      "posted_date": "2026-10-12",
-      "location": "Ashland, Kentucky",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 1,
-      "source": "BeBee",
-      "description_snippet": "MSI is seeking a Product Manager to partner with cross‑functional teams to develop and launch new insurance products for the Renters segment. You will analyze performance, regulatory filings, and profitability to drive growth.\n\nReporting to the Renters National Head of Product, you will craft roadmaps, evaluate market opportunities, and lead initiatives across data, compliance, and distribution to strengthen MSI’s market position."
     }
   ]
 }
