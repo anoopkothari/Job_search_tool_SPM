@@ -1,20 +1,90 @@
 {
-  "last_updated": "2026-12-19T18:59:13.731Z",
-  "total_fetched_today": 4,
+  "last_updated": "2026-12-20T18:58:44.218Z",
+  "total_fetched_today": 6,
   "jobs": [
     {
-      "id": "jsearch_Wml6RFQ1QWdMUS1JaVc4OUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbmRoYzNkeFUza3dPVVZ4YVc5clNrSkxjbUl6Vkc4MWNWSk9NVnBGVFZCM1JsTXlRamt5TkU0Mk1rMXpNbk54UkY5QmRGSldjMnBOTlhSWVJYZERlSEpPWXpnNVVVeHhkR05yUkhOeldFZHlOR2Q0TjI0M1pra3RNM2h1VWxnek1sOUhlVTgxUzJOMlZWVmpNMjAyTjFkaFdYZEJjbGxyVVRSU1NYaHNWa1JYZDFaa05VSVNGMEZPVVcxaExYWjFURXRRZEhCMFVWQjFOM0Z1TmtGVkdpSkJTRTR3UlRkRk1qZHBaazlQUjNKbFEwMWtSSEZoVmxsM2VFdEJXVGhqY3pGQjozNTkzZThhNQ",
+      "id": "jsearch_Wml6RFQ1QWdMUS1JaVc4OUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakJ5U0ZacGFTMHhablZxV0RWV1VrcDJaekZmUVU1VFpYQnlZeTFYUW1VMWQydzVjVUV4VUcwMmRYcG1kVmczVWpjMFJXaFJVRFZvVWtkMExWWm9ZV0l0VW5wM1QwZGZia3BPY1hsYU0weEdMWFZSVlY5MVQyVk9URUpHVGtZellqRkRlazlzWDBsU1JsbEhlRm90T1VzeE5FMVVValJUVUY5WE16TjVTbWhyTUhsRFdXb1NGMWw1Vlc5aE4xaHVSbGxsUjJkTVVWQnFkVlI0YVVGVkdpSkJTRTR3UlRkR1FtTldWR3BDTFcxYVVGWlpVMmhoVkZoRVdVNURYMWRYT1cxQjozNTkzZThhNQ",
       "role": "Senior Technical Product Manager, Network & Infrastructure",
       "company": "Anduril",
       "link": "https://career.io/job/senior-technical-product-manager-network-anduril-b3025e52d79216485685076c2e2e3bef",
       "posted_date": "2026-12-15",
-      "location": "Washington, District of Columbia",
+      "location": "Washington",
       "active": true,
       "resume_link": "",
       "application_status": "Not Applied",
       "match_score": 10,
       "source": "Career.io",
       "description_snippet": "ABOUT THE TEAM\n\nThe Mission Command team is part of the Connected Warfare Division. We build the command and control (C2) tools that help warfighters understand what is happening around them, make faster decisions, and direct their forces. Underneath every one of those tools is a mesh of nodes, radios, links, and data flowing across degraded, bandwidth-constrained, and often contested tactical networks. This role owns that layer.\n\nABOUT THE ROLE\n\nThis is a product manager for the stack beneath the user-application — the network, the data model, and the infrastructure that make Mission Command'"
+    },
+    {
+      "id": "jsearch_UE9MVEJ0cHlJZmFISVBVNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVkEwVkhwTlVVaDZPVzlHWlVOWldYWlpSM3BTWkdONFNIVlpkMGR1V1RkQlMwSlhSbWRhUW1vMlVEaDFUVUo2TXpGUVlrTlNaVmhuT1ZsRVluRmhTMUpQYUdFeE5pMTVOMjQyV25WcFdXeDJRVmcwT1hSbmVIQTFVekJTZVhCSFRGbElTRWRGTVcwMmVWUkpkM014ZG05MWEySldNRlJKWlV4NVkxOUljMmg0YzJFd1prb1NGMWhwVlc5aFh6TldTbGt6TkhsamExQnBjMGhWTWtGckdpSkJTRTR3UlRkRmNsSkZMVkJzVTBSaVYwY3RkMUJyTVhCa1ZsOHpjMHBLUkY5UjpmMjRlMGQwNw",
+      "role": "Principal Product Manager, Delivery",
+      "company": "Kevel",
+      "link": "https://talents.vaia.com/companies/kevel/remote/principal-product-manager-delivery-285283321/",
+      "posted_date": "2026-12-19",
+      "location": "Remote, Oregon",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 9,
+      "source": "Talents By Vaia",
+      "description_snippet": "JOB OVERVIEW:\n\nKevel is hiring a Principal Product Manager for Delivery, the engines behind our onsite ad server. You’ll own that system end to end: pacing, budgets, guaranteed delivery, and the serving logic underneath them. When a campaign over- or under-delivers, or an issue is on fire, you’re who customers and internal teams turn to. You’ll get into the data, reproduce the problem, and explain what happened and what will happen next to engineers, customer executives, and auditors alike. Then you’ll turn what you learn into platform improvements instead of one-off fixes. This is a senior in"
+    },
+    {
+      "id": "jsearch_c0ZLTnhkaGQteC05TkRSM0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVk5PVFdsTFVWTkhOVGx6TnpOdFZtZzRjRXhDVkVkUWRIVjZZeTFEUjBaV1ZVUmllRU5IWWkxQlFubHNOV2hTWVZVd05FaGlWSEZCZERObE9HRkhVa1pMVjJKdFJtRlhRamg1VXpCZmJFcFRSemhYTTNab09YaExXa010YXpsNFEyeDBWRnAyYUd4ak4wRm1PREZITnpWek9WUXpjMnRuTUdoNFlXTkpiM05JWmtsTmQyRVNGMWhwVlc5aFh6TldTbGt6TkhsamExQnBjMGhWTWtGckdpSkJTRTR3UlRkRldsaHhXR3RvT1VVd1gxWlJTVFl4TTJWUlRGcHVUVE0zWDJ4bjo5MWEwZDdiYg",
+      "role": "Remote Senior Product Manager, Growth",
+      "company": "Tekmetric",
+      "link": "https://www.talent.com/view?id=649998388541990614",
+      "posted_date": "2026-12-13",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 6,
+      "source": "Talent.com",
+      "description_snippet": "About Tekmetric\n\nTekmetric is the all-in-one, cloud-based software helping auto repair shops run smarter, grow faster, and serve customers better.\n\nBuilt by a shop owner and shaped by the needs of the industry, Tekmetric brings together innovation, real-world experience, and a thriving community to help shops thrive - not just survive. From running a shop, to securing payments to engaging customers, our platform simplifies operations so shop owners can focus on what really matters: delivering exceptional service, earning trust, and growing sustainably.\n\nOfficially founded in Houston in 2017, T"
+    },
+    {
+      "id": "jsearch_cDFYNmNuTm5xSW9RV1EtQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTVGZW1vNFRXZG9kVTVpZWs1b1dqVjRSSFp4VmtWeWRuVlNNMEZoVUdkelZVRlNkMFJSVm5CMlVIa3haMFZHVGxwQlJESlpWRTlLVVY5VVJXVmhka05GV2pWWlNsTTFWVmxMTVdWeVoySlBZemRHWlhSR01GUkpjbmRZVVhjeGJsVmlPRTkzV2xadmNrRnpYMkpOVWxwV1JIRjZOVjg0TjB0UFZFdFNTMFZ3UjNJMVlWUVNGMWw1Vlc5aE4xaHVSbGxsUjJkTVVWQnFkVlI0YVVGVkdpSkJTRTR3UlRkSVJpMXpXSFJqU2xSdVNGQkVSaTFpZDJaR1RrUkVXRk5EZWtkbjowODAxMDE4Zg",
+      "role": "Principal Product Manager (Design)",
+      "company": "Wisdom",
+      "link": "https://jobgether.com/offer/6b20b4ce01fb81cd015fe4db-principal-product-manager-design",
+      "posted_date": "2026-12-14",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 5,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\n🦷 About Wisdom\n\nWisdom is an innovative full-service dental billing company that allows dental practices to outsource and automate their financial and administrative processes. We leverage a unique combination of AI technology, proprietary data, and highly trained billing professionals to deliver cost efficient billing solutions.\n\nOur expert billers and custom-built software take on insurance verification, claims, and payment collection, so practices spend more time with patients and less time chasing payments. We "
+    },
+    {
+      "id": "jsearch_UWl3c1pNSVJqU2hhQzVzWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV0paYm1KRmRXRTVWM0JJUTNwWGEzaG5PVnBOYWw4M1V6TktVMmxGVW5ONU5GUnBibVZZTFdJdFJVVnVkRkV0TjBwV2FuaHhlRzl5WVdaWlp6Rk5SVXRCTFU5Rk4wNTFWaTFqVEZBeVpYVjZVRmRaVDFsdFZqVmxlSFpFUjFSc2RIUXRTRll4ZDFWWmEySktSSFo0ZEhkT1dteFpOWFpUUldNdE5XMTNXVkJKVVVoVWRtZ1NGMWREVlc5aExWTlVTM05tTFRkZlZWQm5kR1ZrZDBGSkdpSkJTRTR3UlRkSU0wdG1aRkZXTVhWTlUyOXhPV3RvV1ZkUVpEY3dNSHBYTmpsMzo4NmQ3OGU5Nw",
+      "role": "Staff Product Manager, Prescribers",
+      "company": "Headway",
+      "link": "https://jobgether.com/offer/6b25fae129a150d73584438f-staff-product-manager-prescribers",
+      "posted_date": "2026-12-18",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 4,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States\n1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to care: insurance. The admin work - credentialing, claims, payment reconciliation - is a nightmare. We've automated that.\n\nBut we're going further. Over 90,000 providers across all 50 states run their practice on our software, serving"
+    },
+    {
+      "id": "jsearch_VnNqYTI0cTVhM2Zpbms4ZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbWREWDBZdFlrOU1SVGhMYzJoVE4xUldZaTAxU0ZKSVFrTlhSVE5TY3pWaWQzb3piMGxHVTFvd2VIaHlUR3A1YzNjd1VHOWlSQzFQYWxkeFNtdFRjR0V6UmxoT09FNUhPR2hLZEdKZlZXOUpaMkpCTUU5RFQycERkV05uVVVjemREUjBWWGRQY1RWMlpVaGZTM0JRVVc0dFJGVnJjMU5MYmpGd2FUVXpiMTg1WDNoa2JqVVNGMWhwVlc5aFh6TldTbGt6TkhsamExQnBjMGhWTWtGckdpSkJTRTR3UlRkRmJtUXhUMmhyYjJOTmNVaG1hM000TTJnNFYxZzFPRVJaTVdkQjphMjc0N2ZmMw",
+      "role": "Sr Product Manager",
+      "company": "TE Connectivity",
+      "link": "https://jobgether.com/offer/6b225a7501fb81cd0166fe3f-sr-product-manager",
+      "posted_date": "2026-12-16",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 2,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States\n\nAt TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world.\n\nJob Overview\n\nThe Opportunity\n\nEvery AI model needs a faster connection. AI clusters, hyperscale data centers and high-speed networks are only as fast as the connections between their parts, and demand for more bandwidth with less loss is growing fast.\n\nTE Connectivity's Optics team designs and builds the products behind that growth, including fiber array units (FAUs) "
     },
     {
       "id": "jsearch_WVNxeEdTZmpJWjJOU0w3TkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbUk0TWtwS1pYRnNjMjAwUVdwUk1HVldPRzFCVDJGWlIySkdTWFJyVWxrNWFWWjJSemQwU3paRGNIaE9jbFkzWlV4M04xQnJaR1JVTFdwc1pVTk9jbGM0Y2w5UWQzbENhVmQ0VGkxVWNtTnJMWGhyYkdreFExVjBiVFJLVUhKWFNtMTNNM2Q1YlRSeVluWTVNMHh1WVZWUlpWVnhhRmx3TkZVMmQyVXpOMHgzTFdSNWREWVNGMEZPVVcxaExYWjFURXRRZEhCMFVWQjFOM0Z1TmtGVkdpSkJTRTR3UlRkRmNYWmxhMHRUV2t0M1JGWnlTREJJZVVjd1gyMUxOblZGV1ZaUjo0NWM4NjdlNg",
@@ -31,48 +101,6 @@
       "description_snippet": "Note: The job is a remote job and is open to candidates in USA. 8350 Oak Street Health MSO LLC is seeking a product manager to lead strategy and execution for its Epic EHR platform and related informatics tools. The role owns the product lifecycle for Epic-integrated solutions, partnering with clinical, technical, and operational teams to improve outpatient workflows, adoption, quality, and patient experience.\n\nResponsibilities\n• Acts as the product owner for Epic and informatics solutions, understanding the clinical, operational, and competitive landscape to advance the organization's technic"
     },
     {
-      "id": "jsearch_UWl3c1pNSVJqU2hhQzVzWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblpJTm01aE4zaGtVblpqUjFaYVRVaG9TbWgwT0dsYU9GaENXRUZHWHpsemVXZzRhR2RZTlV0dmJHMXVkMDFyVW5WWFJubGtTMGR3UVZsQ2NETjZaRFJFUW14Uk0xbG5SSE5QWkRSck1EZFZOWG8wYVZabldXaFdSMU13UzFvMFYxcDJhWFl4U1hoS1ZVOXNWbkpuWkRoSVRtcHFXWHBzYzBwWFVWWjRYM0ZKWW1OaExXMFNGeTA1VFcxaE5pMUdURWxJWVhKMVJWQm5kUzFwYlVFMEdpSkJTRTR3UlRkR1RFUjNiV3BIWjBaSFdsWm1ZalZsY0dsUWVuTkNRazEyUW1Kbjo4NmQ3OGU5Nw",
-      "role": "Staff Product Manager, Prescribers",
-      "company": "Headway",
-      "link": "https://jobgether.com/offer/6b25fae129a150d73584438f-staff-product-manager-prescribers",
-      "posted_date": "2026-12-19",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 4,
-      "source": "Jobgether",
-      "description_snippet": "This is a fully remote job, the offer is available from: United States\n1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to care: insurance. The admin work - credentialing, claims, payment reconciliation - is a nightmare. We've automated that.\n\nBut we're going further. Over 90,000 providers across all 50 states run their practice on our software, serving"
-    },
-    {
-      "id": "jsearch_VnNqYTI0cTVhM2Zpbms4ZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTVhWm1GMWQyRjZXVVZCYUVvM1JYSlJMVWhyTkRkdWRtTjRUSFUyYzBWNGRsRkJSV1psVXpSMWJVTnZjVXBaYlZCeFRIRnViMVprTlVkc1drNUVXR1IwTWtaUmFXMWFTV2hXYzJaSlZEazVRbWh4YzNSS00yOXNSWGN5VW5aRmJtMUdaRTgwVFZwVlZsWmZSeTAwUWpKbFRtaHZkM1ZRWVhRMmVXTXlObWhCVkZsSmFYa1NGeTA1VFcxaE5pMUdURWxJWVhKMVJWQm5kUzFwYlVFMEdpSkJTRTR3UlRkR1gwUTFNMnhhTkRWVk1uRnhVVkpzZFhGTk56TjJXRkJwVTBkQjphMjc0N2ZmMw",
-      "role": "Sr Product Manager",
-      "company": "TE Connectivity",
-      "link": "https://jobgether.com/offer/6b225a7501fb81cd0166fe3f-sr-product-manager",
-      "posted_date": "2026-12-16",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 2,
-      "source": "Jobgether",
-      "description_snippet": "This is a fully remote job, the offer is available from: United States\n\nAt TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world.\n\nJob Overview\n\nThe Opportunity\n\nEvery AI model needs a faster connection. AI clusters, hyperscale data centers and high-speed networks are only as fast as the connections between their parts, and demand for more bandwidth with less loss is growing fast.\n\nTE Connectivity's Optics team designs and builds the products behind that growth, including fiber array units (FAUs) "
-    },
-    {
-      "id": "jsearch_cDFYNmNuTm5xSW9RV1EtQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbWhVTVhOWFFUUlVNa001VmpOU1J6WlBaRzVOTlZsb1MxOVdTbEkyV0RSTlRESjVXRFZSYVdaZlRFUkVhSFZ6YmtSSU9YbGhjbTlQWmtSMVZtUXlkMTlmVTNCUk0wTXpTMGxsWDFsNGVVaExlVlZVT0VrM2FsZ3pNRlZ4V0hJNE1VTXdhMmx0YmtaUGEyY3hNSHBWVFZGcVRUWkVMVk5OUkRRd2NVRXhNVzlrUm1kV2NYQVNGMVZaWjJ4aE56YzFUVXBJVWpWT2IxQm5iM1ppYlVGWkdpSkJTRTR3UlRkSU9IZDFjME13TW5wU0xUTjJMWFJ6VHpGdVRucFpZVll3ZFZobjowODAxMDE4Zg",
-      "role": "Principal Product Manager (Design)",
-      "company": "Wisdom",
-      "link": "https://jobgether.com/offer/6b20b4ce01fb81cd015fe4db-principal-product-manager-design",
-      "posted_date": "2026-12-14",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Jobgether",
-      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\n🦷 About Wisdom\n\nWisdom is an innovative full-service dental billing company that allows dental practices to outsource and automate their financial and administrative processes. We leverage a unique combination of AI technology, proprietary data, and highly trained billing professionals to deliver cost efficient billing solutions.\n\nOur expert billers and custom-built software take on insurance verification, claims, and payment collection, so practices spend more time with patients and less time chasing payments. We "
-    },
-    {
       "id": "jsearch_QV9HYTVSdHBnYW1HaDFTS0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbVEzZUZKU2JGRk1WRFZyVms4M1JFbG5Tbm93YkhGNmRVSjBaMjQ0TUc5UVMxSlpPVEF6YjJ3MllWWndZVmhQU0RCZkxVcElWVjlJZG1GdWVHc3pNM0UzVTNGWU1XTnNielJWWTNKdU0wVjRWR0ZIVmtKYVQyaEhOMnAwTFRsdFowUlJlVnByTUV4MVZURXhaSE5RVFVNM1RrWTFVM3BTUm1OUVJVTXlUMUZ2TWtSWlNHY1NGMVZaWjJ4aE56YzFUVXBJVWpWT2IxQm5iM1ppYlVGWkdpSkJTRTR3UlRkSWRuTTRTMHB6TkhSS2VHaEZVMWRyYUUxeFYzRlFWVzVIYmxobjpjMTJiMDk2ZA",
       "role": "Senior Product Manager, Consumer Payments",
       "company": "Affirm",
@@ -85,20 +113,6 @@
       "match_score": 3,
       "source": "LinkedIn",
       "description_snippet": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAbout The Product Team\n\nThe Product team listens to our customers’ needs and translates those insights into a clear product vision. The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. We rely on empathy, curiosity, and business sense to prioritize features and improve experiences. Our role is to lead with clarit"
-    },
-    {
-      "id": "jsearch_c0ZLTnhkaGQteC05TkRSM0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2szVWtnNGJqTnNhWE5KZEVFMGRFcHpjVTV0YjJjdFpqSnNNVGhNTVZRMFVYRmtZMk10VjFCbWIzQTNTa2RLY3pZMVRrZHFVV3BVTVhaYWVUSnRPSE5UTms1MlRreExMWE5CZG1sbVIxcGZjV2xHYUd3MlkyRnpPSFkyWW5WNWJXTlJURWR3UTBWdFpsWlpPRU16WDE4NWFVNVZWMlZNTnpKWFQySXhWbnBEVjJWS1dqWVNGelY2WTJ0aE9ETk9SeTFQTjNkUVFWQTBPR1ZRTFVGckdpSkJTRTR3UlRkSU5sRnhPVE13VUd4SFVFNXdiRFZ2T0VsdVoxOVBjSGhPTVhwQjo5MWEwZDdiYg",
-      "role": "Remote Senior Product Manager, Growth",
-      "company": "Tekmetric",
-      "link": "https://www.talent.com/view?id=649998388541990614",
-      "posted_date": "2026-12-13",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 6,
-      "source": "Talent.com",
-      "description_snippet": "About Tekmetric\n\nTekmetric is the all-in-one, cloud-based software helping auto repair shops run smarter, grow faster, and serve customers better.\n\nBuilt by a shop owner and shaped by the needs of the industry, Tekmetric brings together innovation, real-world experience, and a thriving community to help shops thrive - not just survive. From running a shop, to securing payments to engaging customers, our platform simplifies operations so shop owners can focus on what really matters: delivering exceptional service, earning trust, and growing sustainably.\n\nOfficially founded in Houston in 2017, T"
     },
     {
       "id": "jsearch_RWVxOFJORS1LU0NRN1liRUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV3gyWVdoRlozTkdVV016UjFoQ2VYWjRhemxzU0hKeE5HbEdXa2xyWW05UmVrVjJZM2h5ZW5weVR6UnpNbkl6YkhFNFVVbE1lWEZ1UmtscVYxVlpTVEZIVkVRNGRqaDNPRFJHTlhGeU5uQkdUa1J5UkdkRmFGOWFRWGwxWW1VNFlVRnRRekJhZEZSTWNWUldkazAyT0hkb1QzRkdUMHhuYUdwbk1VaGpXazVUVmxFMlRVb1NGelY2WTJ0aE9ETk9SeTFQTjNkUVFWQTBPR1ZRTFVGckdpSkJTRTR3UlRkSWRYVlpkRVoxTUZwc1RpMUlkSFozVjFWclJYTmxVbDlmUlRsMzozMTQ3ZjQ0MQ",
@@ -2787,20 +2801,6 @@
       "match_score": 3,
       "source": "Trabajo.org",
       "description_snippet": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together?\nPrizePicks, the leading DFS and Predictions Markets platform known for its fun and engaging yet simple product, an"
-    },
-    {
-      "id": "jsearch_ZFJLSmhndERDUnluZ1lTNUFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTa2t6ZGtSSE0yOUtSVU5rZWpWVFEyNTVkRGgxV1d0bVRUUTFXblpNVVhGVWFXSnFSbGN6Y1hwNU9YTXdlVVE0VTFWd1RIZzVSbVp4Wm5GU2RtdFhVVXB2TFV4ZmRHb3dVVmhvVjBsR05FMTNOVlpsTTBObk9FdExaamszT1VkcE1GVjBNWEJqUkdGTWNYVlVaQzFDYXpkdGIyZFpWR2RCTW5wSWVVTm9VWFJGUmpNNWJqSVNGMFJXTTJGaGRVOXFRMlJoUWpWUFRWQm9PRVJQYlVGUkdpSkJSSE55T1daU1RuQTFWMWhYY1VwRUxYWmhSa2gxVkhkMmIwRjBjVzFuY2xCbg",
-      "role": "Product Manager - Manufacturing, North America - Remote",
-      "company": "Hitachi Energy",
-      "link": "https://www.linkedin.com/jobs/view/product-manager-manufacturing-north-america-remote-at-hitachi-energy-4463133122",
-      "posted_date": "2026-10-16",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 3,
-      "source": "LinkedIn",
-      "description_snippet": "Are you a strategic thinker with a passion for product innovation and market growth? Join Hitachi Energy as our Product Manager – Transformer Components and take the lead in shaping the future of our Insulation and Components portfolio across North America. In this role, you’ll drive product strategy, identify market opportunities, and collaborate with cross-functional teams to develop and launch offerings that meet evolving customer needs. Your insights will guide the product lifecycle and ensure our solutions remain competitive and impactful.\n\nResponsible to ensure compliance with applicable"
     }
   ]
 }
