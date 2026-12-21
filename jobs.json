@@ -1,20 +1,90 @@
 {
-  "last_updated": "2026-12-20T18:58:44.218Z",
+  "last_updated": "2026-12-21T22:20:03.296Z",
   "total_fetched_today": 6,
   "jobs": [
     {
-      "id": "jsearch_Wml6RFQ1QWdMUS1JaVc4OUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakJ5U0ZacGFTMHhablZxV0RWV1VrcDJaekZmUVU1VFpYQnlZeTFYUW1VMWQydzVjVUV4VUcwMmRYcG1kVmczVWpjMFJXaFJVRFZvVWtkMExWWm9ZV0l0VW5wM1QwZGZia3BPY1hsYU0weEdMWFZSVlY5MVQyVk9URUpHVGtZellqRkRlazlzWDBsU1JsbEhlRm90T1VzeE5FMVVValJUVUY5WE16TjVTbWhyTUhsRFdXb1NGMWw1Vlc5aE4xaHVSbGxsUjJkTVVWQnFkVlI0YVVGVkdpSkJTRTR3UlRkR1FtTldWR3BDTFcxYVVGWlpVMmhoVkZoRVdVNURYMWRYT1cxQjozNTkzZThhNQ",
+      "id": "jsearch_Wml6RFQ1QWdMUS1JaVc4OUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVEZ6UWt4T01tSlhZa2RLWkRGRU1sWjNVR1J4U2pJd1JGazVVbGgwYldoVWFGWXpiREp2VFdwM1ZHbGZMWFZMUlhSNWF6TlhMVVJPUTNKdlN6SkVaREp1ZWxaTGNFTmZWR3hCTjJGNU9UTk5VMFJYT0ZoUGJGWjFURUZDYUVOd2RqTlBUMjVKZWxveE5GVlFhbGhXT1VSdWRXWjVOREo2V0dkSFJ6WlZPV3RFTmtSb2MyTVNGMFZ4V1hCaExVZG5Sall6WjNsamExQjBXWEpWYjFGM0dpSkJTRTR3UlRkR2NXczJkemswYjNRdFJsUlJWVlo1YlRsb2NUaGFhbWxqUkZGQjozNTkzZThhNQ",
       "role": "Senior Technical Product Manager, Network & Infrastructure",
       "company": "Anduril",
       "link": "https://career.io/job/senior-technical-product-manager-network-anduril-b3025e52d79216485685076c2e2e3bef",
       "posted_date": "2026-12-15",
-      "location": "Washington",
+      "location": "Washington, District of Columbia",
       "active": true,
       "resume_link": "",
       "application_status": "Not Applied",
       "match_score": 10,
       "source": "Career.io",
       "description_snippet": "ABOUT THE TEAM\n\nThe Mission Command team is part of the Connected Warfare Division. We build the command and control (C2) tools that help warfighters understand what is happening around them, make faster decisions, and direct their forces. Underneath every one of those tools is a mesh of nodes, radios, links, and data flowing across degraded, bandwidth-constrained, and often contested tactical networks. This role owns that layer.\n\nABOUT THE ROLE\n\nThis is a product manager for the stack beneath the user-application — the network, the data model, and the infrastructure that make Mission Command'"
+    },
+    {
+      "id": "jsearch_ZWlGRWxMSUMtUEdYc01VaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGxwTlRod2NEaGtSMlZvUzBOUVQyaHZRbmhvVDJKbGFYWnZkM2xKYldwV0xTMDBTVlZmU2xJMVRIaG5jMVZrVEZnd2VUbGpYM2Q0ZFZweU1tbEdSRFZTVEZjNExUWjRWMFZoT1cxVVgxQTRaMlJ5YUdSaFQwWk1lRU5OYjJoTmJrZDJiblJZVFRsME1sRTVjRWt0TkdZM2EwRXpTak5WT1ZCUlpXVXlPVmgwYzFSRlpIRVNGMFJoV1hCaE9EWXdUbko1VWpOaWIxQnpaWFkxZDBGUkdpSkJTRTR3UlRkSFduTmlTall0VEhCZmIwbGlXRmxRYVVWVWQxcHRhRmh4VDJ0bjpmMWExZTAzMg",
+      "role": "Product Manager – Construction Information Systems, Fulfillment Design & Construction Integrated Virtual Delivery",
+      "company": "Amazon.com Services LLC",
+      "link": "https://www.indeed.com/viewjob?jk=73d03ed0ecc0d0fc",
+      "posted_date": "2026-12-17",
+      "location": "Bellevue, Washington",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 7,
+      "source": "Indeed",
+      "description_snippet": "DESCRIPTION\n\nThe Integrated Virtual Delivery (IVD) team within Amazon Design & Construction is responsible for developing and managing information systems that support the design, engineering, and construction of fulfillment facilities across North America.\n\nThe team develops and integrates internally built applications, third-party software platforms, and enterprise systems to improve how project information is created, managed, exchanged, and utilized throughout the construction lifecycle.\n\nWe are seeking a Product Manager to lead the discovery, definition, design, and development of softwar"
+    },
+    {
+      "id": "jsearch_cDFYNmNuTm5xSW9RV1EtQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa0ZmZDJsMGFVUlhjbVJSWkdWME9XMXdWbTlpZGtoWFdqRTRVbk5vVHpsc1RuZG9XbVJJTlVGTlNuUlpZWEpNZEVSNE5EbExXRUZ3VWtSYVVYWndOMWxCUW5sV2RERjNlbE5WVjJwQ1owaFpTMUp6YW1VdE1XVldRWGRzU1cwd2IzTmZlSGwwU21GTFkxVnhXbWxCUkZOSWQzRXRkVTFCTjBwZk9IQkJUMGxrZUVSdFZsa1NGMFJoV1hCaE9EWXdUbko1VWpOaWIxQnpaWFkxZDBGUkdpSkJTRTR3UlRkSFl6ZHJTRkJzTFhGS1ZXTmhkMXBoZFVwaU0xZFJNVWx5TFVKbjowODAxMDE4Zg",
+      "role": "Principal Product Manager (Design)",
+      "company": "Wisdom",
+      "link": "https://jobgether.com/offer/6b20b4ce01fb81cd015fe4db-principal-product-manager-design",
+      "posted_date": "2026-12-14",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 5,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\n🦷 About Wisdom\n\nWisdom is an innovative full-service dental billing company that allows dental practices to outsource and automate their financial and administrative processes. We leverage a unique combination of AI technology, proprietary data, and highly trained billing professionals to deliver cost efficient billing solutions.\n\nOur expert billers and custom-built software take on insurance verification, claims, and payment collection, so practices spend more time with patients and less time chasing payments. We "
+    },
+    {
+      "id": "jsearch_YXNFREFoSUtvMTJtZU1iT0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkZCVkVOWFRrOVNiRUpCU0ZZMFFVazVNbkpRVW5CVVNtOTRPSGxNTldJemExQnlWMVZUUlcxUk5qYzJTbGxzWlZGbFNEUnJTa3BWUm14bWIzVnpWV3d4Y25kUFIyUkZSRm8xWkcxMk5WaFVXRFJsYURKUlFXTjRTMHczYmt4VFRITkxZMHR1TFhnMlpuQnVhbHBHUlRodVMzRm9kMHBpVTFkVGRVNXpYemx3VVdrMlFVTVNGMFJoV1hCaE9EWXdUbko1VWpOaWIxQnpaWFkxZDBGUkdpSkJTRTR3UlRkRk9FUkZhRTFYYjJ0cmFGODFiMm8yUkd0YWFHa3hVRmhvTmtsQjpjM2ZjYzE0Yg",
+      "role": "Product Manager, Enterprise Agentic AI Operations",
+      "company": "Google LLC",
+      "link": "https://us.trabajo.org/job-5653-8615f86d857b52a437c3794f5c715d10",
+      "posted_date": "2026-12-16",
+      "location": "Kirkland, Washington",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 3,
+      "source": "Trabajo.org",
+      "description_snippet": "Google is seeking a Product Manager for Agentic Operations in Google Cloud Agentic Applications. You will design, run, and scale operating processes for the global Customer Delivery and Outbound PM organization, using agentic AI tools across internal operations and customer touchpoints.\n\nThe role focuses on standardized intake triage, account health and migration tracking, reusable delivery playbooks, and executive reporting.\nJ-18808-Ljbffr"
+    },
+    {
+      "id": "jsearch_VnNqYTI0cTVhM2Zpbms4ZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVW80Yms1MWRFbG9SMWQ1Ym1Welh6aHJUR0ZLVEZsSVJFWTVRMFk1UTB0NGFtaHhhblUwWkhjeVRFRkdNSEpVVTFoNGFqYzBNa1ZNTlZseE4zUmlZMEoyU21WTWNXMWlkSHBmTFhKZmNqSnBkV2xLVTBwWFZtMTRjR0pSUkhWdk16RkxhazFrUmkxUGFXNDFRVTFtU1VzMFZFNUZkbHBTZGsxR2FYZzBhbUZRZFVkcmFVUVNGMFJoV1hCaE9EWXdUbko1VWpOaWIxQnpaWFkxZDBGUkdpSkJTRTR3UlRkSFZXWnplbTVRVmtGbFNEVlhhMDlMTFcxc2JXNVBaRW8wWXpaUjphMjc0N2ZmMw",
+      "role": "Sr Product Manager",
+      "company": "TE Connectivity",
+      "link": "https://jobgether.com/offer/6b225a7501fb81cd0166fe3f-sr-product-manager",
+      "posted_date": "2026-12-15",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 2,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States\n\nAt TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world.\n\nJob Overview\n\nThe Opportunity\n\nEvery AI model needs a faster connection. AI clusters, hyperscale data centers and high-speed networks are only as fast as the connections between their parts, and demand for more bandwidth with less loss is growing fast.\n\nTE Connectivity's Optics team designs and builds the products behind that growth, including fiber array units (FAUs) "
+    },
+    {
+      "id": "jsearch_d0F4QVVDRlljU3FjVlE5ekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalZ2UkV0SWJqbG5PRFp0U1dZeVRVYzVObTVHVWsxdVNVbEdPRGRzY0VjelgzTlZOVEJCZWtoQ05sQnBaRGhoUzBacFZHdFhlRkZMYkc5S1ZsaExVMmcxVUc5TWFrOVplazlyWVdsWFNEaFpiemMyTlRWMVlqSlViVU5OVkZwcmFsSXhla2MxU2tkcVdtTjJObm96TUZKMWNraE9aMEU0T0hoblEwVnhOV05CUTNoVFVIRVNGMFJoV1hCaE9EWXdUbko1VWpOaWIxQnpaWFkxZDBGUkdpSkJTRTR3UlRkRlRtWnNlakZXU1dSaFpGTTRXbGx5YWpSeE1XUkpaRTR6WjE5UjphYjBlZmFlYg",
+      "role": "Product Manager (Remote)",
+      "company": "Ecom Industries",
+      "link": "https://talents.vaia.com/companies/ecom-industries/quincy/product-manager-remote-285378465/",
+      "posted_date": "2026-12-20",
+      "location": "Quincy, Massachusetts",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 1,
+      "source": "Talents By Vaia",
+      "description_snippet": "Product Manager (Remote)Product Manager (Remote) (3 - 7 years experience) - Project through end of 2021 (possible extension)Report to the Senior Product Manager Agricultural Business Digital Transformation Moving towards an eCommerce Model Globally. Want to make sure the strategy is right and they get the right tools, tech in place before they start. There are several business units by country. Need to be able to:Decide what the best opportunities/strategies to map out project and implementation. What technologies are needed?Road Map Product Manager: Experience working with Road Maps, Cost Ben"
     },
     {
       "id": "jsearch_UE9MVEJ0cHlJZmFISVBVNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVkEwVkhwTlVVaDZPVzlHWlVOWldYWlpSM3BTWkdONFNIVlpkMGR1V1RkQlMwSlhSbWRhUW1vMlVEaDFUVUo2TXpGUVlrTlNaVmhuT1ZsRVluRmhTMUpQYUdFeE5pMTVOMjQyV25WcFdXeDJRVmcwT1hSbmVIQTFVekJTZVhCSFRGbElTRWRGTVcwMmVWUkpkM014ZG05MWEySldNRlJKWlV4NVkxOUljMmg0YzJFd1prb1NGMWhwVlc5aFh6TldTbGt6TkhsamExQnBjMGhWTWtGckdpSkJTRTR3UlRkRmNsSkZMVkJzVTBSaVYwY3RkMUJyTVhCa1ZsOHpjMHBLUkY5UjpmMjRlMGQwNw",
@@ -45,20 +115,6 @@
       "description_snippet": "About Tekmetric\n\nTekmetric is the all-in-one, cloud-based software helping auto repair shops run smarter, grow faster, and serve customers better.\n\nBuilt by a shop owner and shaped by the needs of the industry, Tekmetric brings together innovation, real-world experience, and a thriving community to help shops thrive - not just survive. From running a shop, to securing payments to engaging customers, our platform simplifies operations so shop owners can focus on what really matters: delivering exceptional service, earning trust, and growing sustainably.\n\nOfficially founded in Houston in 2017, T"
     },
     {
-      "id": "jsearch_cDFYNmNuTm5xSW9RV1EtQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTVGZW1vNFRXZG9kVTVpZWs1b1dqVjRSSFp4VmtWeWRuVlNNMEZoVUdkelZVRlNkMFJSVm5CMlVIa3haMFZHVGxwQlJESlpWRTlLVVY5VVJXVmhka05GV2pWWlNsTTFWVmxMTVdWeVoySlBZemRHWlhSR01GUkpjbmRZVVhjeGJsVmlPRTkzV2xadmNrRnpYMkpOVWxwV1JIRjZOVjg0TjB0UFZFdFNTMFZ3UjNJMVlWUVNGMWw1Vlc5aE4xaHVSbGxsUjJkTVVWQnFkVlI0YVVGVkdpSkJTRTR3UlRkSVJpMXpXSFJqU2xSdVNGQkVSaTFpZDJaR1RrUkVXRk5EZWtkbjowODAxMDE4Zg",
-      "role": "Principal Product Manager (Design)",
-      "company": "Wisdom",
-      "link": "https://jobgether.com/offer/6b20b4ce01fb81cd015fe4db-principal-product-manager-design",
-      "posted_date": "2026-12-14",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Jobgether",
-      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\n🦷 About Wisdom\n\nWisdom is an innovative full-service dental billing company that allows dental practices to outsource and automate their financial and administrative processes. We leverage a unique combination of AI technology, proprietary data, and highly trained billing professionals to deliver cost efficient billing solutions.\n\nOur expert billers and custom-built software take on insurance verification, claims, and payment collection, so practices spend more time with patients and less time chasing payments. We "
-    },
-    {
       "id": "jsearch_UWl3c1pNSVJqU2hhQzVzWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV0paYm1KRmRXRTVWM0JJUTNwWGEzaG5PVnBOYWw4M1V6TktVMmxGVW5ONU5GUnBibVZZTFdJdFJVVnVkRkV0TjBwV2FuaHhlRzl5WVdaWlp6Rk5SVXRCTFU5Rk4wNTFWaTFqVEZBeVpYVjZVRmRaVDFsdFZqVmxlSFpFUjFSc2RIUXRTRll4ZDFWWmEySktSSFo0ZEhkT1dteFpOWFpUUldNdE5XMTNXVkJKVVVoVWRtZ1NGMWREVlc5aExWTlVTM05tTFRkZlZWQm5kR1ZrZDBGSkdpSkJTRTR3UlRkSU0wdG1aRkZXTVhWTlUyOXhPV3RvV1ZkUVpEY3dNSHBYTmpsMzo4NmQ3OGU5Nw",
       "role": "Staff Product Manager, Prescribers",
       "company": "Headway",
@@ -71,20 +127,6 @@
       "match_score": 4,
       "source": "Jobgether",
       "description_snippet": "This is a fully remote job, the offer is available from: United States\n1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to care: insurance. The admin work - credentialing, claims, payment reconciliation - is a nightmare. We've automated that.\n\nBut we're going further. Over 90,000 providers across all 50 states run their practice on our software, serving"
-    },
-    {
-      "id": "jsearch_VnNqYTI0cTVhM2Zpbms4ZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbWREWDBZdFlrOU1SVGhMYzJoVE4xUldZaTAxU0ZKSVFrTlhSVE5TY3pWaWQzb3piMGxHVTFvd2VIaHlUR3A1YzNjd1VHOWlSQzFQYWxkeFNtdFRjR0V6UmxoT09FNUhPR2hLZEdKZlZXOUpaMkpCTUU5RFQycERkV05uVVVjemREUjBWWGRQY1RWMlpVaGZTM0JRVVc0dFJGVnJjMU5MYmpGd2FUVXpiMTg1WDNoa2JqVVNGMWhwVlc5aFh6TldTbGt6TkhsamExQnBjMGhWTWtGckdpSkJTRTR3UlRkRmJtUXhUMmhyYjJOTmNVaG1hM000TTJnNFYxZzFPRVJaTVdkQjphMjc0N2ZmMw",
-      "role": "Sr Product Manager",
-      "company": "TE Connectivity",
-      "link": "https://jobgether.com/offer/6b225a7501fb81cd0166fe3f-sr-product-manager",
-      "posted_date": "2026-12-16",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 2,
-      "source": "Jobgether",
-      "description_snippet": "This is a fully remote job, the offer is available from: United States\n\nAt TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world.\n\nJob Overview\n\nThe Opportunity\n\nEvery AI model needs a faster connection. AI clusters, hyperscale data centers and high-speed networks are only as fast as the connections between their parts, and demand for more bandwidth with less loss is growing fast.\n\nTE Connectivity's Optics team designs and builds the products behind that growth, including fiber array units (FAUs) "
     },
     {
       "id": "jsearch_WVNxeEdTZmpJWjJOU0w3TkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbUk0TWtwS1pYRnNjMjAwUVdwUk1HVldPRzFCVDJGWlIySkdTWFJyVWxrNWFWWjJSemQwU3paRGNIaE9jbFkzWlV4M04xQnJaR1JVTFdwc1pVTk9jbGM0Y2w5UWQzbENhVmQ0VGkxVWNtTnJMWGhyYkdreFExVjBiVFJLVUhKWFNtMTNNM2Q1YlRSeVluWTVNMHh1WVZWUlpWVnhhRmx3TkZVMmQyVXpOMHgzTFdSNWREWVNGMEZPVVcxaExYWjFURXRRZEhCMFVWQjFOM0Z1TmtGVkdpSkJTRTR3UlRkRmNYWmxhMHRUV2t0M1JGWnlTREJJZVVjd1gyMUxOblZGV1ZaUjo0NWM4NjdlNg",
@@ -2759,48 +2801,6 @@
       "match_score": 6,
       "source": "LinkedIn",
       "description_snippet": "About Alia\n\nAlia is an e-commerce popup and list-growth platform used by more than 4,500 merchants, from emerging DTC brands to household names like AG1, HexClad, and Dollar Shave Club. Our products, including Smart Triggering, Smart Offers, Smart Testing, Smart Timing, and Prism AI, help brands convert more visitors into subscribers and customers. Alia was founded without outside funding, grew to $13M ARR, and was acquired by Dotdigital in March 2026.\n\nThe Role\n\nMost of our merchants run Alia on their own. They sign up, build their popups, and grow their lists without a dedicated Customer Suc"
-    },
-    {
-      "id": "jsearch_Skh2X1FoVkxCYmtwd0lDU0FBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTVWhvWlRSb00ybEpWRTUyUWw5SWVGTnBXRk5FVmpOWVZWWTBXbXBZV2pCbE1XNVJOVXh2ZUZwSGFqQjRNVXRtVFRSTVkxQTJNR05yVjFkcmEySkNOamhtT0dac01tcHhWV2hhT1ZGcFVWcHJkekJCUTNaZlZWUm9VbTltVDFGS2RVSllVMnRrY1dNeGRsZE9WVzVWYkZGTVYzbHhVamhEVVVKVUxWYzFibUo0V0ZKblUxUVNGMEpXTTJGaGMwdFNSM0ZtYlRWT2IxQTNPRU5NZDFGUkdpSkJSSE55T1daVVZVUlVaSGxHTVdKeFkwdGxXbEZXWjNZemVtNW9ZMHBmWnpsQg",
-      "role": "Technical Product Manager, Legal AI and Platforms",
-      "company": "ServiceNow",
-      "link": "https://www.builtinchicago.org/job/technical-product-manager-legal-ai-and-platforms/11778850",
-      "posted_date": "2026-10-19",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Built In Chicago",
-      "description_snippet": "Company Description\n\nIt all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone—freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the AI control tower for business reinvention. Our ServiceNow AI platform brings together any AI, any data, and any workflow— helping 85% of the Fortune 500® work smarter, faster, and better. We're building an AI-native culture where technology and talent are unstoppable together"
-    },
-    {
-      "id": "jsearch_RHBXUkZ4dnpsZF9heF81R0FBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTbU5TU0RoWVNFNWtOMGxNTm10dWJqRnlXVVJIUzFKc1NUbExiVjgyVjBkdFF6RnJSVkYyTVZReGJEVjVOVlpHU2xOMldrNU9ZbmR5WW1zeFpUTmxjMWRRV1cxUlFUTlJOV05MWjB3eVZsaHlaMWRLT0hablFVWTBaMDV3UWxwTVVXZEtiVkJ4U0RKSE5FTklhamxoVlV0ck1FaDNYMjU2TVdZNWJqUm9PVWcyV2twRVkyZ1NGMFJXTTJGaGRVOXFRMlJoUWpWUFRWQm9PRVJQYlVGUkdpSkJSSE55T1daVGJYa3dOMGg1U0hOaVFUZE5halpGWld4WE5tTlFSVTVNUjBsUg",
-      "role": "Senior Product Manager, Ads - Shopping Catalogs",
-      "company": "Reddit",
-      "link": "https://www.ziprecruiter.com/c/Reddit/Job/Senior-Product-Manager,-Ads-Shopping-Catalogs/-in-Remote,US?jid=493b5512cc30a89f",
-      "posted_date": "2026-10-15",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "ZipRecruiter",
-      "description_snippet": "Reddit is a community of communities. It's built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet's largest sources of information. For more information, visit www.redditinc.com.\n\nThe Team:Shopping at Reddit is one of the company's biggest bets. Shopping is core to Reddit's monetization strategy and Dynamic Product Ads (DPA"
-    },
-    {
-      "id": "jsearch_eGMxU2M0UWF1b1BRdkR5ZEFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTM0J4WW1WUGNYbFVUakUwV1dKU1gybERVamMxUjBaVlEzWm9NeTE1ZUVkRlVXTmxWVlZOU1dFeVowOUJVMUk0UmtOYWFGaG1hRU4xVlRsS1VWRnBTMVY0ZUMxdk5tdDJlV1p0UzJweFgxZzFTSFE1Tm1OSVRua3hOVVF3WjFWTldsTXpjMXAyWkdONE4ycEVhRzVUU1dZemJGUkdjSHAyYlZrM09IVmFZbTlmYVRJMU5ETVNGMEpXTTJGaGMwdFNSM0ZtYlRWT2IxQTNPRU5NZDFGUkdpSkJSSE55T1daUmIwaEdUazA1WWtaUVUzTjBUa2hXTWpSSVRuWmZTbXRqWVZSMw",
-      "role": "Remote Product Manager II",
-      "company": "Prizepicks",
-      "link": "https://us.trabajo.org/job-5381-e53e3e89b6abc8da0f27d8fdc1a8cf25",
-      "posted_date": "2026-10-18",
-      "location": "El Cajon, California",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 3,
-      "source": "Trabajo.org",
-      "description_snippet": "At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together?\nPrizePicks, the leading DFS and Predictions Markets platform known for its fun and engaging yet simple product, an"
     }
   ]
 }
