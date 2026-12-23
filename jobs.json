@@ -1,7 +1,63 @@
 {
-  "last_updated": "2026-12-22T20:38:13.352Z",
-  "total_fetched_today": 8,
+  "last_updated": "2026-12-23T20:21:09.280Z",
+  "total_fetched_today": 4,
   "jobs": [
+    {
+      "id": "jsearch_TUU1UTN6MWIyQ0FTc3RyekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2xXZUVkRU4yVllZa0pXTFRCb1VGRjROSGRTTWt4VVlWcHNhMjlWVlRGYWJYQlVOQzF1U0ZnNU16bHVaRm8xYURkNFJGQnZXVFJFTlc5Q1h6bHlZVVYyY1VkSmRFWjVlR1ZKYTA5T1QzTmZVbmhVTTI1TWNVVnlaSEI1UWxOalQzRmphRXhtU1RKSVRrRnpaMUJsYlVoRFQzWjJUV1JvVWtobWQzaFJjV2gzYUVwVk9UVVNGMDVETUhOaFgxZFJSaTEyV1hKMVJWQnlZamQxTWxGTkdpSkJTRTR3UlRkSVVWUlVXUzFyYlRsalVIcEdYM0ZqV25GUlltaEVNakp0VTJOUjphYjBlZmFlYg",
+      "role": "Product Manager (Remote)",
+      "company": "GovCIO",
+      "link": "https://bebee.com/us/jobs/product-manager-remote-govcio-richmond--lensa-7428_619ecede531db441c982740c04f0e15d2b3771f9f98f0e773d6793dd39578943",
+      "posted_date": "2026-12-16",
+      "location": "Richmond, Virginia",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 8,
+      "source": "BeBee",
+      "description_snippet": "Overview\n\nGovCIO is currently hiring for a Product Manager to lead the strategy, delivery, and ongoing oversight of a custom-developed product within the OCC portfolio. This role ensures that product goals, stakeholder needs, and technical execution remain aligned to support mission-critical outcomes for the program.\n\nThis position will be a fully remote within the United States position.\n\nResponsibilities\n\nCreates integrated project plans for contract deliverables and new products in development projects. Manages a project team comprised of a multidisciplinary staff. Reviews, manages and cont"
+    },
+    {
+      "id": "jsearch_RFhmV1ZOX0VGdjFHXzBYMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXaTFzT0VRNVdsVk1TRmxFU0RCVVdVNVFTVGx1VW5rd2MzRk5OM0Z0YVROV2VVOTJlRGxyTFdSWlgyRllVR2RRZVhVellqQkVXSEp3Y1ZGM1l6SkhkVms1VkcxVGNYZ3ROMXBhUVZSYVdHbDBlVjlzWkU5SGVsWkVjRmhCT1Rkb1FWSm5ZMmQyTW01SWFqTk9Ua1pKT0ZwSGRFa3hWR1ZuZEdwVWNrcFhOblY0TTIxeWMxb1NGMHRUTUhOaE4zcERRelpoZFRWT2IxQjJUMlV4YTFFNEdpSkJTRTR3UlRkSVdVTm9ZbVJpZG5aemJtSjJZbDlxTkU5UFppMHRZMWhIU1RCMzphMjc0N2ZmMw",
+      "role": "Sr. Product Manager",
+      "company": "Cohere Health",
+      "link": "https://jobgether.com/offer/6b2b24c629a150d7359994b8-sr.-product-manager",
+      "posted_date": "2026-12-23",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 7,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States\nOpportunity Overview\n\nWe are looking for an experienced Sr. Product Manager to drive roadmap execution, strategic vision, and innovation. Reporting to the Director of Product Management, your work will directly shape the evolution of Cohere's provider portal, improving both provider experience and operational efficiency within utilization management.\n\nYou should apply if you are a seasoned leader with a product mindset who delivers outsized value to the business by inspiring teams to create solutions that really work for us"
+    },
+    {
+      "id": "jsearch_bDJNb093NzhkMmV1UWtoTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGhDUjA5cVQySkdUelZCWWtsblZWTTBhVjh0VFZNMmFIaHFkV0Z0VEVkNlQzbGxabEZ5TjBWTk1DMVdXREJ4WDNCT1dXaFNOekpWTXpSd1ZFTjNaMDVzZUdWcVNtTmpOblpET1dSR1MyaENOWEpUYVUwek1VSlNNVkkwTTB0c1EwVkxVbXhZTTBseFdHNUtVRTFKYVVwSWJXTmlNWGhHY2pkQldXVnFNMGhMTmpsVWF6Z1NGMDVETUhOaFgxZFJSaTEyV1hKMVJWQnlZamQxTWxGTkdpSkJTRTR3UlRkRlYxOW5WbFpCV21wVlh6bGlVMGxKYW1wSlVsUnVRVEJrYldaUjo5NDJkNTRkZg",
+      "role": "Remote Staff Product Manager, AI Custom Models",
+      "company": "Gitlab",
+      "link": "https://www.talent.com/view?id=651051298932266001",
+      "posted_date": "2026-12-18",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 6,
+      "source": "Talent.com",
+      "description_snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, i"
+    },
+    {
+      "id": "jsearch_cHVxRXEycnZDQnUwcDRjb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVGxEVlhCWldEZGFWVkZ2YWpFNGVsbFBNRU5PWlc5RE9IUk1RbGhxTkhjNVdrZEZRMll3ZVZJd1pqZGlWRnBKVWtoNldWcDRWVWd4T1dkeVkyZ3dWbk41UWxReFNIbFpXR1p6UjJjdFNVb3lTemh6Tm5kRGVHSTFjMEpxWHpGS1RFTmhWMWhoUVZNelowRnJTVjlQUmkxMk1VVllSM00xUVd0b1dXUnZSR0Y2UVdkMExWY1NGMHRUTUhOaE4zcERRelpoZFRWT2IxQjJUMlV4YTFFNEdpSkJTRTR3UlRkRlRHaHNTbkpJYXpaVWRXdFZUak5ZYjNSYWRrVkVPRXRqVTBOUjo4NWQ0ZDg3ZQ",
+      "role": "Senior Product Manager, 1: Many Merchant Growth",
+      "company": "Affirm",
+      "link": "https://jobgether.com/offer/6b2b089b29a150d73598b95b-senior-product-manager-1-many-merchant-growth",
+      "posted_date": "2026-12-22",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 5,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nConsumers across the globe need safe, transparent financing while merchants want to provide users with their preferred way to pay and convert more buyers. To help achieve this vision, we are hiring a Senior Product Manager for our 1:Many Growth team.\n\nAffirm's Distribution Partnerships program - internally called \"1:Many\" - is one of the h"
+    },
     {
       "id": "jsearch_MlpJWkV5Tmxxd0JZakxNLUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWFpRUkVoSVVXOURUVFpKT0RRMk5DMTRiamRSTTBSbU0xTkNTbWhTVVZoclptNUtWRFJmUlVRd1lYSnVZMDFyYkZsSWJFUklSSGc1ZDBoWGVqZ3RabmhZWW5CblZXZGtNM3BIUzNSUlpVUlhTVUZzTVU5c1ZDMW5Za2xxWlZFNWEwVkZVbnBoU3pGTVV6bHdSVFJJVkhkTVZ5MVBkR3BmTW5SeGRIQllNRkZ6VG5sU2RWVVNGM0k1T0hGaE4zVnlRM0JUWW5ObFRWQm5Ua1F3WjFFMEdpSkJTRTR3UlRkRk1UQjZaMHhUYmxwcE55MXdTVEJvYUY5aU0zaG1VR3N6Y2xWUjplNWM0OGRlMg",
       "role": "Group Product Manager, Marketing Engagement & Clickstream",
@@ -57,20 +113,6 @@
       "match_score": 7,
       "source": "Indeed",
       "description_snippet": "DESCRIPTION\n\nThe Integrated Virtual Delivery (IVD) team within Amazon Design & Construction is responsible for developing and managing information systems that support the design, engineering, and construction of fulfillment facilities across North America.\n\nThe team develops and integrates internally built applications, third-party software platforms, and enterprise systems to improve how project information is created, managed, exchanged, and utilized throughout the construction lifecycle.\n\nWe are seeking a Product Manager to lead the discovery, definition, design, and development of softwar"
-    },
-    {
-      "id": "jsearch_bDJNb093NzhkMmV1UWtoTEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXblpoZVV0WVZqUkZRekpwWmpob2NUZERUa3RFUVc1RWNtdFVja2xQYWtScVltOUZaM0JvVmxoV2FGaGZieTAxU2xSQ2REVTFNbTVFWHpGVGVIWlZaRk5hUkVsMGIxZDBkVmhQVG1SVWVFTmlhR3hXVkhOR1dsVlBOMUI0U1ZwNFJUTnJXRE5VT1hCd2NrdHlVRlY0WXpGTGNETmFRa1ZhZDA4eFpuZDRORFprUTJjNE5XTVNGblJPT0hGaE9XSllSV1ptU25kT05GQnJXVWhUWTBFYUlrRklUakJGTjBjemRIWmtNVkJMUm5SSk1tYzNPRjh4ZDI5VlRYSmZjRGxmTkdjOjk0MmQ1NGRm",
-      "role": "Remote Staff Product Manager, AI Custom Models",
-      "company": "Gitlab",
-      "link": "https://www.talent.com/view?id=651051298932266001",
-      "posted_date": "2026-12-18",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 6,
-      "source": "Talent.com",
-      "description_snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, i"
     },
     {
       "id": "jsearch_dEwwSVZpUGJId3QweHBVNEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbk55Y1UxWU5XeDVNbGxCUm5GUlp5MVJjWFpHWlMxNU0zaDRTRFpvUnpkUE0yTmxhR05CU25sVE5tOXFVRGhVTms5clMzbDVYMkZmZDE5c2JsVldSWE5wYUhjMWFsSXRXazh3YkdSTldIaEJVakZ2WldJd1ltbHFUVU16VlV4NlF6VXlOSFo1UVdkdmVEaExTMXBwVm5nNVZVMUtWSFp3VDA1b1F6VmFjRkpFYmtaVlgxb1NGM0k1T0hGaE4zVnlRM0JUWW5ObFRWQm5Ua1F3WjFFMEdpSkJTRTR3UlRkRmRXTTVXRnAyVDNadlUxUnNVWEUxZUZwYVNYTk9XbEl5ZFVsQjo5NzE0NzJlOA",
@@ -2759,48 +2801,6 @@
       "match_score": 2,
       "source": "Trabajo.org",
       "description_snippet": "Trend Capital Holdings, Inc. is seeking a Product Manager for the Power Fox Media division to own CRO across funnels and user journeys. You will design, test, analyze, and optimize messaging, landing pages, and automation flows to improve conversion and performance.\n\nIn a fast-paced startup-like environment, you will lead end-to-end initiatives, collaborate with tech and creative teams, and translate data into repeatable CRO frameworks and scalable live systems.\nJ-18808-Ljbffr"
-    },
-    {
-      "id": "jsearch_TDN1OEtWM3p0akJ2Qm9TdkFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTV041WTBOS1pWZG9lRlo1WjNSU1pHWlRYMnhUVVVSTFMyUkdibXhsTjFOeWVHRXhjM2xmWm5GU1QyUmtZWFF5WTI5RmREVTBSemRZZDNSVVMxTnRjRFkyZFU1MWJYbHJiRnBJTTJ0SmFtbHZOMDVCZVRJd1REaGtTVFJFYjFCS05HeG1NbloxVlhaRGVEZHBMVlZTYldoVlUzWXpVV1owY2xwS09XODVXalZhTTI5emIyUVNGMnRQTjJOaGRFaGpRbkUyYkdsTVRWQjFTbE5XYzFGdkdpSkJSSE55T1daVE1XMUZkRzl3ZEZkRE5WQmxia3hFVERkRlJFeEtSR2RhTVhKMw",
-      "role": "Product Manager: Intelligence Hub & Workflows (Remote)",
-      "company": "Bamboo Health",
-      "link": "https://www.jobleads.com/us/job/product-manager-intelligence-hub-workflows-remote--united-states--e2fb644d6bdf906230225fce76c1a1a70",
-      "posted_date": "2026-10-19",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 1,
-      "source": "JobLeads",
-      "description_snippet": "Bamboo Health is seeking a Product Manager II – Bamboo Intelligence Hub Platform to own the end-to-end workflow performance across three pillars for our centralized platform. This is a hands-on product role responsible for deeply understanding product capabilities, defining cross-pillar workflow requirements, and driving measurable utilization improvements in live customer environments.\n\nYou will be accountable for ensuring workflows are technically sound, operationally effective, and fully"
-    },
-    {
-      "id": "jsearch_dUZZYnBwT21RS2RRNERFMUFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTM2RtUjNWak5ubHFWRzF4Y0ZGa0xYTTFObTlYUTJNd2NUaHlOREZpYm1oUWJGRmFZVVE1TkhFMU9XSlJWbTV4Y25BMFFuVlZNR05TVUZZNVNXZ3hMVXM0Tm01NFoycGtMWE0xVG1oMWVXTkZRMUp6WjBwSVdUZGphM2xRTFdOVlJEQXRjRFJhYzA1V1VYQnBOMmwxV0RaUFVuUlhXbmhTVUhnelRGcDBUR2hOYkhvMlVtNFNGMFp4ZW1KaGNsOXlUazlRVmpWT2IxQXlTekpJYjBGekdpSkJSSE55T1daUmFtTkVXSEJZZWpoVmFrVTNNek5KVWpCMlMweEJjM0Z3UkVoQg",
-      "role": "Staff Product Manager, Enterprise Deployment Solutions |  USA | Remote",
-      "company": "Grafana Labs",
-      "link": "https://www.tealhq.com/job/staff-product-manager_7ea1a0ecc23e20c2fa519c0d00784802c620a",
-      "posted_date": "2026-10-18",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 15,
-      "source": "Teal",
-      "description_snippet": "About the position\n\nGrafana Labs is hiring a Staff Product Manager to own its Enterprise Deployment Solutions, specifically Grafana Bring Your Own Cloud (BYOC) and Grafana Federal Cloud. These offerings serve organizations that cannot use standard multi-tenant SaaS because of compliance, data, or cost-at-scale constraints. Federal Cloud supports US federal agencies, state, local, and education customers, and commercial companies that provide FedRAMP offerings. BYOC provides the Grafana Cloud experience while customers pay their cloud infrastructure provider directly.\n\nThe role is responsible f"
-    },
-    {
-      "id": "jsearch_bWUtTmVmaTZvR0g1XzFnNUFBQUFBQT09OkVzd0JDb3dCUVVwcFZEUjBTelZzWm1sVGF6ZFRPVkUwVUZsRGNYbDFaV3hCVG1ZNWFUZHdVVlpRYkcxQ2FYbDFTMkpGYTNFM2JGbDZUazFOU0U1TmFsOTJjWFV6ZG10NE9FZEtRbUZKWnpSUFozSXpYMk5IYkc1clYyc3hORmhPV1ZvMExYWnRiVFo2Y2xsbE5VSnpUWFExZEVoMVJtVllWMEpQU1dwTVREWXpkalpqV0VaemJHMVhhVzFyT0c5Sk9USVNGMFp4ZW1KaGNsOXlUazlRVmpWT2IxQXlTekpJYjBGekdpSkJSSE55T1daU1N6Wk1XRlpxVmtOV2JXSllPWFJWVTFaSk0yOTROa3B2VEV4Ug",
-      "role": "Principal Product Manager, OCI Application Management",
-      "company": "Oracle",
-      "link": "https://www.adzuna.com/details/5936226058",
-      "posted_date": "2026-10-20",
-      "location": "Wyoming, Delaware",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 12,
-      "source": "Adzuna",
-      "description_snippet": "**Job Description** Oracle Cloud Infrastructure (OCI) is seeking a Principal Product Manager to simplify how customers turn application requirements into working, governed deployments. You will define the application deployment \"golden path,\" helping developers and platform teams select deployment patterns, provision infrastructure, configure delivery pipelines, and deploy applications with appropriate access controls and organizational policies. In this role, you will own the strategy, roadmap, and customer experience across this journey. You will partner with teams responsible for OCI Resour"
     }
   ]
 }
