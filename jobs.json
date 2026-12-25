@@ -1,7 +1,91 @@
 {
-  "last_updated": "2026-12-24T20:25:30.906Z",
-  "total_fetched_today": 16,
+  "last_updated": "2026-12-25T20:20:56.016Z",
+  "total_fetched_today": 6,
   "jobs": [
+    {
+      "id": "jsearch_Q21ZVEFKVlJBVElPcVVudkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZamQzWDBSVGEzaFpWSHBwTmxORVZIQjNlbkJuU2xwT1drUnphWGhsTUVkemJ6QXlTbGc1ZVUxV1RUZEtWRGhvWVhNMVpYZFBiVWhyWlRSQmJqWm9YMVZhTVhGR1dtOHhTM1UwYjNST01tc3hPRmRVVGtFMGNUZHVhVTU2YjNkTVowTlZjemRLWVU5Mk1Xd3RlbU5hVEhGWGJWUnBla2cyTFdoclMzcDBPRGx5Y2xSdk9YTVNGMGwwUVhWaFh6SnNTbEJQYkdvNU5GQjZORVJ4TkZGakdpSkJTRTR3UlRkSE9VNXVhRGhXTlRNdGQwMTBTVmxITldKd1lsQTBNVlpFUVdsUjpiM2UwMzhmZA",
+      "role": "Senior Product Manager, Health & Benefits Core Platform (Fraud)",
+      "company": "WEX Inc.",
+      "link": "https://www.indeed.com/viewjob?jk=df29c784f9f92eb7",
+      "posted_date": "2026-12-22",
+      "location": "Remote, Oregon",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 9,
+      "source": "Indeed",
+      "description_snippet": "About the role\n\nWEX Health & Benefits is seeking a Senior Product Manager to join the Core Platform team and own fraud protections and core platform capabilities across our Health & Benefits products. The core platform is the shared foundation for Benefits Administration, Consumer-Directed Health (HSA, FSA, HRA, Lifestyle, Commuter), COBRA, and ancillary services.\n\nIn this role, you will lead cross-functional initiatives across fraud protections and shared platform capabilities, delivering scalable, low-friction experiences that keep our customers and partners secure. You will translate custom"
+    },
+    {
+      "id": "jsearch_UEx1NllJdlhXQWQxN0NYX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTVSTVZFeGVURkNVRmw0TFc1eFRHMXJUbVZ4VGxOVVZXZEdWRGRPVlVoaGJuTjBSbWxLV1ZsNU16WlFibmQwU1ZacWVqVTVRbTB5TWt4RGJpMUZjMHhOUlRsaWFHbzVRa2hNVjJ4eFgxcDRkazU0VmpGdE5GTjVaVEZHYlRWRWFGbFpWRmR1YlhCSVpsaDFOMkkxVDBKWVJHZDBXVWhMUVZwSFVWWjFWMUJ0YVVOUWREVVNGMHAwUVhWaFh5MDFVRXBZVFhObFRWQTFOWG8wWjBFd0dpSkJTRTR3UlRkSGVHNTZhREJ4Y25aTlkyZEpRMkpHTW5OWGIyNXhWV0ZLY0VoMzo1NzExZjgxNg",
+      "role": "Principal Product Manager, Payments & Commerce",
+      "company": "Moxie",
+      "link": "https://jobgether.com/offer/6b29ef7729a150d735934304-principal-product-manager-payments-commerce",
+      "posted_date": "2026-12-21",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 9,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States\nAt Moxie, we empower ambitious aesthetic entrepreneurs to build profitable, independent practices—without burnout, overwhelm, or guesswork. In just a few years, we've grown from an idea to a global, remote-first team now supporting 700+ practices nationwide.\n\nOur purpose is simple: to unlock sustainable success for aesthetic entrepreneurs, at every stage of their journey.\n\nPrincipal Product Manager, Payments and Commerce\n\nWe're looking for a Principal Product Manager to own the strategy and execution of Payments and Commerc"
+    },
+    {
+      "id": "jsearch_U0g1dy1vNE1JWW1Kb2FHckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZazVIZVRGclJVZHRkVWhqY1c5dGRHODNPVnBSVGtSRFp6SlRUblEyVms1TVNWaFZUR0pxZEhoMlgydEdlbGx2VkMweVoxRTJORXBSVUZFM016QXlTV05MZEV4aVdESktVR1Z3TmxWaVlsaGhaMjA1Tkd4WlZsTmFPV2RHTlhsZlZXOW5NM1kxU0ZGM2ExaHNPRlpJZHpkVGJtUlJTMFpZTmpOQ1JYSldYMjlPTVdGaGNGa1NGMGwwUVhWaFh6SnNTbEJQYkdvNU5GQjZORVJ4TkZGakdpSkJTRTR3UlRkSGMwWmlXVk5LV0VsaVJWaDNUemRrYkZSTlgyMHpYekEyTm1KUjpiYWJlMTdjZg",
+      "role": "Senior Product Manager, Planning Tool, Scheduling, and Requests",
+      "company": "Warner Bros. Discovery",
+      "link": "https://careers.wbd.com/global/en/job/R000110336/Senior-Product-Manager-Planning-Tool-Scheduling-and-Requests",
+      "posted_date": "2026-12-25",
+      "location": "Washington, District of Columbia",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 6,
+      "source": "WBD Careers - Skydance",
+      "description_snippet": "Storytelling is, and will always be, the heart of what we do at Skydance.\n\nOur vision is to build a thriving entertainment ecosystem where stories and worlds are imagined, brought to life and experienced. We create for every age and audience, anchored by the strength of our content and experiences and the depth of our connection with fans. We are creator-first, audience-focused, tech-forward, globally scaled.\n\nHere, you’ll work with talented teams that move fast, think boldly and collaborate with purpose to deliver results. We aim high, champion the best ideas and win together, earning the tru"
+    },
+    {
+      "id": "jsearch_bDJNb093NzhkMmV1UWtoTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalZVVGpOcGVFdG1UMVF5Y2tvMVpVUkZkRGRxUW13M1lVY3llakJ6TjA1a1NHOTNOa00yVHpOaWFUTnBMVVphU2xKa1RsTTFWMTlOT0MxSVRHZFhNa2haVVRSUGVHWmlZM0JuU0VFMGFsUXRja28zUWpSSldqVkNkMjVIV1dkVU1sSXRiRGRaU0ZaQ1ZGTlhaRFJ5TWtaWWRGbG5ia3RQVG5ORE1uQnZjSHBKV21KdGFGVVNGMHAwUVhWaFh5MDFVRXBZVFhObFRWQTFOWG8wWjBFd0dpSkJTRTR3UlRkR2MyZEtRbWRYUjBScVFuQmZUSEU1UkdkM2IwZE5SM1pLYTBSbjo5NDJkNTRkZg",
+      "role": "Remote Staff Product Manager, AI Custom Models",
+      "company": "Gitlab",
+      "link": "https://www.talent.com/view?id=651051298932266001",
+      "posted_date": "2026-12-18",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 6,
+      "source": "Talent.com",
+      "description_snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, i"
+    },
+    {
+      "id": "jsearch_cHVxRXEycnZDQnUwcDRjb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbWRMWTNkMFpXdDZNVGhTUWs5NGFHMVRlRVUxVGtoVVNHNDROR1YwY1dScFZFVTFZbmRMWDFWNFEzZGhkMlpWYWpNNWIxVjZVRkJDVUhkUE5FZzBZVkpJUlZWaVlrRmhVV1pITVZGTk9HbDFZVzE0WHpSbVYyeHZkREZ3VjNOU1UwbDNaVk5qWTB0VFVVaHdiMEpvUzFGTVFqWmhXbU5oUzFCUVdtdFNNR2hRVWpsU2JXd1NGMGwwUVhWaFh6SnNTbEJQYkdvNU5GQjZORVJ4TkZGakdpSkJTRTR3UlRkSWIyaFRZa2d3YW1Jek9VcDNTbXBLTkU4dFdFbFBRbkJmYTJwUjo4NWQ0ZDg3ZQ",
+      "role": "Senior Product Manager, 1: Many Merchant Growth",
+      "company": "Affirm",
+      "link": "https://jobgether.com/offer/6b2b089b29a150d73598b95b-senior-product-manager-1-many-merchant-growth",
+      "posted_date": "2026-12-22",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 5,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nConsumers across the globe need safe, transparent financing while merchants want to provide users with their preferred way to pay and convert more buyers. To help achieve this vision, we are hiring a Senior Product Manager for our 1:Many Growth team.\n\nAffirm's Distribution Partnerships program - internally called \"1:Many\" - is one of the h"
+    },
+    {
+      "id": "jsearch_OUlxd2h5UTZZanV6ZUdpZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa1F3T1Roc2MwNHlWVTkyT0d0SmJEUkxWREprUzJ4dExXNWllSHAwUjFkbVRYQm9jMFJFU0d4M01HTmtSSEl0YnkxamNXNTNiRmhIU21wdmJYbEJNVWwyYkVGa2FIbDRTVTVMTm5SS1RETmhOMmhhTTJ0U1pXZDNTbTlUUWtoQ2VVczBSVXB1UTNwNFNHeFRja0ZqYVdWSmNIbDVjRzlGUmt0T00yRkVjbTFJT1ZjNFdsOFNGMGwwUVhWaFh6SnNTbEJQYkdvNU5GQjZORVJ4TkZGakdpSkJTRTR3UlRkSVJuUnpOM1Y2ZFUwd2IyRnJjV1l4WWpaUlpuVldkMFZETldabjpmMzliNTI5MQ",
+      "role": "AI Reporting Product Manager — Own a Product Area",
+      "company": "Closr",
+      "link": "https://www.jobleads.com/us/job/ai-reporting-product-manager-own-a-product-area--united-states--e283cb864f2bd96553fb3551ed0946c63",
+      "posted_date": "2026-12-25",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 1,
+      "source": "JobLeads",
+      "description_snippet": "Closr is hiring a Product Manager on behalf of a fully remote company of about 25 people building AI business reporting software. The product connects to data warehouses and dashboards to generate and refresh reports and presentation decks automatically.\n\nYou will own a product area, work with a squad of 3–4 engineers and a product designer, and report to the co-founder and Chief Product Officer."
+    },
     {
       "id": "jsearch_c0p3RW1MeGxhYzFxZmtaVEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblJ0UnpnMlQwVlNOMVZvZW1Oa04wdGlhazFxUVhsTE1VTkJRbDk1UjNobWMxZDBjekZVVTNveWNURTVlVEZOYm5oblQyY3hZVU16ZURKUU1Xb3dSMmxOWm5GRmFUbDRWamRMZG5ab056ZDRTMUZwYkhWTVpYUllhalJ3ZEZkNlkzQklhVTR3VmpORVZuVkphRXR4WjJGSFExVXdTbGhJVkhvNVFXVnFYMUYwZG5GblRVVVNGMjFZT0hSaE4xQktUblpYZVRWT2IxQXlkbUpYT0ZGckdpSkJTRTR3UlRkSGREVm1ibWRsWTJKS1IzaEtjV1JqWDJKdllrZFZRelo2V0UxUjplZjQzNTBhZA",
       "role": "Senior Technical Product Manager, (Senior Consultant, Business & Product Delivery)",
@@ -115,20 +199,6 @@
       "description_snippet": "At Expedia Group, we help travelers explore the world, one journey at a time. As a global travel company powered by passionate people, trusted partnerships, and leading technology, we connect travelers, partners, and advertisers through our consumer brands, B2B network, and travel advertising business.\n\nHere, you'll do meaningful work that helps millions of people discover, book, and experience travel with more ease, confidence, and joy. Our five Behaviors-Traveler First, Think Big, Operate with Excellence, Ownership Mindset, and Succeed Together-help foster a supportive environment where peop"
     },
     {
-      "id": "jsearch_UEx1NllJdlhXQWQxN0NYX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmh1YzBKTlUxUTJlVjlWYVdacVdESXhZMHN0VXpWaFVYQnlWMkl0V214WFVraHBNM051UVhvNWFDMHdXbU5YTVdRNVZYbDVjbnBUTVRSRU9HcGtXRlUxWDBGV1ZFRmpWelpFTVhvd00yNDJaRTB6ZEZOZk1EVllOVEl3VWtSd2ExaHBiRGszYzNjelNGSktkVVowU21ab2JWQndSRlo2WnpCMU5HWTVVek42VWsxblFuY1NGMjV1T0hSaE4zWk9RVFZIUWpWUFRWQjVkVlI2TmxGckdpSkJTRTR3UlRkR1pYTnNTVVpvWDNOWFlVSjVlVFV5Wkhrd01uZ3haelp1VUVGQjo1NzExZjgxNg",
-      "role": "Principal Product Manager, Payments & Commerce",
-      "company": "Moxie",
-      "link": "https://jobgether.com/offer/6b29ef7729a150d735934304-principal-product-manager-payments-commerce",
-      "posted_date": "2026-12-21",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 9,
-      "source": "Jobgether",
-      "description_snippet": "This is a fully remote job, the offer is available from: United States\nAt Moxie, we empower ambitious aesthetic entrepreneurs to build profitable, independent practices—without burnout, overwhelm, or guesswork. In just a few years, we've grown from an idea to a global, remote-first team now supporting 700+ practices nationwide.\n\nOur purpose is simple: to unlock sustainable success for aesthetic entrepreneurs, at every stage of their journey.\n\nPrincipal Product Manager, Payments and Commerce\n\nWe're looking for a Principal Product Manager to own the strategy and execution of Payments and Commerc"
-    },
-    {
       "id": "jsearch_S3RGMGVMSmc1dzc5N3dTeEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbmRHYVRocmRIaE1SMlpLYlhScWFFMUVjamRtVFVVMmRHTm1hV1JsU0doMFlqUlljbGcxWjE5Nk5rSnliUzFsUm5wRE5HMDNaRWxEV25WQ1kycEZWRWwzY1d4bVEyZGpPRjgxV1d4NU5HdHRURVpaTVhsNlNHSjBia056ZURGWU1UZExSa2RwVlRoV1l5MU9jV0ZmVnpGWWNXTm9OVjlOVWsxamJsbDVWa2t5WkdzemRHWVNGM0ZJT0hSaE5UWlVTeTFJYVRkTk9GQmZabFJPT0ZGUkdpSkJTRTR3UlRkSE9XbFhSbWhpUXpSM2VuYzFiRzVLTkZaelFXdHdkbmRPVEVSbjo1Y2JiMTQ5MA",
       "role": "IT Product Manager – Transportation",
       "company": "INSPYR Solutions",
@@ -143,20 +213,6 @@
       "description_snippet": "Title: IT Product Manager - Transportation\n\nLocation: Seattle, WA (4/1 Hybrid)\n\nDuration: Direct Hire\n\nCompensation: $100-130k\n\nWork Requirements: US Citizen, GC Holders or Authorized to Work in the U.S.\n\nIT Product Manager - Transportation\n\nJob Description\n\nThe Product Manager, Business Applications is a strategic product leader for an assigned business domain within the Business Applications portfolio. Based on direct feedback from business and department leadership, they set the strategy and direction for how technology will drive revenue, reduce costs, and/or improve guest experience. They"
     },
     {
-      "id": "jsearch_bDJNb093NzhkMmV1UWtoTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWHBYVXpkd1dFZzRUVEl3VVdGdlZtcHNiVEJUZUVaTFVFcERTRXAzTFd4NVJuRjVaQzFHTlhwelRuazBla293YVZvMWNYQlNNWFo2VUZwVWRrdFlWVVpVUW1WRGJYQktSVVJFVkVZMlYyaGxiVzgxY21WUGIxWjVRVXROTldKYWIyaEZUR05TTFdoS2FXRm9URlZOYm1kUE1UUldabFZGZEZCS1lUZzNTazVTVmxoZmFGY1NGMjl1T0hSaExUZDVSM1JpV1RkTk9GQm5aVVJ1TmtFNEdpSkJTRTR3UlRkRlF6bDBORkJoVjNKaldqVlZUM1V5TXpWYVJ6VnJOVkJzTVRoMzo5NDJkNTRkZg",
-      "role": "Remote Staff Product Manager, AI Custom Models",
-      "company": "Gitlab",
-      "link": "https://www.talent.com/view?id=651051298932266001",
-      "posted_date": "2026-12-18",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 6,
-      "source": "Talent.com",
-      "description_snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, i"
-    },
-    {
       "id": "jsearch_YlZLUHl1WU5oaXBJcTdVOEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkZVT1ZSMk5GUk1SM3BMZVhGb1pqSkRaMVV6YkU5dVRqZHNOakJuU1hKSWFtUkRSVXhVY2padWJHeDRObTFtV0UxWGJGVkdSa1Z1UzFkUmRIbDVRbE5CZFd0MFRHY3RSbFo1YTI5RFVUZExRME5UUkdkd1puWlNRblpTV21sTk9HZG9jRkJxVW01elJpMVdhV3hWZVVOdFJFRm1SakYyZVU4eFlUUlJabnBDVm5aSlZVUVNGM0ZJT0hSaE5UWlVTeTFJYVRkTk9GQmZabFJPT0ZGUkdpSkJTRTR3UlRkRlprZE1SRVV6WW1SS04yYzBSVWhDYkZwWFgweFpTV2xUVVdWQjoxZjhmMThmOA",
       "role": "(USA) Principal, Product Manager",
       "company": "Walmart",
@@ -169,20 +225,6 @@
       "match_score": 6,
       "source": "ZipRecruiter",
       "description_snippet": "Position Summary...\n\nWhat you'll do...Role summary:\n\nLead the vision, strategy, and execution for Wally, Walmart's AI-powered merchandising assistant, helping redefine how merchants make decisions and get work done. We are seeking an AI-native product leader who is deeply fluent in modern AI systems and passionate about translating emerging capabilities into meaningful business impact at enterprise scale. You will partner closely with engineering, data science, and business leaders to build trusted, high-impact AI experiences for merchants. This is a unique opportunity to shape an AI-native pr"
-    },
-    {
-      "id": "jsearch_cHVxRXEycnZDQnUwcDRjb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTFCT0VwbmVGRnZWMlY2TWtsMVVEWldSazR0UVdOek1ERkpWRTlPVm5SNVNqRk9RWEZYUVdwV1oxTkRiRkJYV1c0ek1GcEZWV0puVjJaSFRWOUpSVEpxV1dsaVVqa3pPVkZrYmpWbU5VdFZTblJoWVhSc1NGOUdjMnBNUzI1VVRFcDBhVXRMU0c5b1dGVnRURUoxU1dSbmJ6SkJNRTlEVUV0TE1tYzVYMU5MVURCeVNGWVNGMjV1T0hSaE4zWk9RVFZIUWpWUFRWQjVkVlI2TmxGckdpSkJTRTR3UlRkR1gwbFNlR2xVYkhBMGJsZDZPR0p5UzJvM2RsbDZlVEZwY1Y5bjo4NWQ0ZDg3ZQ",
-      "role": "Senior Product Manager, 1: Many Merchant Growth",
-      "company": "Affirm",
-      "link": "https://jobgether.com/offer/6b2b089b29a150d73598b95b-senior-product-manager-1-many-merchant-growth",
-      "posted_date": "2026-12-22",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Jobgether",
-      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nConsumers across the globe need safe, transparent financing while merchants want to provide users with their preferred way to pay and convert more buyers. To help achieve this vision, we are hiring a Senior Product Manager for our 1:Many Growth team.\n\nAffirm's Distribution Partnerships program - internally called \"1:Many\" - is one of the h"
     },
     {
       "id": "jsearch_OFRWUW5aMzAwMkgweVFTeEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2RFTldKMVNqTXdTa1E1VnpWVVExZGFRbmxLU1VaMVRsa3ljMGw1VTA1ZmJFdFZOSFZYVDNobFgzWjNiMmhTVW5KaFFVRlBlR3BOUjBweVluaGxZemd4UVdWMU4zSkRXWEpNVG1RNU0xWlZMV0pXUTBKbmF6QlFZV1U0UTFaMFZEZG1NR2hvZDJsZkxYRk5TM1JmUWpCbWFuQlJRV2s1YlVFMFdqQjVTR2x3WTJnd2FuQVNGMjl1T0hSaExUZDVSM1JpV1RkTk9GQm5aVVJ1TmtFNEdpSkJTRTR3UlRkSWMyRmtSMUZ0TlhCZk1HWk1SRGN0YldZMGRHbzNPVEJPZEhWbjpjOTY4N2Y2ZQ",
@@ -2759,48 +2801,6 @@
       "match_score": 12,
       "source": "ZipRecruiter",
       "description_snippet": "Position Summary...\n\nWhat you'll do...\nWe are looking for a Staff Product Manager to lead high-impact product initiatives within the Enterprise Financial Services organization—a strategic function at the intersection of retail, technology, and financial innovation.\n\nYou will own the end-to-end product strategy for enterprise-scale financial capabilities spanning co-brand card programs, third-party wallet integrations, and lending enablement, powering how our customers and members transact, manage money, and engage with financial products across our ecosystem.\n\nThis role demands a leader who ca"
-    },
-    {
-      "id": "jsearch_TUU1UTN6MWIyQ0FTc3RyekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlpwU0VFMGFXSkRRbUZaYkZWSmVFNW9YMmRKZW5NNFJrSk5ZbHBvUmtWUU9YWkVaWGhuYzE5aVNVRkdaM2g0VURoME1tMVFkR1ZGWkU5V2RtWnhWVUoyY1ZsNFJtTm1Nbmt5YVZKSlZFcFJUbTltY1hCNFVrZDRWSFUyYjBWd1pVaEROVTVWTVRSbE0xUmpkSE5oYWtsRGJDMWZVbVJrYzJreFRVSXRVSEJ3YmxKemFEUVNGMk5RVkd0aGRVeDFUSEJsZFhCMFVWQnljVjlGZDFFMEdpSkJTRTR3UlRkR09GOWlNVmwyTTJaS04zWmhOMUo0U0ZsSlJXeDVTMVYyVW5Sbg",
-      "role": "Product Manager (Remote)",
-      "company": "GovCIO",
-      "link": "https://diversejobseeker.com/richmond-va/product-manager-remote/5750E51A729B43829BF6FCD98D790C2A/job/",
-      "posted_date": "2026-10-23",
-      "location": "Richmond, Virginia",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 8,
-      "source": "Diverse Job Seeker",
-      "description_snippet": "United States\n\nSuitability/Public Trust\n\nFully remote\n\nProject/Program Management\n\nOverview\n\nGovCIO is currently hiring for a Product Manager to lead the strategy, delivery, and ongoing oversight of a custom‑developed product within the OCC portfolio. This role ensures that product goals, stakeholder needs, and technical execution remain aligned to support mission‑critical outcomes for the program.\n\nThis position will be a fully remote within the United States position.\n\nResponsibilities\n\nCreates integrated project plans for contract deliverables and new products in development projects. Manag"
-    },
-    {
-      "id": "jsearch_ZlBZTVl3V3VhM0NSMnlKa0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalZmYVRaSVltY3RiRFJuTmxFek1tSnFSemxNWDFKRWQxbFBiblJwYTBReFlUbGllWEV6WXpBNFkwOVRaMDlHY21ZNGMwTTRWRW94YlVac1VFMXphRkZqTTJKWFdVZG5ORFI2UlV0aFlXZDRVSEZoZEc0d0xWRnBkVmhRTWt0YVZ6VnFjelYwVkdKZlpUVnZUa2d6UzI4ME9EVmZSVXBYZGxGSE1WRnZUR2MwY3paYVlWTVNGMlpRVkd0aGNqZGxRalZVWDNCMFVWQjBVSEY0YTBGVkdpSkJTRTR3UlRkSUxUa3ljemMyZUhWNGNUZEtUR3QzWDFZMlVtZzVaV3h4TVZOQg",
-      "role": "Senior Product Manager – New Product. Global Legal Tech SaaS. Remote. – 20393",
-      "company": "RR",
-      "link": "https://www.linkedin.com/jobs/view/senior-product-manager-%E2%80%93-new-product-global-legal-tech-saas-remote-%E2%80%93-20393-at-rr-4483550362",
-      "posted_date": "2026-10-26",
-      "location": "Denver, North Carolina",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 8,
-      "source": "LinkedIn",
-      "description_snippet": "B2B SaaS | AI Product Innovation | Product Strategy | Product-Led Growth | Data & Analytics\n\nGreat product management isn't just about delivering features. It's about understanding customer problems, spotting commercial opportunities and bringing people together to build solutions that genuinely add value.\n\nWe're Actionstep, a fast-growing global LegalTech SaaS business delivering Legal Practice Management and Legal Accounting software to more than 50,000 customers, with 300+ people across the USA, Australia, UK, Canada and New Zealand.\n\nAs we expand our AI capabilities and create new opportun"
-    },
-    {
-      "id": "jsearch_THBubFFWdEdvQWM0MVZLWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblJ2TUVkaFRtc3hSbTFvUzJWUlZtVXliakpQVDJNNVQwTXhNelJIV2xOWGNFeFdTbll3VVRaV1FqYzJNbWxVU0doc1drVnZhVk5rU21KNWFFNXVSRmRJY2pCaVJWVTFSamhqWlRoRmVtWkNSRmxVYzNGeFVtcEhVWFptU0hoRU1rVlpUbFJyTnpabmMwRlhkemxUWW5WMlgxcDZaRkZrU0VaemNtUlBUMjVDVjNweFNESVNGMk5RVkd0aGRVeDFUSEJsZFhCMFVWQnljVjlGZDFFMEdpSkJTRTR3UlRkSFdVeEhURlJ4UjFGZlkybFNjV0V3V1dWM1RHNTRha2hJY1VsQg",
-      "role": "Senior Product Manager | Applied AI",
-      "company": "EPAM Systems",
-      "link": "https://jobgether.com/offer/6adfb8a722c2644c03f5ae0c-senior-product-manager-applied-ai",
-      "posted_date": "2026-10-26",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 6,
-      "source": "Jobgether",
-      "description_snippet": "This a Full Remote job, the offer is available from: United States\n\nWe are growing a product-management team that runs AI-powered products and applies AI across the whole product lifecycle. As a Senior Product Manager | Applied AI , you will own the vision, strategy, roadmap and delivery of one or more products — at least one of them AI-powered — while using AI day to day to work faster and make sharper decisions and mentoring other Product Managers as you do. What \"Applied AI\" means here. This is a product role, not an engineering role. We expect confident, practical command of AI as a produc"
     }
   ]
 }
