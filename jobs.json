@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-26T19:14:56.501Z",
-  "total_fetched_today": 4,
+  "last_updated": "2026-12-27T19:20:17.498Z",
+  "total_fetched_today": 5,
   "jobs": [
     {
-      "id": "jsearch_RFhmV1ZOX0VGdjFHXzBYMEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbWd0U1dZMU1GUnVYMHBLVkRrMmVrUlhkalJzVkhaMFZHaGFOSGRJTTBzMlMzaDRZa3d5TmtodWFEaEViR1pZTmxaeU5VNHdTR2s0Y1VSRFFuVnpUVEZGWTFOSlFqRnFWV2xLVjJKZloxSTVSWE5PWkdVM09Hb3RibXQ0WkVwRFZEZFpUREZDWDJ0TFVqSmZYeTFTY1VGMFNFMTJWR0l0UkVkbVpXWk5aRkV4TW00MlJXTVNGa3Q0U1hkaE9HNHlSV00zZVhsamExQjFOMU51WTFFYUlrRklUakJGTjBWSVVFTk5kRjh6VURONFVGQkhaMnBVU0haRU1rZGZRblZOY1VFOmEyNzQ3ZmYz",
+      "id": "jsearch_RFhmV1ZOX0VGdjFHXzBYMEFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbXh1U0dWaFVIZFBWeTFNYlRWbVYyeEJkWEZmYWsxWE5FaDVjekpEYzJWeU4wOW5XbTFTZVd0WWVXZHlRVmh1VkVaaVVIWlFURzlPZVdOUlExVkRWa1JpUTJWTlIydE1TWEpZYUZkbFMzWnBibEJ2TkZST2IyaDRlVGRyTkZsTU5GWk1OV1pNYXpGUllVRTNWMjR6U0VoNFVqQXdOME5QU3pnMWFuQXRaSFZhTTJwTFVVOFNGamRYVVhoaE4xVk5hSFpNU25sUkxUZzJUa3RDUWtFYUlrRklUakJGTjBoUGJWRTJYMjVEYjJsZk1saERha2R2VmpkR01tTktRMUJUTjFFOmEyNzQ3ZmYz",
       "role": "Sr. Product Manager",
       "company": "Cohere Health",
       "link": "https://jobgether.com/offer/6b2b24c629a150d7359994b8-sr.-product-manager",
@@ -15,6 +15,62 @@
       "match_score": 7,
       "source": "Jobgether",
       "description_snippet": "This is a fully remote job, the offer is available from: United States\nOpportunity Overview\n\nWe are looking for an experienced Sr. Product Manager to drive roadmap execution, strategic vision, and innovation. Reporting to the Director of Product Management, your work will directly shape the evolution of Cohere's provider portal, improving both provider experience and operational efficiency within utilization management.\n\nYou should apply if you are a seasoned leader with a product mindset who delivers outsized value to the business by inspiring teams to create solutions that really work for us"
+    },
+    {
+      "id": "jsearch_cHVxRXEycnZDQnUwcDRjb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVZXWlRCNk5XSlRia293Vm5oQlNFMW9VR2hYV1Mwd1NqWTRVMFJGY1ZOdFZsQXRRbmw0VFdSSGNUWjVOelZ1VmxoWFJEUmZNVTlUTFc5blJVZFRjSE5IWTI5YUxYVjBkVWgyVVVabFZIaFVkemRZYW1NdFUxQXhORTEyYVhKalMyYzVZMHhrY0ZadE0zZFZaVXhUZEZsNFdsQnZjMUl4ZFRoWE9FaFBibnBFY1hCME5DMFNGelp0VVhoaE9ETXdRazFQY0hKMVJWQjFabXB5ZVVGSkdpSkJTRTR3UlRkSVRXeEhabmhaU21zMmVETjRSRUpmTlVsV1Z6TTVWa0U0TWtobjo4NWQ0ZDg3ZQ",
+      "role": "Senior Product Manager, 1: Many Merchant Growth",
+      "company": "Affirm",
+      "link": "https://jobgether.com/offer/6b2b089b29a150d73598b95b-senior-product-manager-1-many-merchant-growth",
+      "posted_date": "2026-12-22",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 5,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nConsumers across the globe need safe, transparent financing while merchants want to provide users with their preferred way to pay and convert more buyers. To help achieve this vision, we are hiring a Senior Product Manager for our 1:Many Growth team.\n\nAffirm's Distribution Partnerships program - internally called \"1:Many\" - is one of the h"
+    },
+    {
+      "id": "jsearch_amItdE9NZUJFU3I1N0ZadkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3BtYWxWaVYxQXlWRmhoTm5CaFh6WXhkMjlwZHpjNVZUTkJZMkUwWjFkcFZHRndlVm80YTA1MWVIZDJVR1pZVjNwUFdWSm9jVXgyZERaUFNITXRiM3BYVG04M1dGWmtPRXgzVm1WSGJXVlBXR1UzWW5Sb2QxTnpTMkp0V0dzNFFUUm9NVWd5YW1OUFZ6bG5aMkZJV2psSFUxZHFhMUZQZURsdFRtOVVUMjUzWTA1UFJHa1NGelp0VVhoaE9ETXdRazFQY0hKMVJWQjFabXB5ZVVGSkdpSkJTRTR3UlRkR2FGZzVaVVpsTjFoa09WTkxNRWd5UjI1cGExQTVZelpHV1U5Ujo1ZTI1Mjg2Mg",
+      "role": "Senior AI Product Manager",
+      "company": "Deltek",
+      "link": "https://careers.deltek.com/job/23626994/senior-ai-product-manager-remote/",
+      "posted_date": "2026-12-21",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 1,
+      "source": "Deltek Careers",
+      "description_snippet": "As the recognized global standard for project-based businesses, Deltek delivers software and information solutions to help organizations achieve their purpose. Our market leadership stems from the work of our diverse employees who are united by a passion for learning, growing and making a difference. At Deltek, we take immense pride in creating a balanced, values-driven environment, where every employee feels included and empowered to do their best work. Our employees put our core values into action daily, creating a one-of-a-kind culture that has been recognized globally. Thanks to our incred"
+    },
+    {
+      "id": "jsearch_R05jSm15MDU0dGV3cXoxSkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZWFk1VW5ONWNsWkdTMnBsY2tjdGRsUjVVMHN6TmxkM1pEZGxha1V5WkdkRlpWZDRZbU16V2s1elRVOWpObGwzWVhSb1oyUm1PVUo1Y1dKeU0zRkZlREZwZGs1bVluRk1YMlpHY0ZGNlgwZEdha05WYVZwaFdpMTNOSFpaZEVaTVZuVTRSa2hCTVd0MFdrazVibkV4Wkc5TFgwdHRhak5XUkc1VVFsUmtVbEpGWnpSaWN6Z1NGamRYVVhoaE4xVk5hSFpNU25sUkxUZzJUa3RDUWtFYUlrRklUakJGTjBWWE9YcGlRVmhoU0ZaRWQyaEhTa1Y0ZFZwUVJUSkdYelZxTm1jOjJiYzA4M2Vk",
+      "role": "Staff Product Manager, Mobile — Empower Founders",
+      "company": "Soter Insure",
+      "link": "https://us.trabajo.org/job-2283-c6f2f7c8359314bf06b2d30cda54da2a",
+      "posted_date": "2026-12-25",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 1,
+      "source": "Trabajo.org",
+      "description_snippet": "Stripe is seeking a Staff Product Manager, Mobile, to shape the mobile strategy for founders and business owners worldwide. You will own the roadmap, drive cross-functional execution with engineering and design, and elevate the mobile app experience across geographies.\n\nThe role is remote and open to candidates in New York City, Toronto, Chicago, EMEA, or Remote, requiring senior-level expertise and experience with machine learning and mobile development.\nJ-18808-Ljbffr"
+    },
+    {
+      "id": "jsearch_M3lfcUFFeE14ZDQwYnFCeEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXd3Vm0weWNqTjRjMnRRWkRaeWVuY3lNSE10VUhsc1VGVlRNbTAyUVRSWVZEZzNNR053VG05NFQybGthVFZRUzJkc2IyVTVOa2RMTVd0cmRUVXpkV1JXUVhscGJuWTNWbGxrYUZoMmNHVjZRbEF6WWpaR1MyUlRVRk5RTnpkeVQzaFdiemxNT0ZWU1ExVldNSFphVjAxVWRTMHpXblZhUm5SbE0zSkVjeTF1YWxCVldHRVNGemhIVVhoaFh5MW1TMkl5ZW0xTVVWQnpPWFpQZFVFd0dpSkJTRTR3UlRkSVdVMU5jSGx3WVV4cFRYSmljV1ZJV1Vka1JuWXdXaTAxV2pWMzo3ZTRkOGMxMQ",
+      "role": "Lead Digital Wellness Product Manager — Remote",
+      "company": "Humana, Inc.",
+      "link": "https://us.trabajo.org/job-2283-b6bc78a8439818cab4e3519c28e7b82e",
+      "posted_date": "2026-12-24",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 1,
+      "source": "Trabajo.org",
+      "description_snippet": "Humana, Inc. is seeking a Lead Product Manager to lead the Go365 member experience for its Medicaid line of business. The role will shape wellness solutions, manage competitive services, and create and commercialize innovative products that support healthier outcomes and member engagement.\n\nYou will own product strategy, pricing, roadmaps, launches, and ongoing performance, using market research, core metrics, and partner feedback.\nJ-18808-Ljbffr"
     },
     {
       "id": "jsearch_U0g1dy1vNE1JWW1Kb2FHckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkZuVG1vM2NXUnpUM1ZMTlZseFdWVnpTa05wZDNseU5tdDRTR1ZwTUVGaVNsY3RXbXRQWlVndFUxWmpNbEIwYVV0VlNISkRUbmROYzJSd1VVMXNjVFZMZW1WRlVEVmxRak15Tm5FellWSXdWWHBqU1Y5VFQwb3hNRkp5UkdNdFEwSXpVRFJsYlVGVFMyczJiVXMxZDJSbGMySlFaR2xGYm1aMGRIWTBNR2d4YVRKemFIWVNGMHBvU1hkaE4zVktUMDVZVFd0UVNWQXlTemRxYlVGekdpSkJTRTR3UlRkSU9URkJjRlpQVW5kMGN6WnVXSGx6VjE5emNYTmtlRlJwVEVSbjpiYWJlMTdjZg",
@@ -43,20 +99,6 @@
       "match_score": 6,
       "source": "Jobgether",
       "description_snippet": "This is a fully remote job, the offer is available from: United States\nAbout Tower\n\nFor more than 70 years, Tower Federal Credit Union has been empowering members with leading technology and products, exceptional value, and trusted expertise. Tower serves members across Maryland, Virginia, and Washington, D.C., delivering personal banking solutions through digital channels and branch locations.\n\nTower is seeking a Senior Product Manager, Credit Cards and Lending. This is a hybrid-remote role requiring at least three days per week in our offices in Laurel, Maryland.\n\nSummary of Position\n\nThe Se"
-    },
-    {
-      "id": "jsearch_cHVxRXEycnZDQnUwcDRjb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2xFV1RrNGJHMHlOMGgzU2tOS1ppMXJNazR0YkRJMVV6VjVRbVprV1hwMGQwUkVUakoxU2taaFJsUlVVVXhQU0dkcFRWWXlVelJxYXpCak16UXdSR2hHYzNCZmF6aExiMGt3VDJ0SVlqQlJkMFJ5YldKQk0wSllSV1V5U21KUVNHODRkRE5zTWxKYVdtUTNTREIyUmtnMFQydFlRMjVwZG1wbUxVZEpMVFUwUzBkNlVGa1NGMHBvU1hkaE4zVktUMDVZVFd0UVNWQXlTemRxYlVGekdpSkJTRTR3UlRkR1RYWlNRWFpyUjBJMmFtRlNXWGgyZVRCU1YwVXdXRVZ5VGpCUjo4NWQ0ZDg3ZQ",
-      "role": "Senior Product Manager, 1: Many Merchant Growth",
-      "company": "Affirm",
-      "link": "https://jobgether.com/offer/6b2b089b29a150d73598b95b-senior-product-manager-1-many-merchant-growth",
-      "posted_date": "2026-12-22",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Jobgether",
-      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nConsumers across the globe need safe, transparent financing while merchants want to provide users with their preferred way to pay and convert more buyers. To help achieve this vision, we are hiring a Senior Product Manager for our 1:Many Growth team.\n\nAffirm's Distribution Partnerships program - internally called \"1:Many\" - is one of the h"
     },
     {
       "id": "jsearch_Q21ZVEFKVlJBVElPcVVudkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZamQzWDBSVGEzaFpWSHBwTmxORVZIQjNlbkJuU2xwT1drUnphWGhsTUVkemJ6QXlTbGc1ZVUxV1RUZEtWRGhvWVhNMVpYZFBiVWhyWlRSQmJqWm9YMVZhTVhGR1dtOHhTM1UwYjNST01tc3hPRmRVVGtFMGNUZHVhVTU2YjNkTVowTlZjemRLWVU5Mk1Xd3RlbU5hVEhGWGJWUnBla2cyTFdoclMzcDBPRGx5Y2xSdk9YTVNGMGwwUVhWaFh6SnNTbEJQYkdvNU5GQjZORVJ4TkZGakdpSkJTRTR3UlRkSE9VNXVhRGhXTlRNdGQwMTBTVmxITldKd1lsQTBNVlpFUVdsUjpiM2UwMzhmZA",
@@ -2759,48 +2801,6 @@
       "match_score": 9,
       "source": "Built In San Francisco",
       "description_snippet": "About Ode with AnthropicHow do you turn a decades-old dataset into an industry-leading medical coding agent? Teach an AI receptionist to book appointments in Spanish? Automatically generate working data connectors from API docs? Build agents that write, test, and deploy their own software packages?\n\nAnthropic is defining frontier AI. Ode is the team bringing frontier AI into practice.\n\nWe are a team of experienced builders who care deeply about getting complex AI systems into production, with strong conviction about what makes them succeed. As Anthropic’s services venture, we tackle the hardes"
-    },
-    {
-      "id": "jsearch_dUMzdzE4eGpwSnp6NzBTV0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTF6UVd4bmF6aDJabFJSWTJwQmJubEJSblIwT0Vsd1NIUjVia0Y1TWt4cVYwRkdWMUpNVm1SWGNFSndOakJ4YTNoQ2JYRkxjMWhmTlRKUmRHZGlhblpOYUd0aWQxb3hPR2hMYjJSUFNHTnlXREJKT0hReE1VdElNMVJEU2t4U2ExRnRNVFU0VVRkWFZqTkZUVWcwVEVaZmFsSlZPWFJNZG5sYWQzQkRhbXN5VTNocU5uVVNGMGxxY20xaGN6ZHdTV1YyV1RWT2IxQXpTM3AyTFZGdkdpSkJTRTR3UlRkRlltNVZhazlhYm1SRGVXbDFNVmRXUld0emJFRklVMFJyVmpCMw",
-      "role": "Senior Product Manager, Invest Washington, D.C., New York, NY, San Francisco, CA, Remote (US)",
-      "company": "Rocket Money",
-      "link": "https://www.jobleads.com/us/job/senior-product-manager-invest-washington-d-c-new-york-ny-san-francisco-ca-remote-us--washington--new-york--san-francisco--e2a2072519436f10c89fb9fd662708d79",
-      "posted_date": "2026-10-24",
-      "location": "Washington, District of Columbia",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 8,
-      "source": "JobLeads",
-      "description_snippet": "Washington, D.C., New York, NY, San Francisco, CA, Remote (US)\n\nFinancial security shouldn’t be a privilege. Yet, Americans carry $1.26 trillion in credit card debt¹, nearly one in four has no emergency savings², and only 46% of households reported retirement-account savings³. Rocket Money's mission is to meaningfully improve people's financial prosperity for millions of people.\n\nFew companies combine Rocket Money’s reach, member trust, and understanding of people’s financial lives. Our vision: money that works for you, without making you work for it. With advances in automation and AI, we can"
-    },
-    {
-      "id": "jsearch_MkpnQk1ERjUyVXBaVHhLLUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXakpOU0c1bVFsWnZkV3N3VW5oRWJ6aDFTVEZ6ZW1ZMWJVcHZTREZwYkZCck4wRnNWMWREYXpCMVJWWndkbTFLVFdKR2FUbDJYeTE0WDBSQlkwbFhNV0UyUjBaV1FrTjBUR05MUmxoWVNrTkxabWMzYlc5SllVVlRlVGwwYzJVdGVHRlFlRVpKYVZKT1RuSlJaRzVYTmxJd1NHWndkVmw0VUZsSlNWRjZWMnd5WTJNMFRrRVNGMHg2Y20xaGNVOVNSV1JYV21kTVVWQnlkVkJxYjFGakdpSkJTRTR3UlRkR2VtZHJhVVF6WDJkMmJYbFpkRVoyWVMxT2JrczBOSGRJYjAxbg",
-      "role": "Sr. Product Manager - Structural Heart, Downstream Marketing",
-      "company": "MED Medtronic Inc",
-      "link": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Sr-Product-Manager---Structural-Heart--Downstream-Marketing_R78718-1",
-      "posted_date": "2026-10-28",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 7,
-      "source": "Workday",
-      "description_snippet": "We anticipate the application window for this opening will close on - 6 Nov 2026 Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the lives of 72+ million patients each year. Your unique talents will help shape the future of healthcare while building a career grounded in purpose, growth, and impact. A Day in the Life At Medtronic, our Mission is to al"
-    },
-    {
-      "id": "jsearch_aFhVQzRvSUo3d2ZiaFZkZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUpMWjJONlJqTnNhR0pSVGxCT1dURkVhREJmZFVzM1VqbHFjR05ZTUUxaE5sOVNjRmQ0VUdnNGJWa3lZM2hhUkVaWVpWWlpYMVl5Vld4ck9YWnpkbUpOV1ZsRU0yWlpRVEV5UnpGekxXTlFlbDl6WVd0M1ZWVmlPVGd3TVd0SlQzQndTM0pPUVc5MVMzbFplbXB3VjI1WFNXOW5TMkp1U1VscmJtbERUVmMxVG5KM1JGUVNGMGxxY20xaGN6ZHdTV1YyV1RWT2IxQXpTM3AyTFZGdkdpSkJTRTR3UlRkRmJVRXlVVzUyV2xweU0xVlZaekE0WldSaFJXOUVjSE5qYVhGMw",
-      "role": "Senior Product Manager, Travel | Seattle, WA, USA",
-      "company": "Brex",
-      "link": "https://www.efinancialcareers.com/jobs-United_States-Seattle-Senior_Product_Manager_Travel.id24956683",
-      "posted_date": "2026-10-31",
-      "location": "Seattle, Washington",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 6,
-      "source": "EFinancialCareers",
-      "description_snippet": "Senior Product Manager, Travel\r\n\r\nWhy join us \r\n\r\nBrex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex's AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best "
     }
   ]
 }
