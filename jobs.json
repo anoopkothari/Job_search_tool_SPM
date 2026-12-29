@@ -1,13 +1,27 @@
 {
-  "last_updated": "2026-12-29T00:00:51.918Z",
-  "total_fetched_today": 6,
+  "last_updated": "2026-12-29T21:40:52.270Z",
+  "total_fetched_today": 7,
   "jobs": [
     {
-      "id": "jsearch_RFhmV1ZOX0VGdjFHXzBYMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2t3VkhkaGVVVkVkVVUyZW5CYWJqbHNRbUpLV0cxb1MwYzRTa1pFY0dOV2FEVmhhMkp2VDBRMVptRmlTakZxWlZkQlNHZFFZVTFNVldoa2FqQXRkMlpwT1VONFdqRjFXVkJaZUd3dGVVVnNhMEphWHpRMGIzVktRVEkyWlRZMFpYbGxTbmN6WTJOMVkyMHdWSEI0VVd4WFFreEJkRUYyTlhNd1ZuaE5SRWx6Y0MxbVNVNFNGMFJmWjNsaE9YSm5TemxZTld0a1ZWQXliemRsZFZGWkdpSkJTRTR3UlRkR2MyOXNiVEpqTVVNemVWWlJNV0ptYTFod1IyaEVSa2huZFhSMzphMjc0N2ZmMw",
+      "id": "jsearch_Z0JsY1VNMHF1STVRTi0tcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa05GTXkxTFVWUXRiVjlxZFhGZlVsUk9jRGRhWnpobk5rTkhMV1JNUWxOVWVucHVUbFZKTW1waFJUSnpkSFU1TTNGbWN6bENjMmt3T1VaSFNXcHRhMkppVkZsTk1VUkpNMTl4T0ZSUWVrODJSVkIyUkRaUGNEVm1PR1l0TW1kaGVrNXFZVmxyZDJreVRUSXhkM1k1UWpnM2RFUk5iRVp4ZDJjd1lrSldXVjlHVWtSWWRsWVNGekpwWnpCaExVdFZSa3BYVWpRdFJWQTVZV2wzT0ZGSkdpSkJTRTR3UlRkSVQzZHpNalJ6TFhoc2Frb3lORlpTT0dSMGNsQmxTbDluTTAxQjo5MjdjYzliMg",
+      "role": "Remote Staff Product Manager, Secrets Manager",
+      "company": "Gitlab",
+      "link": "https://www.talent.com/view?id=652069431858697233",
+      "posted_date": "2026-12-25",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 9,
+      "source": "Talent.com",
+      "description_snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, i"
+    },
+    {
+      "id": "jsearch_RFhmV1ZOX0VGdjFHXzBYMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVGRVTFdWUGRHNDVXRzltVmpoNldHTkVVSFYxYlVSWFQxcGZZVzl3UzJST2FrUmtPSFZZWldSMGFrSnZjVzl6YVhGSU0zRm5SalZ1YTBJeVVsbERVVmxwWjI1R09GbFZSa1Z2ZEdzM2VtbHRUWFY0VEVWYWQwSTBObEZsYm5jNGFIRlBYMkpFUzNoNlUyNURORTlxTXpKcFRsTnljR0ozWDE5eVdIbHBXVEp4Y3pocVYwOFNGekJEWnpCaE5FeFpUSEZUZVdoMlkxQjFZbmxTYjBFMEdpSkJTRTR3UlRkSVpVMTZTbVpFUVVWbVlXeFpZVTVSVTJkR1JrTlJjSEJFVVhWbjphMjc0N2ZmMw",
       "role": "Sr. Product Manager",
       "company": "Cohere Health",
       "link": "https://jobgether.com/offer/6b2b24c629a150d7359994b8-sr.-product-manager",
-      "posted_date": "2026-12-23",
+      "posted_date": "2026-12-22",
       "location": "Remote",
       "active": true,
       "resume_link": "",
@@ -15,6 +29,76 @@
       "match_score": 7,
       "source": "Jobgether",
       "description_snippet": "This is a fully remote job, the offer is available from: United States\nOpportunity Overview\n\nWe are looking for an experienced Sr. Product Manager to drive roadmap execution, strategic vision, and innovation. Reporting to the Director of Product Management, your work will directly shape the evolution of Cohere's provider portal, improving both provider experience and operational efficiency within utilization management.\n\nYou should apply if you are a seasoned leader with a product mindset who delivers outsized value to the business by inspiring teams to create solutions that really work for us"
+    },
+    {
+      "id": "jsearch_U0g1dy1vNE1JWW1Kb2FHckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblJyTjBwWE9EbHRRbDlXVWxsVWMyaHBZbTVMT1VSQ1ZrMUJTVUV0V1U5emJsTkxTMHRSWmtSRWIwMVhZMVJ4YmtaeU5FbHdZMjFaYkRoTGREZFVXbFZHVVhKblJqQkZVbEpUV0cxdlpUQTJiR1ZXYWpkQmVYaERkWFZLWm05RWVFRkVTMDVsZVhSMlpXTm5WRUZvVWtobVpUWnFVWEozYjNkSlN6TkVOM0JWWkZsNGJpMFNGM2hwWnpCaFgyVTVTbk0yYUdoaVNWQnZPRWRwT0VGVkdpSkJTRTR3UlRkR01YbFFiR2xNWkMwMWFEZGplRWR6WVUxRGIwMXZNV3hYVUdkMzpiYWJlMTdjZg",
+      "role": "Senior Product Manager, Planning Tool, Scheduling, and Requests",
+      "company": "Warner Bros. Discovery",
+      "link": "https://careers.wbd.com/global/en/job/R000110336/Senior-Product-Manager-Planning-Tool-Scheduling-and-Requests",
+      "posted_date": "2026-12-28",
+      "location": "Washington, District of Columbia",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 6,
+      "source": "WBD Careers - Skydance",
+      "description_snippet": "Storytelling is, and will always be, the heart of what we do at Skydance.\n\nOur vision is to build a thriving entertainment ecosystem where stories and worlds are imagined, brought to life and experienced. We create for every age and audience, anchored by the strength of our content and experiences and the depth of our connection with fans. We are creator-first, audience-focused, tech-forward, globally scaled.\n\nHere, you’ll work with talented teams that move fast, think boldly and collaborate with purpose to deliver results. We aim high, champion the best ideas and win together, earning the tru"
+    },
+    {
+      "id": "jsearch_Y3VvUDYxRFV4c1JDVmNuTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmxJU0dWMk1tZHBSR1JXU1dSVWNuUmZiMkpVUzNka1VXcE1hRmg0TTJadk5tcHBSR3hIVHpGcWJ6aG9jbEpsY0c1RFRYbEpWRGswUjBReVl6bGlOak5CVVhSSmRXdEtZVkpuYlVkRWFWVlJRbmg0U1VRNFdVaENTbVZIZUdkQk5Gb3hhbEZET1dGa1RsRllOV05MZWtOUlNsQXRZbXR4UWsxNlgzazJXSFZRWkZsVFgza1NGM2hwWnpCaFgyVTVTbk0yYUdoaVNWQnZPRWRwT0VGVkdpSkJTRTR3UlRkRlpuZERlbXhwVjJSRmEwTnRMVzVZYnpneVdIUXliR3BNZDAxbjo4YjRlMDMxZQ",
+      "role": "Product Manager, Digital Software",
+      "company": "Thermo Fisher Scientific",
+      "link": "https://www.linkedin.com/jobs/view/product-manager-digital-software-at-thermo-fisher-scientific-4503551520",
+      "posted_date": "2026-12-22",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 6,
+      "source": "LinkedIn",
+      "description_snippet": "Work Schedule\n\nStandard (Mon-Fri)\n\nEnvironmental Conditions\n\nOffice\n\nRole Overview\n\n• Manage on-market digital software products within TDX, translating portfolio direction into product priorities and outcomes that address customer needs and scientific, diagnostic, healthcare, and laboratory workflows.\n• Translate complex user problems into differentiated product experiences and capabilities, with clear outcomes, product priorities, and evidence-based recommendations.\n• Develop strong customer understanding through discovery, research, usage data, feedback, and partnership with commercial and "
+    },
+    {
+      "id": "jsearch_cHVxRXEycnZDQnUwcDRjb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa1EwY1ZZM2JXbE9WemsyU2kxNlkxaDFSVzgxTkdaMU9IQjNURXhIZVhSd2JGb3dYMlZwWjBjd1JXaDFlbFJtWm5neVltRlhiMUpoWW05MlpGcHdSM3BrWVhKV1RVWk1NMkZVYkZOVGNtMXVUa2xWUjBaWE0wWndTRjlLYWpaUGRHWmFhMk4yWlV0VlIyaDJWVUZ1V1dwQ1UwSllRMVpZV0dvM05sYzJaVlZoU2s1aFpEa1NGM2hwWnpCaFgyVTVTbk0yYUdoaVNWQnZPRWRwT0VGVkdpSkJTRTR3UlRkSFRGbE9TRFpLZVZZdGFqWk1NSHBaYm5rMlgyZDNOSGQwVVZKbjo4NWQ0ZDg3ZQ",
+      "role": "Senior Product Manager, 1: Many Merchant Growth",
+      "company": "Affirm",
+      "link": "https://jobgether.com/offer/6b2b089b29a150d73598b95b-senior-product-manager-1-many-merchant-growth",
+      "posted_date": "2026-12-22",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 5,
+      "source": "Jobgether",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nConsumers across the globe need safe, transparent financing while merchants want to provide users with their preferred way to pay and convert more buyers. To help achieve this vision, we are hiring a Senior Product Manager for our 1:Many Growth team.\n\nAffirm's Distribution Partnerships program - internally called \"1:Many\" - is one of the h"
+    },
+    {
+      "id": "jsearch_NGJTaU05NkpaaHhJYndZRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2s1VW1SMmFrSnBhakpWUTE5dGQxWmpOVWMzUVRRdFlYRTFkVFpxYm5WVldWSnZSRWxJVEVoVUxYVnVVekpKVEhCc2FHNWxVbmRGTFRKemFGVTBOakZRUlZsaE5USkRja3QwUVdvdFdubHpOSEZ2V1hVM01EWklkRFZ6YTFOSE9FeFRPRGxFWkVacGRFNHdWR2RDY2pkRlEwcHVTMjlpWWtKR1FXNUJVVmhHVkdKb1JEWVNGekpwWnpCaExVdFZSa3BYVWpRdFJWQTVZV2wzT0ZGSkdpSkJTRTR3UlRkR2NWVjFRbEl3U0dZelJsaHNNVFprZFZOUmFWZ3lURGhRUnpGbjpiMjU4NWQ0MA",
+      "role": "Product Manager – Check Operations",
+      "company": "Bank of America",
+      "link": "https://us.trabajo.org/job-5003-618ce640d78961459d7edfbe17d56ae3",
+      "posted_date": "2026-12-27",
+      "location": "Newark, New Jersey",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 4,
+      "source": "Trabajo.org",
+      "description_snippet": "Job Description:\n\nAt Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. We do this by driving Responsible Growth and delivering for our clients, teammates, communities and shareholders every day. Being a Great Place to Work and providing a culture of caring is core to how we drive Responsible Growth. We are intentional about fostering an inclusive workplace where every teammate has the opportunity to succeed, build a career and contribute to our shared success. This includes attracting and developing exceptional talent,"
+    },
+    {
+      "id": "jsearch_WGtVYkhRNk9DdnZ5SEtjSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1ZoUVRCclZuUldUR3RCY0RST1YxRlhUVWRUWHpkV1Z5MDVXbTlaUlhoTVpEaDJWR3gwVjBVelNHWkNiVzVGVFVOUFRGSXdXaTFDWVUxeU16VllVWFZ0UzIxbVlubGZTVzFrWkdGbmNWVmlWVnBxWnpOQ01HcElURmRVT1VWbmMyaDZlblZXTUZveFQzRjBNa2x4ZVVoNlpHRlRYMHhyWms1c1ZEWmxZVEpmTmtsT1RWY1NGekJEWnpCaE5FeFpUSEZUZVdoMlkxQjFZbmxTYjBFMEdpSkJTRTR3UlRkSVFrSm9aVkJTUTB4WVNWTkxOVWhmVW1sc2RrZzBWRFZQZWs1Ujo1NDM0MTQ4Mg",
+      "role": "Remote Founding Product Manager at Carenostics",
+      "company": "M13",
+      "link": "https://www.talent.com/view?id=651674612585141265",
+      "posted_date": "2026-12-23",
+      "location": "Remote",
+      "active": true,
+      "resume_link": "",
+      "application_status": "Not Applied",
+      "match_score": 3,
+      "source": "Talent.com",
+      "description_snippet": "About Carenostics\nCarenostics is the software company for organ transplant, the most complex and most underserved service line in healthcare. Today, health systems manage transplant patients with sticky notes and spreadsheets, on software that has barely changed in almost two decades. The result is massive patient drop-off, discarded organs, and preventable deaths.\nOur flagship product is an AI administrative assistant for transplant teams. It gathers outside records, extracts key findings, and automates admin work from referral through post-transplant care. Transplant centers care for more pa"
     },
     {
       "id": "jsearch_dUs4cG1lTUdfVW44TWhnaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalZqTTJsVlV6RnlYMkpUUzJSdmRDMHRUa00xVVRodGMzbDVURU42WmpKMFVFNUhZVUV6Vmt0UFFYZGpZa3B5UzFWVFZFY3lRMTh0TkRWMWVUUm1hVEYzU1cxVk5HczRkazVGUlZORVlXMHpSRGw1YkVWRVNGVkVXRjlrTkVZNFdHMU5ZV1pwYWt4WlIzZEpObEZWV2xwTVJERlBWbTA1VEV3MldHVnlTbWN6TWtwUFlUVVNGMGwyWjNsaE5WZGlUR1JVVXpWT2IxQXdkWHBvZVVFMEdpSkJTRTR3UlRkR1JVYzFhMnRDY2kxVGFqRnBPRkJNUWtsUVRGTnJjelJ1Tkc1Qjo1NjlhN2QwZg",
@@ -43,20 +127,6 @@
       "match_score": 7,
       "source": "Talent.com",
       "description_snippet": "Build trusted AI experiences that support healthcare workflows and promote effective interactions between providers and their patients.\n\nAt Wolters Kluwer Health, the UpToDate suite supports millions of clinical decisions every day. As healthcare organizations adopt AI at scale, we are building tools that fit naturally into care delivery -- supporting clinical judgment, reducing friction, and helping care teams work more effectively.\n\nAs a Lead Product Manager, Patient AI Workflows, you will play a core role in developing AI-enabled experiences that support providers in their efforts to activa"
-    },
-    {
-      "id": "jsearch_cHVxRXEycnZDQnUwcDRjb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa05ITmxRNWRuZGZRbFY0WWkxSVprOUhkV2R4WVhWU1puQnpaRjkwYjNKV01YbGZkRlZtYkZSbWF6WnVaVmhwY1VoR05VdDROMGxIUmxsTU0xWm5aMDVqZWxBMGJubHhVRUZoTm1relJuYzVVMjE2V2tGdmVXcG9YME54Y1dSNGJtMW5ZVkZZYXpaSFNsOWtlakJZVHpjd1dETTBRaTFpTmxOc04wdEdhRmQ0U0hKR1dIWVNGMFJmWjNsaE9YSm5TemxZTld0a1ZWQXliemRsZFZGWkdpSkJTRTR3UlRkRk5reDRhWFJ6Vm1sVFRHRlJhR3hTZWxGU1FtSjRaRUppVTJGMzo4NWQ0ZDg3ZQ",
-      "role": "Senior Product Manager, 1: Many Merchant Growth",
-      "company": "Affirm",
-      "link": "https://jobgether.com/offer/6b2b089b29a150d73598b95b-senior-product-manager-1-many-merchant-growth",
-      "posted_date": "2026-12-23",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Jobgether",
-      "description_snippet": "This is a fully remote job, the offer is available from: United States, Canada\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nConsumers across the globe need safe, transparent financing while merchants want to provide users with their preferred way to pay and convert more buyers. To help achieve this vision, we are hiring a Senior Product Manager for our 1:Many Growth team.\n\nAffirm's Distribution Partnerships program - internally called \"1:Many\" - is one of the h"
     },
     {
       "id": "jsearch_cHptMGRmUGVhT0w2QmtLdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVpwYkZwQ1YwSkNTemRFZDBWb1pUaExhRXBhWVVzNE56azJSR0ZFY0VsVmNHVkJWRU42TVV0T1dURTJOVGQyVkdReGIybDBjRmhuUW5WR05WbEZWa0k1Wm1OTVFrdDFRbkU1ZG0xaldGZzBTWEpOZG5wR2Qxa3RkMnhaZVVoSFQzUlZkamc0VGxaZldrc3hRa1UyTW10YVdtdzROM2N4TUdOYVUxRjFja3hwYlVoMVRYQVNGMHBmWjNsaE5rdHJUR0ZxV210UVNWQnNPWGxqYTBGWkdpSkJTRTR3UlRkR09GbEVUelphVld0TFpGaGpaUzE0ZEZGM2RrbFFiVlExYjBKbjo5MWQ4NzBlMA",
@@ -113,20 +183,6 @@
       "match_score": 1,
       "source": "Trabajo.org",
       "description_snippet": "Humana, Inc. is seeking a Lead Product Manager to lead the Go365 member experience for its Medicaid line of business. The role will shape wellness solutions, manage competitive services, and create and commercialize innovative products that support healthier outcomes and member engagement.\n\nYou will own product strategy, pricing, roadmaps, launches, and ongoing performance, using market research, core metrics, and partner feedback.\nJ-18808-Ljbffr"
-    },
-    {
-      "id": "jsearch_U0g1dy1vNE1JWW1Kb2FHckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkZuVG1vM2NXUnpUM1ZMTlZseFdWVnpTa05wZDNseU5tdDRTR1ZwTUVGaVNsY3RXbXRQWlVndFUxWmpNbEIwYVV0VlNISkRUbmROYzJSd1VVMXNjVFZMZW1WRlVEVmxRak15Tm5FellWSXdWWHBqU1Y5VFQwb3hNRkp5UkdNdFEwSXpVRFJsYlVGVFMyczJiVXMxZDJSbGMySlFaR2xGYm1aMGRIWTBNR2d4YVRKemFIWVNGMHBvU1hkaE4zVktUMDVZVFd0UVNWQXlTemRxYlVGekdpSkJTRTR3UlRkSU9URkJjRlpQVW5kMGN6WnVXSGx6VjE5emNYTmtlRlJwVEVSbjpiYWJlMTdjZg",
-      "role": "Senior Product Manager, Planning Tool, Scheduling, and Requests",
-      "company": "Warner Bros. Discovery",
-      "link": "https://careers.wbd.com/global/en/job/R000110336/Senior-Product-Manager-Planning-Tool-Scheduling-and-Requests",
-      "posted_date": "2026-12-26",
-      "location": "Washington, District of Columbia",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 6,
-      "source": "WBD Careers - Skydance",
-      "description_snippet": "Storytelling is, and will always be, the heart of what we do at Skydance.\n\nOur vision is to build a thriving entertainment ecosystem where stories and worlds are imagined, brought to life and experienced. We create for every age and audience, anchored by the strength of our content and experiences and the depth of our connection with fans. We are creator-first, audience-focused, tech-forward, globally scaled.\n\nHere, you’ll work with talented teams that move fast, think boldly and collaborate with purpose to deliver results. We aim high, champion the best ideas and win together, earning the tru"
     },
     {
       "id": "jsearch_ajdVZG9MUHNUdE5FRU5vZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1ZyYTBwWFNsSmFOVTQzVVRONlpWVkNZMlYzTlhBM1VYWlBRbXBWWXpJeE9GbFRTa2RQZVc4NGQxbHlSbUUxVWpZeFJqSmpVRWszVW05M2QwRnpkbEE0ZWxsbmRXODVkRU5VYm1wNGMwZHVPSEZJUW1ORVZsRlVZbkpEUzBoa1pHcHhNSEJLV0RKVGRVUmxSRVJFVlRJelNHUkNiM3BLWjFoQ1ltcDVMVGR4YzAwMVVXSVNGMHg0U1hkaE4xZ3RTVkJ0UW5oak9GQXpUR1UzTkVGRkdpSkJTRTR3UlRkSFp6ZFRUekJ2U1hrMVJVVkZVSE13ZFU5clVXTjJSVXRGZERobjo5ZWVhODMyNw",
@@ -2745,62 +2801,6 @@
       "match_score": 2,
       "source": "Talent.com",
       "description_snippet": "We are building AI to simulate the world through merging art and science.\n\nWe believe that world models are at the frontier of progress in artificial intelligence. Language models alone won’t solve the world’s hardest problems – robotics, disease, scientific discovery. Real progress requires models that experience the world and learn from their mistakes, the same way that humans do. And this kind of trial and error can be massively accelerated when done in simulation, rather than in the real world.\n\nWorld models offer the most clear path to general-purpose simulation, changing how stories are "
-    },
-    {
-      "id": "jsearch_TXdaNkRQOE1vbWRyRU9MWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3BKWmxkNWNHeDRjVTlFVVZGVGQwRlJSRFF5VW1sNmNrTnNjV3d3UjNWTlQwbDZPSEpIV1VGUVdVbFBNMnQzTW1wamExaE9UekJEVjBSUVMxcHRhbXhtTjFwcE1GaE9PWEJJUVVSRlFWWm1NRE5CY21RMk5IcEhOMEphVm1oT1JFVldOV1ZTUVhaSmNIWnNTV2hmZUdaMFRFTk1lWGRWTWtkWFJUZFdaR3hIU201NFNIY1NGMUUxUkc1aGNWQllTMUJoY1hjNFkxQTFPV2t3T0ZFd0dpSkJTRTR3UlRkRmIxaDViRlJNTUZwaU1sSk5TalUwVm5CYVdVTjBNR2hITW5sMw",
-      "role": "AI Product Manager",
-      "company": "John Deere",
-      "link": "https://careers.swe.org/job/85387177/ai-product-manager/",
-      "posted_date": "2026-10-30",
-      "location": "Johnston, Iowa",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 6,
-      "source": "SWE Career Center",
-      "description_snippet": "There are over 7 billion people on this planet. And by 2050, there will be 2 billion more... many moving into urban centers at an unprecedented rate. Making sure there is enough food, fiber and infrastructure for our rapidly growing world is what we're all about at John Deere. And it's why we're investing in our people and our technology like never before! Here the world's brightest minds are tackling the world's biggest challenges. If you believe one person can make the world a better place, we'll put you to work. RIGHT NOW.\n\nJohn Deere is an equal opportunity employer, including disabled & v"
-    },
-    {
-      "id": "jsearch_SFpuMFdLd3dZaU1FQ29mZ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3BpZGxOU1oxWkxabUZCZG5CTmVGZFFjMnRyYjFSaGJrNDBTMFYwUnpkYVRXNWljVmRPVUc4d1duTm9YMHN3U2kxVFp6SnNPV2R6YTNKTGFrWm9kWGxFYTBSWE1XbFpSMng0ZW5rNE9XMDJja1o0TUVONlZWcGtWVUozV0c1eWNqSnFSRGg0YVZSeWJrdEJjVFZKV1VoZllraGFjMnhqY0ZoVlUzTklaV0V3UVdKQ1drOFNGMVkxUkc1aGNsOUVRVFJtZDJ0UVNWQnRPWGx6T0VGVkdpSkJTRTR3UlRkSFRGbEVXRXBTV1dWdWRXaE9WRnBSVVRscmJUYzRYMWN0VmxkUg",
-      "role": "Product Manager- PDU/RPP (Power Distribution Unit / Remote Power Panel",
-      "company": "LayerZero Power Systems Inc",
-      "link": "https://www.indeed.com/viewjob?jk=7dd90b265bab6310",
-      "posted_date": "2026-10-27",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 5,
-      "source": "Indeed",
-      "description_snippet": "Description:\n\nAbout us:\n\nLayerZero Power Systems, Inc. is a leader in power management products for mission and process critical applications. Our customer base is comprised of companies in the computer service provider (on-line commerce, streaming, hosting, etc.), semiconductor manufacturing and financial sectors. LayerZero provides innovative products to ensure user safety and ultimate reliability of computers, servers, communication gear, and other critical equipment. LayerZero manufactures best-in-class products representing high-end solutions. LayerZero Power Systems is on a trajectory of"
-    },
-    {
-      "id": "jsearch_THB4WldtNmp6YUxsU2pwdUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXBMYkdSU2R6aEZNVE52WVZwb04yUm9Nbmt6VnpSZlZWZFhSVkpzTWtZemRUbElWVzVSTTNsUWVtcFFhUzF1V0Y5NVMxWk1WbkpvV2xWbVZGTkxNMlZtYVV3MlFWcERTRUZGWlRKcFkyb3dlRUp3YUc5dU5USm5OMGMwYVZoeVUwaHVSa0o1VW5KRlJFdENXRU5xVjBjelZGQm9SRkl3UzNsa09UWnBUbTk1YzFoNVRXMFNGMUUxUkc1aGNWQllTMUJoY1hjNFkxQTFPV2t3T0ZFd0dpSkJTRTR3UlRkR1kxODNhVmxyVkZReFpuVkpia3BOVFVkQ2JGRlpibE5QVWtWbg",
-      "role": "Product Manager- Epic",
-      "company": "Abbott",
-      "link": "https://jobgether.com/offer/6ae3bb26d6c8b081a792fb6b-product-manager--epic",
-      "posted_date": "2026-10-29",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 4,
-      "source": "Jobgether",
-      "description_snippet": "This a Full Remote job, the offer is available from: United States\n\nAbbott is a global healthcare leader that helps people live more fully at all stages of life. Our portfolio of life-changing technologies spans the spectrum of healthcare, with leading businesses and products in diagnostics, medical devices, nutritionals and branded generic medicines. Our 122,000 colleagues serve people in more than 160 countries.JOB DESCRIPTION:\n\nPosition Overview\n\nThe Product Manager-Epic partners with Revenue and Cash Enhancement stakeholders and Epic delivery teams, across the Abbott Cancer Diagnostics Div"
-    },
-    {
-      "id": "jsearch_OFRWUW5aMzAwMkgweVFTeEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkpuU0RreFZpMW9WVXBWT1ROd1Z6TjNRblZWUXpOMVMydDFSVmhqWW5oNk1IVk1jV1l5Y0ZKVWJtTkxlVzVHU1RSblEwWTJiVFpmT0ZWbGNHcDBPVzl2WWsxcVN6STFRbmgwVjFwT2JYSmhja2hmY0VveGVHOXJRMXBmTVVJNU0xWTBaV1EzZUMxV1l6bFFTV3hWYVhCNVRVdHNVVUpZTW1ORVRrMUphWGN5ZW5aUGRITVNGMVkxUkc1aGNsOUVRVFJtZDJ0UVNWQnRPWGx6T0VGVkdpSkJTRTR3UlRkSVJVZzBjRTVSVkZOQ1VFWkdkVkJXT1VwWWJqZzBjVTlDYWpWMw",
-      "role": "Product Manager-in-Training (YC cofounder/CEO-led)",
-      "company": "Jerry.ai",
-      "link": "https://wellfound.com/jobs/4895983-product-manager-in-training-yc-cofounder-ceo-led",
-      "posted_date": "2026-10-26",
-      "location": "Remote",
-      "active": true,
-      "resume_link": "",
-      "application_status": "Not Applied",
-      "match_score": 4,
-      "source": "Wellfound",
-      "description_snippet": "About us:\n\nJerry.ai is a Series C, YC-backed tech startup with 5M+ customers and $240M in funding. Founded in 2017, product launched in 2019, and achieved profitability in 2024.\n\nWhy we exist:\n\nYour car, home, and motorcycle aren't just purchases, they're the physical embodiment of the life you've worked hard to build. Yet the experience of owning them is stuck in the 90s. Every step of the journey — buying, insuring, maintaining, repairing, selling — is fragmented, complicated, and expensive.\n\nImagine having a trusted friend in your pocket who takes care of everything: they find you the right"
     }
   ]
 }
